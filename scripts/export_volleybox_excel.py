@@ -83,6 +83,10 @@ PRO_TOURNAMENT_NAMES: Dict[str, str] = {
     "o45047": "Türkiye Kadınlar Voleybol 2. Ligi",
 }
 
+CURATED_ARENA_OVERRIDES: List[Tuple[str, str]] = [
+    ("halit gursel", "Şehit Polis Halit Gürsel Spor Salonu"),
+]
+
 
 def volleybox_ordinal(n: int) -> str:
     """Volleybox şablonundaki sıra eki yazımını döndürür (12nd ve 13rd dahil)."""
@@ -261,7 +265,15 @@ def export_excel_batches(
             home_name = (item.get("home_team_vb_name") or item.get("home_team") or "").strip()
             away_name = (item.get("away_team_vb_name") or item.get("away_team") or "").strip()
             raw_hall = (item.get("hall") or "").strip()
-            arena = hall_map.get(normalize_name(raw_hall), raw_hall) if raw_hall else ""
+            norm_hall = normalize_name(raw_hall)
+            arena = hall_map.get(norm_hall, "")
+            if not arena and norm_hall:
+                for kw, vb_arena in CURATED_ARENA_OVERRIDES:
+                    if kw in norm_hall:
+                        arena = vb_arena
+                        break
+            if not arena:
+                arena = raw_hall
 
             all_rows.append([
                 "Women",

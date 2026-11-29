@@ -269,6 +269,7 @@ const CURATED_VOLLEYBOX_HALLS: Array<{ city?: string; keywords: string[]; vbName
   { city: "izmir", keywords: ["kınık", "kinik"], vbName: "Kınık Spor Salonu" },
   { city: "bursa", keywords: ["cengiz göllü", "cengiz gollu"], vbName: "TVF Cengiz Göllü Voleybol Salonu" },
   { city: "bursa", keywords: ["çekirge", "cekirge"], vbName: "Çekirge Spor Salonu" },
+  { keywords: ["halit gürsel", "halit gursel"], vbName: "Şehit Polis Halit Gürsel Spor Salonu" },
 ];
 
 function asciiFoldTr(text: string): string {

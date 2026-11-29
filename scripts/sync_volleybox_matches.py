@@ -501,6 +501,7 @@ HALL_ALIASES = {
     "sehit turgut solak": "sehit turgut solak",
     "h gemici": "hasan gemici",
     "hasan gemici": "hasan gemici",
+    "sehit polis halit gursel": "sehit polis halit gursel",
 }
 
 
