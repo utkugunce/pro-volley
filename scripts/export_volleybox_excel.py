@@ -57,6 +57,7 @@ HEADERS = [
     "Date",
     "Time",
     "Tournament",
+    "Season",
     "Round",
     "Home team",
     "Away team",
@@ -64,6 +65,17 @@ HEADERS = [
     "Away sets",
     "Arena",
 ]
+
+
+def resolve_volleybox_season(iso_date: str) -> str:
+    """Tarih değerinden Volleybox sezon formatını (örn. 2026/27) üretir."""
+    m = re.match(r"^(\d{4})-(\d{2})-\d{2}$", (iso_date or "").strip())
+    if not m:
+        return "2026/27"
+    year = int(m.group(1))
+    month = int(m.group(2))
+    start_year = year if month >= 7 else year - 1
+    return f"{start_year}/{(start_year + 1) % 100:02d}"
 
 PRO_TOURNAMENT_NAMES: Dict[str, str] = {
     "o45086": "Vodafone Sultanlar Ligi",
@@ -256,6 +268,7 @@ def export_excel_batches(
                 item.get("date", ""),
                 format_excel_time(item.get("time", "")),
                 tourn_name,
+                resolve_volleybox_season(item.get("date", "")),
                 resolve_volleybox_round(item),
                 home_name,
                 away_name,

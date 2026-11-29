@@ -126,6 +126,7 @@ describe("volleyboxExcel", () => {
       "2026-11-22",
       "19:00:00",
       "Vodafone Sultanlar Ligi",
+      "2026/27",
       "regular season - 4th round",
       "Fenerbahçe Medicana",
       "Galatasaray Daikin",
@@ -133,24 +134,37 @@ describe("volleyboxExcel", () => {
       0,
       "TVF Burhan Felek Vestel Voleybol Salonu",
     ]);
-    expect(rows[1][7]).toBeNull();
     expect(rows[1][8]).toBeNull();
+    expect(rows[1][9]).toBeNull();
   });
 
   it("chunks rows into batches of at most 200 matches and builds a valid xlsx zip", () => {
-    expect(VOLLEYBOX_EXCEL_HEADERS).toHaveLength(10);
+    expect(VOLLEYBOX_EXCEL_HEADERS).toHaveLength(11);
     const sampleRow = [
       "Women",
       "2026-11-22",
       "19:00:00",
       "Vodafone Sultanlar Ligi",
+      "2026/27",
       "regular season - 4th round",
       "Team A",
       "Team B",
       3,
       1,
       "Arena",
-    ] as [string, string, string, string, string, string, string, number | null, number | null, string];
+    ] as [
+      string,
+      string,
+      string,
+      string,
+      string,
+      string,
+      string,
+      string,
+      number | null,
+      number | null,
+      string,
+    ];
 
     const rows = Array.from({ length: 205 }, () => sampleRow);
     const chunks = chunkVolleyboxExcelRows(rows, VOLLEYBOX_EXCEL_MAX_ROWS);

@@ -13,6 +13,7 @@ export const VOLLEYBOX_EXCEL_HEADERS = [
   "Date",
   "Time",
   "Tournament",
+  "Season",
   "Round",
   "Home team",
   "Away team",
@@ -30,10 +31,21 @@ export type VolleyboxExcelRow = [
   string,
   string,
   string,
+  string,
   number | null,
   number | null,
   string,
 ];
+
+/** Derives Volleybox season string (e.g. "2026/27") from YYYY-MM-DD match date. */
+export function resolveVolleyboxExcelSeason(isoDate: string): string {
+  const m = (isoDate || "").trim().match(/^(\d{4})-(\d{2})-\d{2}$/);
+  if (!m) return "2026/27";
+  const year = parseInt(m[1], 10);
+  const month = parseInt(m[2], 10);
+  const startYear = month >= 7 ? year : year - 1;
+  return `${startYear}/${String((startYear + 1) % 100).padStart(2, "0")}`;
+}
 
 /** Returns Volleybox's exact ordinal suffix (including 12nd and 13rd). */
 export function volleyboxOrdinal(n: number): string {
@@ -165,6 +177,7 @@ export function buildVolleyboxExcelRows(matches: Match[]): VolleyboxExcelRow[] {
       isoDate,
       formatExcelTime(m.time),
       resolveVolleyboxExcelTournament(m),
+      resolveVolleyboxExcelSeason(isoDate),
       resolveVolleyboxExcelRound(m),
       homeTeam,
       awayTeam,
