@@ -13608,7 +13608,8 @@
         "Büyük Reşitpaşa Orta Okulu SK"
       ],
       "logo_url": "/logos/buyuk-resitpasa-orta-okulu-sk-t32144.png",
-      "local_logo": "/logos/buyuk-resitpasa-orta-okulu-sk-t32144.png"
+      "local_logo": "/logos/buyuk-resitpasa-orta-okulu-sk-t32144.png",
+      "base_name": "Büyük Reşitpaşa Ortaokulu SK"
     },
     {
       "internal_name": "ÇATALCA BLD. SPOR",
@@ -13794,7 +13795,8 @@
         "Robert Spor Kulübü"
       ],
       "logo_url": "/logos/roberteam-spor-t32150.png",
-      "local_logo": "/logos/roberteam-spor-t32150.png"
+      "local_logo": "/logos/roberteam-spor-t32150.png",
+      "base_name": "Robert Spor Kulübü"
     },
     {
       "internal_name": "SİLİVRİ ÇAĞRIBEY",
@@ -14744,7 +14746,8 @@
         "Söke Belediye Saldos Voleybol"
       ],
       "logo_url": "/logos/soke-belediye-saldos-voleybol-t7009.png",
-      "local_logo": "/logos/soke-belediye-saldos-voleybol-t7009.png"
+      "local_logo": "/logos/soke-belediye-saldos-voleybol-t7009.png",
+      "base_name": "Söke Voleybol Spor Kulübü"
     },
     {
       "internal_name": "VOLKAN GÜÇ SPOR",
@@ -14864,7 +14867,8 @@
         "BAHÇEŞEHİR KOLEJİ DALAMAN BELEDİYE"
       ],
       "logo_url": "/logos/bahcesehir-koleji-dalaman-belediyespor-t29535.png",
-      "local_logo": "/logos/bahcesehir-koleji-dalaman-belediyespor-t29535.png"
+      "local_logo": "/logos/bahcesehir-koleji-dalaman-belediyespor-t29535.png",
+      "base_name": "Dalaman Belediyespor"
     },
     {
       "internal_name": "DENİZLİ B.ŞEHİR BLD. SPOR",
@@ -16201,7 +16205,8 @@
         "Merinos SK II"
       ],
       "logo_url": "/logos/merinos-genclik-t16685.png",
-      "local_logo": "/logos/merinos-genclik-t16685.png"
+      "local_logo": "/logos/merinos-genclik-t16685.png",
+      "base_name": "Merinos SK II"
     },
     {
       "internal_name": "MSE FİLO ELAZIĞ EKOL SPOR",
@@ -23707,7 +23712,8 @@
       "aliases": [
         "Trendy Hotels Manavgat Belediyespor",
         "TRENDY HOTELS MANAVGAT BELEDİYE SPOR"
-      ]
+      ],
+      "base_name": "Manavgat Belediyespor"
     },
     {
       "internal_name": "SAKARYA VOLEYBOL",

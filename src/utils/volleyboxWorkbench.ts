@@ -257,6 +257,7 @@ const CURATED_VOLLEYBOX_HALLS: Array<{ city?: string; keywords: string[]; vbName
   { city: "istanbul", keywords: ["müzahir sille", "muzahir sille"], vbName: "Müzahir Sille Spor Salonu" },
   { city: "istanbul", keywords: ["beylikdüzü", "beylikduzu"], vbName: "Beylikdüzü Spor Kompleksi" },
   { city: "istanbul", keywords: ["bağcılar çok amaçlı", "bagcilar cok amacli"], vbName: "Bağcılar Çok Amaçlı Spor Salonu" },
+  { city: "istanbul", keywords: ["cebeci"], vbName: "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi" },
   { city: "ankara", keywords: ["beştepe", "bestepe"], vbName: "Beştepe Voleybol Salonu" },
   { city: "ankara", keywords: ["selim sırrı", "selim sirri"], vbName: "Selim Sırrı Tarcan Zeren Voleybol Salonu" },
   { city: "ankara", keywords: ["başkent", "baskent"], vbName: "TVF Başkent Voleybol Salonu" },
