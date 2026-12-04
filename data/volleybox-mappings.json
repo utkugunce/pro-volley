@@ -13512,7 +13512,8 @@
         "Arnavutköy Belediyespor"
       ],
       "logo_url": "/logos/arnavutkoy-bld-t13576.png",
-      "local_logo": "/logos/arnavutkoy-bld-t13576.png"
+      "local_logo": "/logos/arnavutkoy-bld-t13576.png",
+      "base_name": "Arnavutköy Belediyesi SK"
     },
     {
       "internal_name": "BAHÇELİEVLER BLD. SPOR",
@@ -13571,7 +13572,8 @@
         "BEŞİKTAŞ BJK KABATAŞ VAKFI OKULLARI"
       ],
       "logo_url": "/logos/besiktas-ll-t16711.png",
-      "local_logo": "/logos/besiktas-ll-t16711.png"
+      "local_logo": "/logos/besiktas-ll-t16711.png",
+      "base_name": "Beşiktaş ll"
     },
     {
       "internal_name": "BEYLİKDÜZÜ BEYKENT",
@@ -13588,7 +13590,8 @@
         "Beylikdüzü Beykent Spor Kulübü"
       ],
       "logo_url": "/logos/beylikduzu-beykent-voleybol-t21634.png",
-      "local_logo": "/logos/beylikduzu-beykent-voleybol-t21634.png"
+      "local_logo": "/logos/beylikduzu-beykent-voleybol-t21634.png",
+      "base_name": "Beylikdüzü Beykent Spor Kulübü"
     },
     {
       "internal_name": "BÜYÜK REŞİTPAŞA ORTAOKULU",
@@ -13625,7 +13628,8 @@
         "Çatalca Belediyespor"
       ],
       "logo_url": "/logos/catalca-belediye-spor-t36157.png",
-      "local_logo": "/logos/catalca-belediye-spor-t36157.png"
+      "local_logo": "/logos/catalca-belediye-spor-t36157.png",
+      "base_name": "Çatalca Belediyespor"
     },
     {
       "internal_name": "GÜNGÖREN VOLEYBOL",
@@ -13660,7 +13664,8 @@
         "THY SK II"
       ],
       "logo_url": "/logos/turk-hava-yollar-ll-t16678.png",
-      "local_logo": "/logos/turk-hava-yollar-ll-t16678.png"
+      "local_logo": "/logos/turk-hava-yollar-ll-t16678.png",
+      "base_name": "Türk Hava Yolları SK ll"
     },
     {
       "internal_name": "YEŞİLYURT",
@@ -13677,7 +13682,8 @@
         "Yeşilyurt Spor Kulübü II"
       ],
       "logo_url": "/logos/yesilyurt-ii-t39639.png",
-      "local_logo": "/logos/yesilyurt-ii-t39639.png"
+      "local_logo": "/logos/yesilyurt-ii-t39639.png",
+      "base_name": "Yeşilyurt Spor Kulübü II"
     },
     {
       "internal_name": "AVRUPA VOLEYBOL GELİŞİM",
@@ -13694,7 +13700,8 @@
         "Avrupa Voleybol Gelişim Spor Kulübü"
       ],
       "logo_url": "/logos/avrupa-voleybol-gelisim-spor-t36149.png",
-      "local_logo": "/logos/avrupa-voleybol-gelisim-spor-t36149.png"
+      "local_logo": "/logos/avrupa-voleybol-gelisim-spor-t36149.png",
+      "base_name": "Avrupa Voleybol Gelişim Spor Kulübü"
     },
     {
       "internal_name": "BÜYÜKÇEKMECE VOLEYBOL AKADEMİ",
@@ -13750,7 +13757,8 @@
         "İBB Spor Kulübü II"
       ],
       "logo_url": "/logos/bb-spor-kulubu-ii-t45548.png",
-      "local_logo": "/logos/bb-spor-kulubu-ii-t45548.png"
+      "local_logo": "/logos/bb-spor-kulubu-ii-t45548.png",
+      "base_name": "İBB Spor Kulübü II"
     },
     {
       "internal_name": "İSTANBUL BİZİMKENT SPOR",
@@ -13895,7 +13903,8 @@
         "LANUEVA KOZMETİK ANADOLU MARMARA"
       ],
       "logo_url": "/logos/anadolu-marmara-sk-t36159.png",
-      "local_logo": "/logos/anadolu-marmara-sk-t36159.png"
+      "local_logo": "/logos/anadolu-marmara-sk-t36159.png",
+      "base_name": "Anadolu Marmara SK"
     },
     {
       "internal_name": "BAYRAMPAŞA BELEDİYE SPOR",
@@ -13932,7 +13941,8 @@
         "ÇEKMEKÖY İSTANBUL SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/cekmekoy-stanbul-sk-t25888.png",
-      "local_logo": "/logos/cekmekoy-stanbul-sk-t25888.png"
+      "local_logo": "/logos/cekmekoy-stanbul-sk-t25888.png",
+      "base_name": "Çekmeköy İstanbul SK"
     },
     {
       "internal_name": "DOĞU AKADEMİ",
@@ -13967,7 +13977,8 @@
         "Fenerbahçe Medicana III"
       ],
       "logo_url": "/logos/fenerbahce-iii-t15576.png",
-      "local_logo": "/logos/fenerbahce-iii-t15576.png"
+      "local_logo": "/logos/fenerbahce-iii-t15576.png",
+      "base_name": "Fenerbahçe III"
     },
     {
       "internal_name": "İSTANBUL ANKA",
@@ -13984,7 +13995,8 @@
         "İstanbul Anka Spor"
       ],
       "logo_url": "/logos/stanbul-anka-spor-t36163.png",
-      "local_logo": "/logos/stanbul-anka-spor-t36163.png"
+      "local_logo": "/logos/stanbul-anka-spor-t36163.png",
+      "base_name": "İstanbul Anka Spor"
     },
     {
       "internal_name": "İSTANBUL ATEŞ SPOR",
@@ -14005,7 +14017,8 @@
         "Urban Care Ateş Spor Kulübü"
       ],
       "logo_url": "/logos/ates-spor-kulubu-t17185.png",
-      "local_logo": "/logos/ates-spor-kulubu-t17185.png"
+      "local_logo": "/logos/ates-spor-kulubu-t17185.png",
+      "base_name": "Ateş Spor Kulübü"
     },
     {
       "internal_name": "KUZEY YILDIZLARI SPEED",
@@ -14044,7 +14057,8 @@
         "Marmara Akademi Spor Kulübü"
       ],
       "logo_url": "/logos/mehmet-erdem-marmara-akademi-t7348.png",
-      "local_logo": "/logos/mehmet-erdem-marmara-akademi-t7348.png"
+      "local_logo": "/logos/mehmet-erdem-marmara-akademi-t7348.png",
+      "base_name": "Marmara Akademi Atletik Spor Kulübü"
     },
     {
       "internal_name": "ATAŞEHİR KARTALLARI",
@@ -14099,7 +14113,8 @@
         "Çengelköy Spor"
       ],
       "logo_url": "/logos/nar-kumasclk-cengelkoy-voleybol-t16876.png",
-      "local_logo": "/logos/nar-kumasclk-cengelkoy-voleybol-t16876.png"
+      "local_logo": "/logos/nar-kumasclk-cengelkoy-voleybol-t16876.png",
+      "base_name": "Çengelköy Voleybol Kulübü"
     },
     {
       "internal_name": "DEV ATAŞEHİR",
@@ -14173,7 +14188,8 @@
         "Toyzz Shop Dinamo Spor"
       ],
       "logo_url": "/logos/dinamo-spor-t32154.png",
-      "local_logo": "/logos/dinamo-spor-t32154.png"
+      "local_logo": "/logos/dinamo-spor-t32154.png",
+      "base_name": "Dinamo Spor"
     },
     {
       "internal_name": "AYVALIK GELİŞİM SPOR",
@@ -14289,7 +14305,8 @@
         "Çan Kale Spor Kulübü"
       ],
       "logo_url": "/logos/can-genclik-kale-spor-kulubu-t6566.png",
-      "local_logo": "/logos/can-genclik-kale-spor-kulubu-t6566.png"
+      "local_logo": "/logos/can-genclik-kale-spor-kulubu-t6566.png",
+      "base_name": "Çan Kale Spor Kulübü"
     },
     {
       "internal_name": "ÇERKEZKÖY VOLEYBOL AKADEMİ",
@@ -14306,7 +14323,8 @@
         "Çerkezköy Voleybol Akademi Spor Kulübü"
       ],
       "logo_url": "/logos/cerkezkoy-voleybol-akademi-t36232.png",
-      "local_logo": "/logos/cerkezkoy-voleybol-akademi-t36232.png"
+      "local_logo": "/logos/cerkezkoy-voleybol-akademi-t36232.png",
+      "base_name": "Çerkezköy Voleybol Akademi Spor Kulübü"
     },
     {
       "internal_name": "ÇORLU BLD. SPOR",
@@ -14326,7 +14344,8 @@
         "ÇORLU BLD. SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/corlu-belediyesi-spor-klubu-t17132.png",
-      "local_logo": "/logos/corlu-belediyesi-spor-klubu-t17132.png"
+      "local_logo": "/logos/corlu-belediyesi-spor-klubu-t17132.png",
+      "base_name": "Çorlu Belediyesi Spor Kulübü"
     },
     {
       "internal_name": "KIRKLARELİ GENÇLİK SPOR",
@@ -14344,7 +14363,8 @@
         "Kırklareli Gençlik Spor Kulübü"
       ],
       "logo_url": "/logos/krklareli-genclik-spor-t40248.png",
-      "local_logo": "/logos/krklareli-genclik-spor-t40248.png"
+      "local_logo": "/logos/krklareli-genclik-spor-t40248.png",
+      "base_name": "Kırklareli Gençlik Spor Kulübü"
     },
     {
       "internal_name": "YEŞİL BAYRAMİÇ",
@@ -14397,7 +14417,8 @@
         "Alka Birlik Rota Spor Kulübü"
       ],
       "logo_url": "/logos/alka-altn-kanatlar-t36237.png",
-      "local_logo": "/logos/alka-altn-kanatlar-t36237.png"
+      "local_logo": "/logos/alka-altn-kanatlar-t36237.png",
+      "base_name": "Alka Altın Kanatlar SK"
     },
     {
       "internal_name": "ARKAS SPOR",
@@ -14415,7 +14436,8 @@
         "Arkas Spor Kulübü"
       ],
       "logo_url": "/logos/arkas-spor-t2979.png",
-      "local_logo": "/logos/arkas-spor-t2979.png"
+      "local_logo": "/logos/arkas-spor-t2979.png",
+      "base_name": "Arkas Spor Kulübü"
     },
     {
       "internal_name": "FORZA SPOR",
@@ -14475,7 +14497,8 @@
         "İnfo Yatırım Karşıyaka II"
       ],
       "logo_url": "/logos/karsyaka-sk-ii-t19819.png",
-      "local_logo": "/logos/karsyaka-sk-ii-t19819.png"
+      "local_logo": "/logos/karsyaka-sk-ii-t19819.png",
+      "base_name": "Karşıyaka SK II"
     },
     {
       "internal_name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -14495,7 +14518,8 @@
         "Manisa Büyükşehir Belediye Spor II"
       ],
       "logo_url": "/logos/manisa-buyuksehir-belediyespor-kulubu-ii-t45562.png",
-      "local_logo": "/logos/manisa-buyuksehir-belediyespor-kulubu-ii-t45562.png"
+      "local_logo": "/logos/manisa-buyuksehir-belediyespor-kulubu-ii-t45562.png",
+      "base_name": "Manisa Büyükşehir Belediyespor Kulübü II"
     },
     {
       "internal_name": "ROTA KOLEJİ",
@@ -14552,7 +14576,8 @@
         "VENÜS SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/venus-t19915.png",
-      "local_logo": "/logos/venus-t19915.png"
+      "local_logo": "/logos/venus-t19915.png",
+      "base_name": "Venüs Spor Kulübü"
     },
     {
       "internal_name": "ALTAY",
@@ -14569,7 +14594,8 @@
         "Altay SK"
       ],
       "logo_url": "/logos/altay-t19765.png",
-      "local_logo": "/logos/altay-t19765.png"
+      "local_logo": "/logos/altay-t19765.png",
+      "base_name": "Altay SK"
     },
     {
       "internal_name": "ALTINAY SPOR",
@@ -14587,7 +14613,8 @@
         "ALTINAY SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/zmir-altnay-spor-t36174.png",
-      "local_logo": "/logos/zmir-altnay-spor-t36174.png"
+      "local_logo": "/logos/zmir-altnay-spor-t36174.png",
+      "base_name": "İzmir Altınay Spor Kulübü"
     },
     {
       "internal_name": "AYDIN BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -14626,7 +14653,8 @@
         "BAYRAKLI BELEDİYESİ SPOR"
       ],
       "logo_url": "/logos/bayrakl-belediye-t19913.png",
-      "local_logo": "/logos/bayrakl-belediye-t19913.png"
+      "local_logo": "/logos/bayrakl-belediye-t19913.png",
+      "base_name": "Bayraklı Belediyesi Spor Kulübü"
     },
     {
       "internal_name": "EFOR GENÇLİK",
@@ -14696,7 +14724,8 @@
         "POLAT GROUP DİDİM BELEDİYESPOR KULÜBÜ"
       ],
       "logo_url": "/logos/polat-group-didim-spor-kulubu-t24704.png",
-      "local_logo": "/logos/polat-group-didim-spor-kulubu-t24704.png"
+      "local_logo": "/logos/polat-group-didim-spor-kulubu-t24704.png",
+      "base_name": "Polat Group Didim Belediyespor Kulübü"
     },
     {
       "internal_name": "SÖKE BELEDİYE SALDOS VOLEYBOL",
@@ -14772,7 +14801,8 @@
         "07 MEGA SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/07-mega-spor-kulubu-t53610.png",
-      "local_logo": "/logos/07-mega-spor-kulubu-t53610.png"
+      "local_logo": "/logos/07-mega-spor-kulubu-t53610.png",
+      "base_name": "07 Mega Spor Kulübü II"
     },
     {
       "internal_name": "AKDENİZ BİLGİ SPOR",
@@ -14813,7 +14843,8 @@
         "GÜRAL PREMİER ANTALYASPOR"
       ],
       "logo_url": "/logos/antalyaspor-t7008.png",
-      "local_logo": "/logos/antalyaspor-t7008.png"
+      "local_logo": "/logos/antalyaspor-t7008.png",
+      "base_name": "Antalyaspor"
     },
     {
       "internal_name": "BAHÇEŞEHİR KOLEJİ DALAMAN BLD.",
@@ -14928,7 +14959,8 @@
         "Yesprint Antalya Açı Koleji"
       ],
       "logo_url": "/logos/antalya-ac-koleji-gsk-t19999.png",
-      "local_logo": "/logos/antalya-ac-koleji-gsk-t19999.png"
+      "local_logo": "/logos/antalya-ac-koleji-gsk-t19999.png",
+      "base_name": "Antalya Açı Koleji Spor Kulübü"
     },
     {
       "internal_name": "BURSA FETHİYE 1973 SPOR",
@@ -14946,7 +14978,8 @@
         "Bursa Fethiye 1973 Spor Kulübü"
       ],
       "logo_url": "/logos/fethiye-1973-spor-t40629.png",
-      "local_logo": "/logos/fethiye-1973-spor-t40629.png"
+      "local_logo": "/logos/fethiye-1973-spor-t40629.png",
+      "base_name": "Bursa Fethiye 1973 Spor Kulübü"
     },
     {
       "internal_name": "EKER SPOR",
@@ -14964,7 +14997,8 @@
         "EKER SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/ekerspor-t53368.png",
-      "local_logo": "/logos/ekerspor-t53368.png"
+      "local_logo": "/logos/ekerspor-t53368.png",
+      "base_name": "Eker Spor Kulübü"
     },
     {
       "internal_name": "ESKİŞEHİR PEYMAN SPOR",
@@ -14984,7 +15018,8 @@
         "ESKİŞEHİR PEYMAN SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/eskisehir-peyman-sk-t17180.png",
-      "local_logo": "/logos/eskisehir-peyman-sk-t17180.png"
+      "local_logo": "/logos/eskisehir-peyman-sk-t17180.png",
+      "base_name": "Eskişehir Peyman SK"
     },
     {
       "internal_name": "ESKİŞEHİR ŞEHİR KOLEJİ EĞT. KÜLTÜR",
@@ -15020,7 +15055,8 @@
         "GEMLİK İSTİKLAL SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/gemlik-stiklal-spor-t32159.png",
-      "local_logo": "/logos/gemlik-stiklal-spor-t32159.png"
+      "local_logo": "/logos/gemlik-stiklal-spor-t32159.png",
+      "base_name": "Gemlik İstiklal Spor Kulübü"
     },
     {
       "internal_name": "KARACABEY BELEDİYE",
@@ -15076,7 +15112,8 @@
         "Ortakçı Orhaniyespor Voleybol"
       ],
       "logo_url": "/logos/negol-orhaniye-voleybol-sk-t17193.png",
-      "local_logo": "/logos/negol-orhaniye-voleybol-sk-t17193.png"
+      "local_logo": "/logos/negol-orhaniye-voleybol-sk-t17193.png",
+      "base_name": "İnegöl Orhaniye Voleybol SK"
     },
     {
       "internal_name": "MG SPOR",
@@ -15113,7 +15150,8 @@
         "Bolu Atatürk Anadolu Lisesi Spor Kulübü"
       ],
       "logo_url": "/logos/bolu-voleybol-spor-kulubu-t13647.png",
-      "local_logo": "/logos/bolu-voleybol-spor-kulubu-t13647.png"
+      "local_logo": "/logos/bolu-voleybol-spor-kulubu-t13647.png",
+      "base_name": "Bolu Voleybol Spor Kulübü"
     },
     {
       "internal_name": "BÜYÜK KARTEPE SPOR",
@@ -15149,7 +15187,8 @@
         "Cadence Boya Gölcük İhsaniye Spor Kulübü"
       ],
       "logo_url": "/logos/golcuk-hsaniye-spor-kulubu-t13491.png",
-      "local_logo": "/logos/golcuk-hsaniye-spor-kulubu-t13491.png"
+      "local_logo": "/logos/golcuk-hsaniye-spor-kulubu-t13491.png",
+      "base_name": "Gölcük İhsaniye Spor Kulübü"
     },
     {
       "internal_name": "DÜZCE 1907 SPOR",
@@ -15206,7 +15245,8 @@
         "Gebze Gençlik Voleybol Kulübü"
       ],
       "logo_url": "/logos/gebze-genclik-ve-spor-sk-t40247.png",
-      "local_logo": "/logos/gebze-genclik-ve-spor-sk-t40247.png"
+      "local_logo": "/logos/gebze-genclik-ve-spor-sk-t40247.png",
+      "base_name": "Gebze Gençlik Voleybol Kulübü"
     },
     {
       "internal_name": "KARABÜK GENÇLİK SPOR",
@@ -15224,7 +15264,8 @@
         "KARABÜK GENÇLİK SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/karabuk-genclik-ve-spor-kulubu-t23253.png",
-      "local_logo": "/logos/karabuk-genclik-ve-spor-kulubu-t23253.png"
+      "local_logo": "/logos/karabuk-genclik-ve-spor-kulubu-t23253.png",
+      "base_name": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü"
     },
     {
       "internal_name": "KOCAELİ NİCOMEDİA AKADEMİ",
@@ -15239,7 +15280,8 @@
       "verified_at": "2026-10-09",
       "aliases": [
         "Nicomedia Akademi Spor Kulübü"
-      ]
+      ],
+      "base_name": "Nicomedia Akademi Spor Kulübü"
     },
     {
       "internal_name": "KOCAELİ VOLEYBOL AKADEMİ",
@@ -15311,7 +15353,8 @@
         "Ankara Barosu Spor Kulübü"
       ],
       "logo_url": "/logos/ankara-barosu-voleybol-t36080.png",
-      "local_logo": "/logos/ankara-barosu-voleybol-t36080.png"
+      "local_logo": "/logos/ankara-barosu-voleybol-t36080.png",
+      "base_name": "Ankara Barosu Spor Kulübü"
     },
     {
       "internal_name": "ANKARA DSİ",
@@ -15348,7 +15391,8 @@
         "Çayyolu Sportsa Spor Kulübü"
       ],
       "logo_url": "/logos/sportsa-academy-volleyball-t13948.png",
-      "local_logo": "/logos/sportsa-academy-volleyball-t13948.png"
+      "local_logo": "/logos/sportsa-academy-volleyball-t13948.png",
+      "base_name": "Çayyolu Sportsa Spor Kulübü"
     },
     {
       "internal_name": "ERYAMAN GELİŞİM",
@@ -15366,7 +15410,8 @@
         "Eryaman Gelişim SK"
       ],
       "logo_url": "/logos/eryaman-gelisim-sk-t13588.png",
-      "local_logo": "/logos/eryaman-gelisim-sk-t13588.png"
+      "local_logo": "/logos/eryaman-gelisim-sk-t13588.png",
+      "base_name": "Eryaman Gelişim SK"
     },
     {
       "internal_name": "GÖLBAŞI İNCEK SPOR",
@@ -15385,7 +15430,8 @@
         "Gölbaşı İncek Spor Kulübü"
       ],
       "logo_url": "/logos/golbas-ncek-spor-kulubu-t30620.png",
-      "local_logo": "/logos/golbas-ncek-spor-kulubu-t30620.png"
+      "local_logo": "/logos/golbas-ncek-spor-kulubu-t30620.png",
+      "base_name": "Gölbaşı İncek Spor Kulübü"
     },
     {
       "internal_name": "MISIROĞLU BEYTEPE",
@@ -15422,7 +15468,8 @@
         "MKE Ankaragücü Astor"
       ],
       "logo_url": "/logos/mke-ankaragucu-t2497.png",
-      "local_logo": "/logos/mke-ankaragucu-t2497.png"
+      "local_logo": "/logos/mke-ankaragucu-t2497.png",
+      "base_name": "MKE Ankaragücü"
     },
     {
       "internal_name": "TVF SPOR LİSESİ",
@@ -15457,7 +15504,8 @@
         "Vega Atletik Spor Kulübü"
       ],
       "logo_url": "/logos/vega-atletik-spor-t36065.png",
-      "local_logo": "/logos/vega-atletik-spor-t36065.png"
+      "local_logo": "/logos/vega-atletik-spor-t36065.png",
+      "base_name": "Vega Atletik Spor Kulübü"
     },
     {
       "internal_name": "BAŞKENT ARMA",
@@ -15474,7 +15522,8 @@
         "Başkent Arma Spor"
       ],
       "logo_url": "/logos/arma-voleybol-t32331.png",
-      "local_logo": "/logos/arma-voleybol-t32331.png"
+      "local_logo": "/logos/arma-voleybol-t32331.png",
+      "base_name": "Başkent Arma Spor"
     },
     {
       "internal_name": "BAŞKENT ZİRVE",
@@ -15527,7 +15576,8 @@
         "English Time Spor Kulübü"
       ],
       "logo_url": "/logos/english-time-spor-t36069.png",
-      "local_logo": "/logos/english-time-spor-t36069.png"
+      "local_logo": "/logos/english-time-spor-t36069.png",
+      "base_name": "English Time Spor Kulübü"
     },
     {
       "internal_name": "ETİMESGUT BLD. GELİŞİM",
@@ -15546,7 +15596,8 @@
         "ETİMESGUT BELEDİYE GELİŞİM"
       ],
       "logo_url": "/logos/etimesgut-belediyesi-gelisim-sk-t30345.png",
-      "local_logo": "/logos/etimesgut-belediyesi-gelisim-sk-t30345.png"
+      "local_logo": "/logos/etimesgut-belediyesi-gelisim-sk-t30345.png",
+      "base_name": "Etimesgut Belediyesi Voleybol Kulübü"
     },
     {
       "internal_name": "İLBANK",
@@ -15563,7 +15614,8 @@
         "İlbank III"
       ],
       "logo_url": "/logos/lbank-iii-t40631.png",
-      "local_logo": "/logos/lbank-iii-t40631.png"
+      "local_logo": "/logos/lbank-iii-t40631.png",
+      "base_name": "İlbank III"
     },
     {
       "internal_name": "TED ANKARA KOLEJLİLER",
@@ -15598,7 +15650,8 @@
         "YEDİDAĞ SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/yedidagspor-t23365.png",
-      "local_logo": "/logos/yedidagspor-t23365.png"
+      "local_logo": "/logos/yedidagspor-t23365.png",
+      "base_name": "Yedidağ Spor Kulübü"
     },
     {
       "internal_name": "ADANA B.ŞEHİR BLD. SPOR",
@@ -15620,7 +15673,8 @@
         "Adana Büyükşehir Belediyespor"
       ],
       "logo_url": "/logos/adana-bsehir-bld-t13590.png",
-      "local_logo": "/logos/adana-bsehir-bld-t13590.png"
+      "local_logo": "/logos/adana-bsehir-bld-t13590.png",
+      "base_name": "Adana Büyükşehir Belediyespor Kulübü"
     },
     {
       "internal_name": "ADANA SPORCU EĞİTİM SPOR",
@@ -15639,7 +15693,8 @@
         "ADANA SPOR KULÜBÜCU EĞİTİM SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/adana-sporcu-egitim-merkezi-t30840.png",
-      "local_logo": "/logos/adana-sporcu-egitim-merkezi-t30840.png"
+      "local_logo": "/logos/adana-sporcu-egitim-merkezi-t30840.png",
+      "base_name": "Adana Sporcu Eğitim Merkezi Spor Kulübü"
     },
     {
       "internal_name": "ADANA T.D.S.",
@@ -15657,7 +15712,8 @@
         "ATDSK"
       ],
       "logo_url": "/logos/adana-tenis-dag-ve-su-sporlar-kulubu-t36049.png",
-      "local_logo": "/logos/adana-tenis-dag-ve-su-sporlar-kulubu-t36049.png"
+      "local_logo": "/logos/adana-tenis-dag-ve-su-sporlar-kulubu-t36049.png",
+      "base_name": "Adana Tenis Dağ ve Su Sporları Kulübü"
     },
     {
       "internal_name": "EREĞLİ SÜMER SPOR",
@@ -15715,7 +15771,8 @@
         "VOLGEM Spor Kulübü"
       ],
       "logo_url": "/logos/voleybol-gelisim-egitim-merkezi-t36208.png",
-      "local_logo": "/logos/voleybol-gelisim-egitim-merkezi-t36208.png"
+      "local_logo": "/logos/voleybol-gelisim-egitim-merkezi-t36208.png",
+      "base_name": "VOLGEM Spor Kulübü"
     },
     {
       "internal_name": "OKURA LOJİSTİK MERSİN İHTİSAS",
@@ -15736,7 +15793,8 @@
         "Yenişehir Belediyesi Mersin İhtisas Spor Kulübü"
       ],
       "logo_url": "/logos/okura-lojistik-mersin-htisas-yenisehir-bld-t22317.png",
-      "local_logo": "/logos/okura-lojistik-mersin-htisas-yenisehir-bld-t22317.png"
+      "local_logo": "/logos/okura-lojistik-mersin-htisas-yenisehir-bld-t22317.png",
+      "base_name": "Mersin İhtisas Spor Kulübü"
     },
     {
       "internal_name": "TARSUS AMERİKAN KOLEJİ",
@@ -15790,7 +15848,8 @@
         "Yenişehir Gençlerbirliği Spor Kulübü"
       ],
       "logo_url": "/logos/mersin-yenisehir-genclerbirligi-t36209.png",
-      "local_logo": "/logos/mersin-yenisehir-genclerbirligi-t36209.png"
+      "local_logo": "/logos/mersin-yenisehir-genclerbirligi-t36209.png",
+      "base_name": "Yenişehir Gençlerbirliği Spor Kulübü"
     },
     {
       "internal_name": "52 ÇAMLIK SPOR",
@@ -15811,7 +15870,8 @@
         "52 Çamlık Spor Kulübü"
       ],
       "logo_url": "/logos/sigortamdeniz-52-camlk-spor-t7344.png",
-      "local_logo": "/logos/sigortamdeniz-52-camlk-spor-t7344.png"
+      "local_logo": "/logos/sigortamdeniz-52-camlk-spor-t7344.png",
+      "base_name": "52 Çamlık Spor"
     },
     {
       "internal_name": "AKÇA GRUP OSMANCIK BLD.",
@@ -15831,7 +15891,8 @@
         "Osmancık Belediyespor"
       ],
       "logo_url": "/logos/osmanck-belediyespor-t10378.png",
-      "local_logo": "/logos/osmanck-belediyespor-t10378.png"
+      "local_logo": "/logos/osmanck-belediyespor-t10378.png",
+      "base_name": "Osmancık Belediyespor"
     },
     {
       "internal_name": "BEŞİKDÜZÜ SPOR",
@@ -15885,7 +15946,8 @@
         "Superpool Fındıklı 1974 Spor Kulübü"
       ],
       "logo_url": "/logos/fndkl-1974-spor-kulubu-t37153.png",
-      "local_logo": "/logos/fndkl-1974-spor-kulubu-t37153.png"
+      "local_logo": "/logos/fndkl-1974-spor-kulubu-t37153.png",
+      "base_name": "Fındıklı 1974 Spor Kulübü"
     },
     {
       "internal_name": "HOPA BELEDİYE",
@@ -15922,7 +15984,8 @@
         "Samsunspor"
       ],
       "logo_url": "/logos/samsunspor-t31533.png",
-      "local_logo": "/logos/samsunspor-t31533.png"
+      "local_logo": "/logos/samsunspor-t31533.png",
+      "base_name": "Samsunspor"
     },
     {
       "internal_name": "NOVA SPOR",
@@ -15941,7 +16004,8 @@
         "NOVA SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/kanarya-55-spor-kulubu-t45377.png",
-      "local_logo": "/logos/kanarya-55-spor-kulubu-t45377.png"
+      "local_logo": "/logos/kanarya-55-spor-kulubu-t45377.png",
+      "base_name": "Nova Spor Kulübü"
     },
     {
       "internal_name": "RİZE DNZ SPOR",
@@ -15961,7 +16025,8 @@
         "RİZE DNZ SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/rize-endustri-meslek-spor-t36220.png",
-      "local_logo": "/logos/rize-endustri-meslek-spor-t36220.png"
+      "local_logo": "/logos/rize-endustri-meslek-spor-t36220.png",
+      "base_name": "Rize Endüstri Meslek Spor"
     },
     {
       "internal_name": "ANTEPİA",
@@ -15998,7 +16063,8 @@
         "ELAZIĞ BELEDİYE SPOR"
       ],
       "logo_url": "/logos/elazg-belediyesi-t20428.png",
-      "local_logo": "/logos/elazg-belediyesi-t20428.png"
+      "local_logo": "/logos/elazg-belediyesi-t20428.png",
+      "base_name": "Elazığ Belediyesi SK"
     },
     {
       "internal_name": "FORLİVA KAYSERİ ATLETİK SPOR",
@@ -16021,7 +16087,8 @@
         "Kayseri BRN Yatak Voleybol Kulübü"
       ],
       "logo_url": "/logos/kayseri-atletik-spor-kulubu-t8654.png",
-      "local_logo": "/logos/kayseri-atletik-spor-kulubu-t8654.png"
+      "local_logo": "/logos/kayseri-atletik-spor-kulubu-t8654.png",
+      "base_name": "Kayseri Atletik Spor Kulübü"
     },
     {
       "internal_name": "GAZİANTEP BLD. SPOR",
@@ -16041,7 +16108,8 @@
         "GAZİANTEP BLD. SPOR KULÜBÜ"
       ],
       "logo_url": "/logos/gaziantep-belediye-sk-t28164.png",
-      "local_logo": "/logos/gaziantep-belediye-sk-t28164.png"
+      "local_logo": "/logos/gaziantep-belediye-sk-t28164.png",
+      "base_name": "Gaziantep Büyükşehir Belediyespor"
     },
     {
       "internal_name": "KAHRAMANMARAŞ BÜYÜKŞEHİR BLD.",
@@ -16097,7 +16165,8 @@
         "KAYSERİ VOLEYBOL"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "KVK Voleybol Kulübü"
     },
     {
       "internal_name": "MALATYA VOLEYBOL",
@@ -16153,7 +16222,8 @@
         "Ekol Spor Kulübü"
       ],
       "logo_url": "/logos/elazg-ekol-spor-t36123.png",
-      "local_logo": "/logos/elazg-ekol-spor-t36123.png"
+      "local_logo": "/logos/elazg-ekol-spor-t36123.png",
+      "base_name": "Ekol Spor Kulübü"
     },
     {
       "internal_name": "NİCER HOTEL VOLEYBOL",
@@ -16171,7 +16241,8 @@
         "Galip Demirel Ortaokulu Spor Kulübü"
       ],
       "logo_url": "/logos/nicer-hotel-voleybol-t20783.png",
-      "local_logo": "/logos/nicer-hotel-voleybol-t20783.png"
+      "local_logo": "/logos/nicer-hotel-voleybol-t20783.png",
+      "base_name": "Nicer Hotel Voleybol Kulübü"
     },
     {
       "internal_name": "ZEUGMA GAZİANTEP SPOR",
@@ -16230,7 +16301,8 @@
         "Diyarbakır Voleybolcular Spor Kulübü"
       ],
       "logo_url": "/logos/voleybolcular-spor-kulubu-t36118.png",
-      "local_logo": "/logos/voleybolcular-spor-kulubu-t36118.png"
+      "local_logo": "/logos/voleybolcular-spor-kulubu-t36118.png",
+      "base_name": "Diyarbakır Voleybolcular Spor Kulübü"
     },
     {
       "internal_name": "HAKKARİ SPORTİF FAALİYETLER",
@@ -16267,7 +16339,8 @@
         "Margenç Spor"
       ],
       "logo_url": "/logos/mardin-margenc-spor-t28165.png",
-      "local_logo": "/logos/mardin-margenc-spor-t28165.png"
+      "local_logo": "/logos/mardin-margenc-spor-t28165.png",
+      "base_name": "Margenç Spor Kulübü"
     },
     {
       "internal_name": "MEGARON İNŞAAT",
@@ -16284,7 +16357,8 @@
         "Megaron İnşaat Diyarbakır Spor Kulübü"
       ],
       "logo_url": "/logos/megaron-nsaat-diyarbakr-spor-kulubu-t45535.png",
-      "local_logo": "/logos/megaron-nsaat-diyarbakr-spor-kulubu-t45535.png"
+      "local_logo": "/logos/megaron-nsaat-diyarbakr-spor-kulubu-t45535.png",
+      "base_name": "Megaron İnşaat Diyarbakır Spor Kulübü"
     },
     {
       "internal_name": "MUŞ 1071 AKADEMİİ",
@@ -16302,7 +16376,8 @@
         "Muş 1071 Akademii Spor Kulübü"
       ],
       "logo_url": "/logos/mus-olimpik-spor-kulubu-t32179.png",
-      "local_logo": "/logos/mus-olimpik-spor-kulubu-t32179.png"
+      "local_logo": "/logos/mus-olimpik-spor-kulubu-t32179.png",
+      "base_name": "Muş 1071 Akademii Spor Kulübü"
     },
     {
       "internal_name": "SİLOPİ BLD. SPORTİF FAALİYETLER",
@@ -16341,7 +16416,8 @@
         "Silopi Gelişim Faaliyetleri Spor Kulübü"
       ],
       "logo_url": "/logos/silopi-gelisim-faaliyetleri-t20790.png",
-      "local_logo": "/logos/silopi-gelisim-faaliyetleri-t20790.png"
+      "local_logo": "/logos/silopi-gelisim-faaliyetleri-t20790.png",
+      "base_name": "Silopi Gelişim Faaliyetleri Spor Kulübü"
     },
     {
       "internal_name": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
@@ -16360,7 +16436,8 @@
         "ÇOMÜ Spor Kulübü"
       ],
       "logo_url": "/logos/canakkale-onsekiz-mart-universitesi-t37223.png",
-      "local_logo": "/logos/canakkale-onsekiz-mart-universitesi-t37223.png"
+      "local_logo": "/logos/canakkale-onsekiz-mart-universitesi-t37223.png",
+      "base_name": "Çanakkale Onsekiz Mart Üniversitesi Spor Kulübü"
     },
     {
       "internal_name": "Akademi Atletik",
@@ -16422,7 +16499,8 @@
         "ALP SPOR KULÜBÜ"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "İstanbul Alp Spor Kulübü"
     },
     {
       "internal_name": "ASYA KARTALLARI KAMARİN SPOR",
@@ -16442,7 +16520,8 @@
         "Kamarin Spor Kulübü"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "Kamarin Spor Kulübü"
     },
     {
       "internal_name": "MUĞLATÜRK FETHİYE ZİRVE",
@@ -16462,7 +16541,8 @@
         "Uysallar Oto Fethiye Zirve Spor Kulübü"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "Fethiye Zirve Spor Kulübü"
     },
     {
       "internal_name": "PTT",
@@ -16498,7 +16578,8 @@
         "Ankara AHTO Spor Kulübü"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "Ahmet Hamdi Tanpınar Ortaokulu SK"
     },
     {
       "internal_name": "TEK METAL SPORTİF",
@@ -16518,7 +16599,8 @@
         "Tek Metal Sportif SK"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "TMS Voleybol Spor Kulübü"
     },
     {
       "internal_name": "PARS AKADEMİ",
@@ -16538,7 +16620,8 @@
         "Sivas Toprak Gayrimenkul Pars Akademi Spor Kulübü"
       ],
       "logo_url": "/logos/pars-akademi-spor-t36227.png",
-      "local_logo": "/logos/pars-akademi-spor-t36227.png"
+      "local_logo": "/logos/pars-akademi-spor-t36227.png",
+      "base_name": "Sivas Pars Akademi Spor Kulübü"
     },
     {
       "internal_name": "MARDİN DERİK ROTA",
@@ -16794,7 +16877,8 @@
         "MKE Ankaragücü Astor"
       ],
       "logo_url": "/logos/mke-ankaragucu-t2497.png",
-      "local_logo": "/logos/mke-ankaragucu-t2497.png"
+      "local_logo": "/logos/mke-ankaragucu-t2497.png",
+      "base_name": "MKE Ankaragücü"
     },
     {
       "internal_name": "MEDİA FİRST TEK METAL SPORTİF",
@@ -16812,7 +16896,8 @@
         "Media First TMS Voleybol Spor Kulübü"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "TMS Voleybol Spor Kulübü"
     },
     {
       "internal_name": "Büyükşehir Belediye Sk (A)",
@@ -19206,7 +19291,8 @@
         "Urban Care Ateş Spor Kulübü"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "Ateş Spor Kulübü"
     },
     {
       "internal_name": "SUPERPOOL FINDIKLI 1974",
@@ -19223,7 +19309,8 @@
         "Superpool Fındıklı 1974 Spor Kulübü"
       ],
       "logo_url": null,
-      "local_logo": null
+      "local_logo": null,
+      "base_name": "Fındıklı 1974 Spor Kulübü"
     },
     {
       "internal_name": "ANADOLUGÜCÜ",
@@ -22977,7 +23064,8 @@
       "aliases": [
         "Fenerbahçe Medicana",
         "FENERBAHÇE MEDICANA"
-      ]
+      ],
+      "base_name": "Fenerbahçe"
     },
     {
       "internal_name": "TÜRK HAVA YOLLARI",
@@ -23013,7 +23101,8 @@
       "aliases": [
         "Eczacıbaşı Peron İstanbul",
         "ECZACIBAŞI PERON İSTANBUL"
-      ]
+      ],
+      "base_name": "Eczacıbaşı Spor Kulübü"
     },
     {
       "internal_name": "ARAS KARGO",
@@ -23031,7 +23120,8 @@
       "aliases": [
         "Aras Kargo Spor Kulübü",
         "ARAS KARGO"
-      ]
+      ],
+      "base_name": "Aras Kargo Spor Kulübü"
     },
     {
       "internal_name": "GÖZTEPE YUPPO",
@@ -23049,7 +23139,8 @@
       "aliases": [
         "Göztepe Yuppo",
         "GÖZTEPE YUPPO"
-      ]
+      ],
+      "base_name": "Göztepe SK"
     },
     {
       "internal_name": "KUZEYBORU",
@@ -23067,7 +23158,8 @@
       "aliases": [
         "Kuzeyboru",
         "KUZEYBORU"
-      ]
+      ],
+      "base_name": "Kuzeyboru"
     },
     {
       "internal_name": "GALATASARAY DAIKIN",
@@ -23085,7 +23177,8 @@
       "aliases": [
         "Galatasaray Daikin",
         "GALATASARAY DAIKIN"
-      ]
+      ],
+      "base_name": "Galatasaray"
     },
     {
       "internal_name": "BEŞİKTAŞ",
@@ -23103,7 +23196,8 @@
       "aliases": [
         "Beşiktaş",
         "BEŞİKTAŞ"
-      ]
+      ],
+      "base_name": "Beşiktaş"
     },
     {
       "internal_name": "İLBANK",
@@ -23121,7 +23215,8 @@
       "aliases": [
         "İlbank",
         "İLBANK"
-      ]
+      ],
+      "base_name": "İlbank"
     },
     {
       "internal_name": "ZEREN SPOR",
@@ -23157,7 +23252,8 @@
       "aliases": [
         "Nilüfer Belediyespor Eker",
         "NİLÜFER BELEDİYESPOR EKER"
-      ]
+      ],
+      "base_name": "Nilüfer Belediyespor"
     },
     {
       "internal_name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -23175,7 +23271,8 @@
       "aliases": [
         "Manisa Büyükşehir Belediyespor Kulübü",
         "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR"
-      ]
+      ],
+      "base_name": "Manisa Büyükşehir Belediyespor Kulübü"
     },
     {
       "internal_name": "SİNNADA HOTELS AFYON BELEDİYE YÜNTAŞ",
@@ -23193,7 +23290,8 @@
       "aliases": [
         "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
         "SİNNADA HOTELS AFYON BELEDİYE YÜNTAŞ"
-      ]
+      ],
+      "base_name": "Afyon Belediye Yüntaş Spor Kulübü"
     },
     {
       "internal_name": "BAHÇELİEVLER BELEDİYE SPOR",
@@ -23211,7 +23309,8 @@
       "aliases": [
         "Bahçelievler Belediyespor",
         "BAHÇELİEVLER BELEDİYE SPOR"
-      ]
+      ],
+      "base_name": "Bahçelievler Belediyespor"
     },
     {
       "internal_name": "KARŞIYAKA",
@@ -23229,7 +23328,8 @@
       "aliases": [
         "Endo Karşıyaka",
         "KARŞIYAKA"
-      ]
+      ],
+      "base_name": "Karşıyaka SK"
     },
     {
       "internal_name": "DENİZLİ BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -23247,7 +23347,8 @@
       "aliases": [
         "Denizli Büyükşehir Belediyespor",
         "DENİZLİ BÜYÜKŞEHİR BELEDİYE SPOR"
-      ]
+      ],
+      "base_name": "Denizli Büyükşehir Belediyespor"
     },
     {
       "internal_name": "YEŞİLYURT",
@@ -23265,7 +23366,8 @@
       "aliases": [
         "Yeşilyurt Spor Kulübü",
         "YEŞİLYURT"
-      ]
+      ],
+      "base_name": "Yeşilyurt Spor Kulübü"
     },
     {
       "internal_name": "AYDIN BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -23283,7 +23385,8 @@
       "aliases": [
         "Aydın Büyükşehir Belediyespor",
         "AYDIN BÜYÜKŞEHİR BELEDİYE SPOR"
-      ]
+      ],
+      "base_name": "Aydın Büyükşehir Belediyespor"
     },
     {
       "internal_name": "İBB SPOR KULÜBÜ",
@@ -23301,7 +23404,8 @@
       "aliases": [
         "İBB Spor Kulübü",
         "İBB SPOR KULÜBÜ"
-      ]
+      ],
+      "base_name": "İBB Spor Kulübü"
     },
     {
       "internal_name": "ECZACIBAŞI",
@@ -23319,7 +23423,8 @@
       "aliases": [
         "Eczacıbaşı II",
         "ECZACIBAŞI"
-      ]
+      ],
+      "base_name": "Eczacıbaşı II"
     },
     {
       "internal_name": "AKHİSAR BELEDİYESPOR",
@@ -23337,7 +23442,8 @@
       "aliases": [
         "Akhisar Belediyespor Kulübü",
         "AKHİSAR BELEDİYESPOR"
-      ]
+      ],
+      "base_name": "Akhisar Belediyespor Kulübü"
     },
     {
       "internal_name": "BODRUM BELEDİYESİ BODRUMSPOR",
@@ -23355,7 +23461,8 @@
       "aliases": [
         "Bodrum Belediyesi Bodrumspor",
         "BODRUM BELEDİYESİ BODRUMSPOR"
-      ]
+      ],
+      "base_name": "Bodrum Belediyesi Bodrumspor"
     },
     {
       "internal_name": "VAKIFBANK",
@@ -23391,7 +23498,8 @@
       "aliases": [
         "İzmir DSİ Spor",
         "İZMİR DSİ"
-      ]
+      ],
+      "base_name": "İzmir DSİ Spor"
     },
     {
       "internal_name": "ATEŞ WIND POWER BERGAMA BELEDİYESİ SPOR",
@@ -23409,7 +23517,8 @@
       "aliases": [
         "Ateş Wind Power Bergama Belediyespor",
         "ATEŞ WIND POWER BERGAMA BELEDİYESİ SPOR"
-      ]
+      ],
+      "base_name": "Bergama Belediyesi Spor Kulübü"
     },
     {
       "internal_name": "FENERBAHÇE MEDICANA",
@@ -23427,7 +23536,8 @@
       "aliases": [
         "Fenerbahçe Medicana II",
         "FENERBAHÇE MEDICANA"
-      ]
+      ],
+      "base_name": "Fenerbahçe ll"
     },
     {
       "internal_name": "ALTINORDU",
@@ -23445,7 +23555,8 @@
       "aliases": [
         "Altınordu Voleybol",
         "ALTINORDU"
-      ]
+      ],
+      "base_name": "Altınordu Voleybol"
     },
     {
       "internal_name": "MERİNOS VOLEYBOL",
@@ -23463,7 +23574,8 @@
       "aliases": [
         "Merinos SK",
         "MERİNOS VOLEYBOL"
-      ]
+      ],
+      "base_name": "Merinos SK"
     },
     {
       "internal_name": "KUZEYBORU MAXİPİPE SPOR",
@@ -23481,7 +23593,8 @@
       "aliases": [
         "Kuzeyboru Maxipipe Spor Kulübü",
         "KUZEYBORU MAXİPİPE SPOR"
-      ]
+      ],
+      "base_name": "Kuzeyboru Maxipipe Spor Kulübü"
     },
     {
       "internal_name": "PTT",
@@ -23499,7 +23612,8 @@
       "aliases": [
         "PTT Spor",
         "PTT"
-      ]
+      ],
+      "base_name": "PTT Spor"
     },
     {
       "internal_name": "07 MEGA SPOR",
@@ -23517,7 +23631,8 @@
       "aliases": [
         "07 Mega Spor Kulübü",
         "07 MEGA SPOR"
-      ]
+      ],
+      "base_name": "07 Mega Spor Kulübü"
     },
     {
       "internal_name": "MURATPAŞA BLD. AÇI KOLEJİ",
@@ -23535,7 +23650,8 @@
       "aliases": [
         "Muratpaşa Belediyespor Açı Koleji",
         "MURATPAŞA BLD. AÇI KOLEJİ"
-      ]
+      ],
+      "base_name": "Muratpaşa Belediyespor"
     },
     {
       "internal_name": "KARAYOLLARI",
@@ -23553,7 +23669,8 @@
       "aliases": [
         "Karayolları Spor Kulübü",
         "KARAYOLLARI"
-      ]
+      ],
+      "base_name": "Karayolları Spor Kulübü"
     },
     {
       "internal_name": "İBA KİMYA TED ANKARA KOLEJLİLER",
@@ -23571,7 +23688,8 @@
       "aliases": [
         "İba Kimya TED Ankara Kolejliler",
         "İBA KİMYA TED ANKARA KOLEJLİLER"
-      ]
+      ],
+      "base_name": "TED Ankara Kolejliler"
     },
     {
       "internal_name": "TRENDY HOTELS MANAVGAT BELEDİYE SPOR",
@@ -23607,7 +23725,8 @@
       "aliases": [
         "Sakarya Voleybol SK",
         "SAKARYA VOLEYBOL"
-      ]
+      ],
+      "base_name": "Sakarya Voleybol SK"
     },
     {
       "internal_name": "BÜYÜKŞEHİR BELEDİYESİ ANKARA SPOR",
@@ -23625,7 +23744,8 @@
       "aliases": [
         "Ankara Büyükşehir Belediyesi Spor Kulübü",
         "BÜYÜKŞEHİR BELEDİYESİ ANKARA SPOR"
-      ]
+      ],
+      "base_name": "Ankara Büyükşehir Belediyesi Spor Kulübü"
     },
     {
       "internal_name": "NİLÜFER BELEDİYESPOR",
@@ -23643,7 +23763,8 @@
       "aliases": [
         "Nilüfer Belediyespor II",
         "NİLÜFER BELEDİYESPOR"
-      ]
+      ],
+      "base_name": "Nilüfer Belediyespor II"
     },
     {
       "internal_name": "İLBANK",
@@ -23661,7 +23782,8 @@
       "aliases": [
         "İlbank ll",
         "İLBANK"
-      ]
+      ],
+      "base_name": "İlbank ll"
     },
     {
       "internal_name": "ALFEMO ZEREN SPOR",
@@ -23679,7 +23801,8 @@
       "aliases": [
         "Alfemo Zeren Spor",
         "ALFEMO ZEREN SPOR"
-      ]
+      ],
+      "base_name": "Zeren Spor Kulübü II"
     },
     {
       "internal_name": "SİGORTA SHOP SPOR",
@@ -23697,7 +23820,8 @@
       "aliases": [
         "Sigorta Shop Spor Kulübü",
         "SİGORTA SHOP SPOR"
-      ]
+      ],
+      "base_name": "Sigorta Shop Spor Kulübü"
     }
   ],
   "leagues": [

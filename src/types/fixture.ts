@@ -114,6 +114,7 @@ export interface VolleyboxMapping {
   city?: string;
   city_slug?: string;
   matched_as: string;
+  base_name?: string;
   volleybox_url: string;
   age_category: "U18" | "U16" | null;
   confidence: VolleyboxConfidence;
@@ -131,6 +132,7 @@ export interface VolleyboxLeagueMapping {
   city?: string;
   city_slug?: string;
   matched_as: string;
+  base_name?: string;
   volleybox_url: string;
   age_category: "U18" | "U16" | null;
   confidence: VolleyboxConfidence;

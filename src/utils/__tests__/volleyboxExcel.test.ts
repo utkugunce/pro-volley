@@ -365,4 +365,51 @@ describe("volleyboxExcel", () => {
     expect(rows).toHaveLength(1);
     expect(rows[0][10]).toBe("Başkent Voleybol Salonu");
   });
+
+  it("uses canonical Volleybox H1 base_name instead of sponsored matched_as or host_name", () => {
+    const matches: Match[] = [
+      {
+        id: "base-1",
+        city: "İstanbul",
+        date: "2026-11-29",
+        time: "19:00",
+        hall: "Burhan Felek",
+        category: "Vodafone Sultanlar Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "7. Hafta",
+        match_no: "base-1",
+        home_team: "FENERBAHÇE MEDICANA",
+        away_team: "GALATASARAY DAIKIN",
+        status: "upcoming",
+        volleybox: {
+          synced: false,
+          host_name: "Fenerbahçe Medicana",
+          guest_name: "Galatasaray Daikin",
+        },
+      },
+      {
+        id: "base-2",
+        city: "İzmir",
+        date: "2026-11-29",
+        time: "16:00",
+        hall: "TVF Atatürk",
+        category: "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "A Grubu",
+        match_no: "base-2",
+        home_team: "KARŞIYAKA",
+        away_team: "VAKIFBANK",
+        status: "upcoming",
+      },
+    ];
+
+    const rows = buildVolleyboxExcelRows(matches, { todayIso: "2026-11-25" });
+    expect(rows).toHaveLength(2);
+    expect(rows[0][6]).toBe("Karşıyaka SK");
+    expect(rows[0][7]).toBe("Vakıfbank II");
+    expect(rows[1][6]).toBe("Fenerbahçe");
+    expect(rows[1][7]).toBe("Galatasaray");
+  });
 });

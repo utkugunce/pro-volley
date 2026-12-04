@@ -379,6 +379,28 @@ export function getResolvedVolleyboxTeamName(
   return mapping?.matched_as?.trim() || teamName.trim();
 }
 
+/**
+ * Resolves the canonical Volleybox profile `<h1>` base club name for Excel import.
+ * Volleybox Excel importer rejects sponsored, seasonal, or past names shown in
+ * Classification/match lists, so `mapping.base_name` always takes priority.
+ */
+export function getResolvedVolleyboxExcelTeamName(
+  teamName: string,
+  category?: string,
+  city?: string,
+  fallbackVbName?: string | null
+): string {
+  if (!teamName || !teamName.trim()) return "";
+  const mapping = resolveVolleyboxTeamMapping(teamName, category, city);
+  if (mapping?.base_name?.trim()) {
+    return mapping.base_name.trim();
+  }
+  if (fallbackVbName?.trim()) {
+    return fallbackVbName.trim();
+  }
+  return mapping?.matched_as?.trim() || teamName.trim();
+}
+
 /** Formats TVF set scores into clean comma-separated Volleybox entry text. */
 export function formatSetScoresForVolleybox(setScores?: string[] | null): string {
   if (!Array.isArray(setScores) || setScores.length === 0) return "";

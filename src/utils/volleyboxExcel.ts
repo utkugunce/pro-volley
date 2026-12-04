@@ -2,8 +2,8 @@ import type { Match } from "@/types/fixture";
 import { getMatchForfeitInfo } from "@/utils/forfeit";
 import { trLower } from "@/utils/turkishLocale";
 import {
+  getResolvedVolleyboxExcelTeamName,
   getResolvedVolleyboxHallName,
-  getResolvedVolleyboxTeamName,
   resolveVolleyboxLeagueMapping,
 } from "@/utils/volleyboxWorkbench";
 
@@ -226,13 +226,17 @@ export function buildVolleyboxExcelRows(
     // Volleybox geçmiş tarihli skorsuz maç girişine izin vermez
     if (!isPlayed && isoDate < todayIso) continue;
 
-    const homeTeam = (
-      m.volleybox?.host_name ||
-      getResolvedVolleyboxTeamName(m.home_team, m.category, m.city)
+    const homeTeam = getResolvedVolleyboxExcelTeamName(
+      m.home_team,
+      m.category,
+      m.city,
+      m.volleybox?.host_name
     ).trim();
-    const awayTeam = (
-      m.volleybox?.guest_name ||
-      getResolvedVolleyboxTeamName(m.away_team, m.category, m.city)
+    const awayTeam = getResolvedVolleyboxExcelTeamName(
+      m.away_team,
+      m.category,
+      m.city,
+      m.volleybox?.guest_name
     ).trim();
     if (!homeTeam || !awayTeam) continue;
 
