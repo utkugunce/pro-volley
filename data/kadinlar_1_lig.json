@@ -3,10 +3,10 @@
     "lig_adi": "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
     "sezon": "2026-2027",
     "kategori": "Kadınlar 1. Ligi",
-    "guncellenme_zamani": "2026-12-03T10:51:21.873334",
+    "guncellenme_zamani": "2026-12-04T14:47:10.305117",
     "toplam_grup_sayisi": 2,
     "toplam_takim_sayisi": 28,
-    "toplam_mac_sayisi": 175,
+    "toplam_mac_sayisi": 182,
     "volleybox_eslesme_sayisi": 28,
     "resmi_kaynaklar": {
       "tvf_puan_durumu": "https://tvf.org.tr/lig/kadinlar-1-ligi?sekme=puan-durumu",
@@ -16,14 +16,14 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210/matches"
     },
     "volleybox_synced_matches": 169,
-    "volleybox_sync_updated_at": "2026-11-29T17:36:07.330348"
+    "volleybox_sync_updated_at": "2026-12-04T14:48:03.065658"
   },
   "gruplar": [
     {
       "grup_no": 1,
       "grup_adi": "A Grubu",
       "takim_sayisi": 14,
-      "mac_sayisi": 92,
+      "mac_sayisi": 98,
       "puan_durumu": [
         {
           "sira": 1,
@@ -5073,7 +5073,286 @@
           "takim_a_volleybox_url": "https://women.volleybox.net/aydn-buyuksehir-belediyespor-t6309",
           "takim_b_volleybox_url": "https://women.volleybox.net/vakfbank-ii-t7387",
           "takim_a_volleybox_name": "Aydın Büyükşehir Belediyespor",
-          "takim_b_volleybox_name": "Vakıfbank II"
+          "takim_b_volleybox_name": "Vakıfbank II",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g1_m98_2677_2681",
+          "mac_no": "98",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "16:00",
+          "sehir": "İSTANBUL",
+          "salon": "HASAN DOĞAN SPOR KOMPLEKSİ",
+          "takim_a": "BAHÇELİEVLER BELEDİYE SPOR",
+          "takim_b": "ECZACIBAŞI",
+          "takim_a_id": "2677",
+          "takim_b_id": "2681",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702677.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702681.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/bahcelievler-belediyespor-t10062",
+          "takim_b_volleybox_url": "https://women.volleybox.net/eczacbas-ii-t13581",
+          "takim_a_volleybox_name": "Bahçelievler Belediyespor",
+          "takim_b_volleybox_name": "Eczacıbaşı II",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g1_m97_2684_2672",
+          "mac_no": "97",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "13:30",
+          "sehir": "İSTANBUL",
+          "salon": "İBB CEBECİ SPOR KOMPLEKSİ",
+          "takim_a": "İBB SPOR KULÜBÜ",
+          "takim_b": "AKHİSAR BELEDİYESPOR",
+          "takim_a_id": "2684",
+          "takim_b_id": "2672",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702684.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702672.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/bb-spor-kulubu-t2999",
+          "takim_b_volleybox_url": "https://women.volleybox.net/akhisar-belediyespor-kulubu-t16792",
+          "takim_a_volleybox_name": "İBB Spor Kulübü",
+          "takim_b_volleybox_name": "Akhisar Belediyespor Kulübü",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g1_m92_2682_2680",
+          "mac_no": "92",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "13:00",
+          "sehir": "İSTANBUL",
+          "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
+          "takim_a": "FENERBAHÇE MEDICANA",
+          "takim_b": "DENİZLİ BÜYÜKŞEHİR BELEDİYE SPOR",
+          "takim_a_id": "2682",
+          "takim_b_id": "2680",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702682.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702680.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/fenerbahce-ll-t10043",
+          "takim_b_volleybox_url": "https://women.volleybox.net/denizli-buyuksehir-belediyespor-t17128",
+          "takim_a_volleybox_name": "Fenerbahçe Medicana II",
+          "takim_b_volleybox_name": "Denizli Büyükşehir Belediyespor",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g1_m93_2675_2686",
+          "mac_no": "93",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "14:00",
+          "sehir": "İZMİR",
+          "salon": "BERGAMA SPOR SALONU",
+          "takim_a": "ATEŞ WIND POWER BERGAMA BELEDİYESİ SPOR",
+          "takim_b": "İZMİR DSİ",
+          "takim_a_id": "2675",
+          "takim_b_id": "2686",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702675.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702686.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/bergama-belediyesi-gsk-t7365",
+          "takim_b_volleybox_url": "https://women.volleybox.net/zmir-ds-spor-t16172",
+          "takim_a_volleybox_name": "Ateş Wind Power Bergama Belediyespor",
+          "takim_b_volleybox_name": "İzmir DSİ Spor",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g1_m96_2688_2678",
+          "mac_no": "96",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "16:00",
+          "sehir": "İZMİR",
+          "salon": "MUSTAFA KEMAL ATATÜRK KARŞIYAKA SPOR SALONU",
+          "takim_a": "KARŞIYAKA",
+          "takim_b": "BODRUM BELEDİYESİ BODRUMSPOR",
+          "takim_a_id": "2688",
+          "takim_b_id": "2678",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702688.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702678.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/karsyaka-sk-t2101",
+          "takim_b_volleybox_url": "https://women.volleybox.net/bodrum-belediyesi-bodrumspor-t19927",
+          "takim_a_volleybox_name": "Endo Karşıyaka",
+          "takim_b_volleybox_name": "Bodrum Belediyesi Bodrumspor",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g1_m94_2674_2698",
+          "mac_no": "94",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "16:00",
+          "sehir": "İZMİR",
+          "salon": "TVF ATATÜRK VOLEYBOL SPOR KOMPLEKSİ",
+          "takim_a": "ALTINORDU",
+          "takim_b": "YEŞİLYURT",
+          "takim_a_id": "2674",
+          "takim_b_id": "2698",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702674.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702698.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/altnordu-voleybol-t11785",
+          "takim_b_volleybox_url": "https://women.volleybox.net/yesilyurt-t2332",
+          "takim_a_volleybox_name": "Altınordu Voleybol",
+          "takim_b_volleybox_name": "Yeşilyurt Spor Kulübü",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
         }
       ]
     },
@@ -5081,7 +5360,7 @@
       "grup_no": 2,
       "grup_adi": "B Grubu",
       "takim_sayisi": 14,
-      "mac_sayisi": 83,
+      "mac_sayisi": 84,
       "puan_durumu": [
         {
           "sira": 1,
@@ -8818,14 +9097,14 @@
             "vb_time": "16:00",
             "vb_hall": "Adapazarı Atatürk Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
-              "hall_diff": false,
+              "time_diff": true,
+              "hall_diff": true,
               "vb_date": "2026-12-05",
               "vb_time": "16:00",
               "vb_hall": "Adapazarı Atatürk Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 13:00 / VB: 16:00) | Salon Değişti (TVF: LÜTFÜ YAMAN SPOR SALONU / VB: Adapazarı Atatürk Spor Salonu)"
             }
           }
         },
@@ -9468,7 +9747,22 @@
           "takim_a_volleybox_url": "https://women.volleybox.net/kuzeyboru-ll-t38907",
           "takim_b_volleybox_url": "https://women.volleybox.net/nilufer-belediyespor-ii-t13582",
           "takim_a_volleybox_name": "Kuzeyboru Maxipipe Spor Kulübü",
-          "takim_b_volleybox_name": "Nilüfer Belediyespor II"
+          "takim_b_volleybox_name": "Nilüfer Belediyespor II",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
         },
         {
           "id": "k1l_g2_m94_2685_2671",
@@ -9497,7 +9791,22 @@
           "takim_a_volleybox_url": "https://women.volleybox.net/lbank-ll-t16681",
           "takim_b_volleybox_url": "https://women.volleybox.net/07-mega-spor-kulubu-t16892",
           "takim_a_volleybox_name": "İlbank ll",
-          "takim_b_volleybox_name": "07 Mega Spor Kulübü"
+          "takim_b_volleybox_name": "07 Mega Spor Kulübü",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
         },
         {
           "id": "k1l_g2_m96_2679_2691",
@@ -9526,7 +9835,22 @@
           "takim_a_volleybox_url": "https://women.volleybox.net/buyuksehir-belediyesi-ankara-spor-t18653",
           "takim_b_volleybox_url": "https://women.volleybox.net/merinos-sk-t7345",
           "takim_a_volleybox_name": "Ankara Büyükşehir Belediyesi Spor Kulübü",
-          "takim_b_volleybox_name": "Merinos SK"
+          "takim_b_volleybox_name": "Merinos SK",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
         },
         {
           "id": "k1l_g2_m97_2690_2687",
@@ -9555,7 +9879,22 @@
           "takim_a_volleybox_url": "https://women.volleybox.net/trendy-hotels-manavgat-belediyespor-t22708",
           "takim_b_volleybox_url": "https://women.volleybox.net/karayollar-spor-kulubu-t3000",
           "takim_a_volleybox_name": "Trendy Hotels Manavgat Belediyespor",
-          "takim_b_volleybox_name": "Karayolları Spor Kulübü"
+          "takim_b_volleybox_name": "Karayolları Spor Kulübü",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
         },
         {
           "id": "k1l_g2_m95_2692_2694",
@@ -9584,7 +9923,66 @@
           "takim_a_volleybox_url": "https://women.volleybox.net/muratpasa-bld-ac-koleji-t15600",
           "takim_b_volleybox_url": "https://women.volleybox.net/ptt-spor-t6614",
           "takim_a_volleybox_name": "Muratpaşa Belediyespor Açı Koleji",
-          "takim_b_volleybox_name": "PTT Spor"
+          "takim_b_volleybox_name": "PTT Spor",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
+        },
+        {
+          "id": "k1l_g2_m93_2695_2673",
+          "mac_no": "93",
+          "grup_no": 2,
+          "grup_adi": "B Grubu",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "03.01.2027",
+          "gun": "PAZAR",
+          "saat": "16:00",
+          "sehir": "SAKARYA",
+          "salon": "ADAPAZARI-ATATÜRK SPOR SALONU",
+          "takim_a": "SAKARYA VOLEYBOL",
+          "takim_b": "ALFEMO ZEREN SPOR",
+          "takim_a_id": "2695",
+          "takim_b_id": "2673",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7712695.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7712673.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/sakarya-voleybol-t12299",
+          "takim_b_volleybox_url": "https://women.volleybox.net/zeren-spor-kulubu-ii-t29358",
+          "takim_a_volleybox_name": "Sakarya Voleybol SK",
+          "takim_b_volleybox_name": "Alfemo Zeren Spor",
+          "volleybox": {
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
+          }
         }
       ]
     }
@@ -14258,7 +14656,286 @@
       "takim_a_volleybox_url": "https://women.volleybox.net/aydn-buyuksehir-belediyespor-t6309",
       "takim_b_volleybox_url": "https://women.volleybox.net/vakfbank-ii-t7387",
       "takim_a_volleybox_name": "Aydın Büyükşehir Belediyespor",
-      "takim_b_volleybox_name": "Vakıfbank II"
+      "takim_b_volleybox_name": "Vakıfbank II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g1_m98_2677_2681",
+      "mac_no": "98",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "İSTANBUL",
+      "salon": "HASAN DOĞAN SPOR KOMPLEKSİ",
+      "takim_a": "BAHÇELİEVLER BELEDİYE SPOR",
+      "takim_b": "ECZACIBAŞI",
+      "takim_a_id": "2677",
+      "takim_b_id": "2681",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702677.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702681.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/bahcelievler-belediyespor-t10062",
+      "takim_b_volleybox_url": "https://women.volleybox.net/eczacbas-ii-t13581",
+      "takim_a_volleybox_name": "Bahçelievler Belediyespor",
+      "takim_b_volleybox_name": "Eczacıbaşı II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g1_m97_2684_2672",
+      "mac_no": "97",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "13:30",
+      "sehir": "İSTANBUL",
+      "salon": "İBB CEBECİ SPOR KOMPLEKSİ",
+      "takim_a": "İBB SPOR KULÜBÜ",
+      "takim_b": "AKHİSAR BELEDİYESPOR",
+      "takim_a_id": "2684",
+      "takim_b_id": "2672",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702684.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702672.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/bb-spor-kulubu-t2999",
+      "takim_b_volleybox_url": "https://women.volleybox.net/akhisar-belediyespor-kulubu-t16792",
+      "takim_a_volleybox_name": "İBB Spor Kulübü",
+      "takim_b_volleybox_name": "Akhisar Belediyespor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g1_m92_2682_2680",
+      "mac_no": "92",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "13:00",
+      "sehir": "İSTANBUL",
+      "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
+      "takim_a": "FENERBAHÇE MEDICANA",
+      "takim_b": "DENİZLİ BÜYÜKŞEHİR BELEDİYE SPOR",
+      "takim_a_id": "2682",
+      "takim_b_id": "2680",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702682.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702680.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/fenerbahce-ll-t10043",
+      "takim_b_volleybox_url": "https://women.volleybox.net/denizli-buyuksehir-belediyespor-t17128",
+      "takim_a_volleybox_name": "Fenerbahçe Medicana II",
+      "takim_b_volleybox_name": "Denizli Büyükşehir Belediyespor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g1_m93_2675_2686",
+      "mac_no": "93",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "14:00",
+      "sehir": "İZMİR",
+      "salon": "BERGAMA SPOR SALONU",
+      "takim_a": "ATEŞ WIND POWER BERGAMA BELEDİYESİ SPOR",
+      "takim_b": "İZMİR DSİ",
+      "takim_a_id": "2675",
+      "takim_b_id": "2686",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702675.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702686.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/bergama-belediyesi-gsk-t7365",
+      "takim_b_volleybox_url": "https://women.volleybox.net/zmir-ds-spor-t16172",
+      "takim_a_volleybox_name": "Ateş Wind Power Bergama Belediyespor",
+      "takim_b_volleybox_name": "İzmir DSİ Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g1_m96_2688_2678",
+      "mac_no": "96",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "İZMİR",
+      "salon": "MUSTAFA KEMAL ATATÜRK KARŞIYAKA SPOR SALONU",
+      "takim_a": "KARŞIYAKA",
+      "takim_b": "BODRUM BELEDİYESİ BODRUMSPOR",
+      "takim_a_id": "2688",
+      "takim_b_id": "2678",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702688.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702678.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/karsyaka-sk-t2101",
+      "takim_b_volleybox_url": "https://women.volleybox.net/bodrum-belediyesi-bodrumspor-t19927",
+      "takim_a_volleybox_name": "Endo Karşıyaka",
+      "takim_b_volleybox_name": "Bodrum Belediyesi Bodrumspor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g1_m94_2674_2698",
+      "mac_no": "94",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "İZMİR",
+      "salon": "TVF ATATÜRK VOLEYBOL SPOR KOMPLEKSİ",
+      "takim_a": "ALTINORDU",
+      "takim_b": "YEŞİLYURT",
+      "takim_a_id": "2674",
+      "takim_b_id": "2698",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702674.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702698.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/altnordu-voleybol-t11785",
+      "takim_b_volleybox_url": "https://women.volleybox.net/yesilyurt-t2332",
+      "takim_a_volleybox_name": "Altınordu Voleybol",
+      "takim_b_volleybox_name": "Yeşilyurt Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "k1l_g2_m2_2673_2695",
@@ -17615,14 +18292,14 @@
         "vb_time": "16:00",
         "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2026-12-05",
           "vb_time": "16:00",
           "vb_hall": "Adapazarı Atatürk Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 13:00 / VB: 16:00) | Salon Değişti (TVF: LÜTFÜ YAMAN SPOR SALONU / VB: Adapazarı Atatürk Spor Salonu)"
         }
       }
     },
@@ -18265,7 +18942,22 @@
       "takim_a_volleybox_url": "https://women.volleybox.net/kuzeyboru-ll-t38907",
       "takim_b_volleybox_url": "https://women.volleybox.net/nilufer-belediyespor-ii-t13582",
       "takim_a_volleybox_name": "Kuzeyboru Maxipipe Spor Kulübü",
-      "takim_b_volleybox_name": "Nilüfer Belediyespor II"
+      "takim_b_volleybox_name": "Nilüfer Belediyespor II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "k1l_g2_m94_2685_2671",
@@ -18294,7 +18986,22 @@
       "takim_a_volleybox_url": "https://women.volleybox.net/lbank-ll-t16681",
       "takim_b_volleybox_url": "https://women.volleybox.net/07-mega-spor-kulubu-t16892",
       "takim_a_volleybox_name": "İlbank ll",
-      "takim_b_volleybox_name": "07 Mega Spor Kulübü"
+      "takim_b_volleybox_name": "07 Mega Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "k1l_g2_m96_2679_2691",
@@ -18323,7 +19030,22 @@
       "takim_a_volleybox_url": "https://women.volleybox.net/buyuksehir-belediyesi-ankara-spor-t18653",
       "takim_b_volleybox_url": "https://women.volleybox.net/merinos-sk-t7345",
       "takim_a_volleybox_name": "Ankara Büyükşehir Belediyesi Spor Kulübü",
-      "takim_b_volleybox_name": "Merinos SK"
+      "takim_b_volleybox_name": "Merinos SK",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "k1l_g2_m97_2690_2687",
@@ -18352,7 +19074,22 @@
       "takim_a_volleybox_url": "https://women.volleybox.net/trendy-hotels-manavgat-belediyespor-t22708",
       "takim_b_volleybox_url": "https://women.volleybox.net/karayollar-spor-kulubu-t3000",
       "takim_a_volleybox_name": "Trendy Hotels Manavgat Belediyespor",
-      "takim_b_volleybox_name": "Karayolları Spor Kulübü"
+      "takim_b_volleybox_name": "Karayolları Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "k1l_g2_m95_2692_2694",
@@ -18381,7 +19118,66 @@
       "takim_a_volleybox_url": "https://women.volleybox.net/muratpasa-bld-ac-koleji-t15600",
       "takim_b_volleybox_url": "https://women.volleybox.net/ptt-spor-t6614",
       "takim_a_volleybox_name": "Muratpaşa Belediyespor Açı Koleji",
-      "takim_b_volleybox_name": "PTT Spor"
+      "takim_b_volleybox_name": "PTT Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "k1l_g2_m93_2695_2673",
+      "mac_no": "93",
+      "grup_no": 2,
+      "grup_adi": "B Grubu",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "03.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "SAKARYA",
+      "salon": "ADAPAZARI-ATATÜRK SPOR SALONU",
+      "takim_a": "SAKARYA VOLEYBOL",
+      "takim_b": "ALFEMO ZEREN SPOR",
+      "takim_a_id": "2695",
+      "takim_b_id": "2673",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7712695.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7712673.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/sakarya-voleybol-t12299",
+      "takim_b_volleybox_url": "https://women.volleybox.net/zeren-spor-kulubu-ii-t29358",
+      "takim_a_volleybox_name": "Sakarya Voleybol SK",
+      "takim_b_volleybox_name": "Alfemo Zeren Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
   "tum_takimlar": [
