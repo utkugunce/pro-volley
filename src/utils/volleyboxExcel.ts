@@ -117,6 +117,38 @@ export function resolveVolleyboxExcelTournament(match: Match): string {
   return (match.category || "Unknown Tournament").trim();
 }
 
+const VOLLEYBOX_ROUND_CASE_OVERRIDES: Record<string, string> = {
+  "1st round - Group D": "1st Round - Group D",
+  "3rd round - Group D": "3rd Round - Group D",
+  "3rd round - Group I": "3rd Round - Group I",
+  "3rd round - Group J": "3rd Round - Group J",
+  "4th round - Group C": "4th Round - Group C",
+  "4th round - Group D": "4th Round - Group D",
+  "5th round - Group C": "5th Round - Group C",
+  "5th round - Group D": "5th Round - Group D",
+  "5th round - Group E": "5th round - Groupe E",
+  "6th round - Group C": "6th Round - Group C",
+  "6th round - Group D": "6th Round - Group D",
+  "6th round - Group E": "6th round - Groupe E",
+  "7th round - Group E": "7th round - Groupe E",
+  "15th round - Group A": "15th Round - Group A",
+  "15th round - Group B": "15th Round - Group B",
+  "16th round - Group A": "16th Round - Group A",
+  "16th round - Group B": "16th Round - Group B",
+  "17th round - Group A": "17th Round - Group A",
+  "17th round - Group B": "17th Round - Group B",
+  "18th round - Group A": "18th Round - Group A",
+  "18th round - Group B": "18th Round - Group B",
+  "19th round - Group A": "19th Round - Group A",
+  "19th round - Group B": "19th Round - Group B",
+  "20th round - Group A": "20th Round - Group A",
+  "20th round - Group B": "20th Round - Group B",
+  "21st round - Group A": "21st Round - Group A",
+  "21st round - Group B": "21st Round - Group B",
+  "22nd round - Group A": "22nd Round - Group A",
+  "22nd round - Group B": "22nd Round - Group B",
+};
+
 /** Maps TVF group and optional week info to an allowed Volleybox Excel Round string. */
 export function resolveVolleyboxExcelRound(match: Match, weekHint?: string): string {
   const catLower = trLower(match.category || "");
@@ -136,6 +168,12 @@ export function resolveVolleyboxExcelRound(match: Match, weekHint?: string): str
     if (grpLetterMatch) return `Semi Final - Group ${grpLetterMatch[1]}`;
     if (grpNumMatch) return `Semi Final - Group ${parseInt(grpNumMatch[1], 10)}`;
     return "Semi Final";
+  }
+  if (groupLower.includes("çeyrek final") || groupLower.includes("ceyrek final") || groupLower.includes("quarter")) {
+    if (grpLetterMatch && grpLetterMatch[1] <= "H") {
+      return `Quarter Final - Group ${grpLetterMatch[1]}`;
+    }
+    return "Quarter Final";
   }
   if (groupLower.includes("3.'lük") || groupLower.includes("3.lük") || groupLower.includes("3-4")) {
     return "3rd place match";
@@ -160,7 +198,8 @@ export function resolveVolleyboxExcelRound(match: Match, weekHint?: string): str
   if (grpLetterMatch && !isSingleGroup) {
     const letter = grpLetterMatch[1];
     if (weekNum && weekNum >= 1 && weekNum <= 28) {
-      return `${volleyboxOrdinal(weekNum)} round - Group ${letter}`;
+      const candidate = `${volleyboxOrdinal(weekNum)} round - Group ${letter}`;
+      return VOLLEYBOX_ROUND_CASE_OVERRIDES[candidate] || candidate;
     }
     return `Group ${letter}`;
   }
@@ -248,8 +287,9 @@ export function buildVolleyboxExcelRows(
     );
     if (!arena || arena === "-") continue;
 
+    const gender = trLower(m.gender || "").includes("erkek") ? "Men" : "Women";
     rows.push([
-      "Women",
+      gender,
       isoDate,
       formatExcelTime(m.time),
       resolveVolleyboxExcelTournament(m),

@@ -313,11 +313,17 @@ describe("volleyboxExcel", () => {
       status: "upcoming",
     };
 
-    expect(resolveVolleyboxExcelRound({ ...base, group: "Play-Off Çeyrek Final" })).toBe("Play-Off");
+    expect(resolveVolleyboxExcelRound({ ...base, group: "Play-Off Çeyrek Final" })).toBe("Quarter Final");
+    expect(resolveVolleyboxExcelRound({ ...base, group: "Play-Off Etabı" })).toBe("Play-Off");
     expect(resolveVolleyboxExcelRound({ ...base, group: "Yarı Final" })).toBe("Semi Final");
     expect(resolveVolleyboxExcelRound({ ...base, group: "3.'lük Maçı" })).toBe("3rd place match");
     expect(resolveVolleyboxExcelRound({ ...base, group: "Final Etabı" })).toBe("final");
     expect(resolveVolleyboxExcelRound({ ...base, group: "" })).toBe("1st round");
+
+    const lig1 = { ...base, category: "Arabica Coffee House Kadınlar Voleybol 1. Ligi", group: "A Grubu" };
+    expect(resolveVolleyboxExcelRound(lig1, "15")).toBe("15th Round - Group A");
+    expect(resolveVolleyboxExcelRound({ ...lig1, group: "B Grubu" }, "16")).toBe("16th Round - Group B");
+    expect(resolveVolleyboxExcelRound({ ...lig1, group: "E Grubu" }, "7")).toBe("7th round - Groupe E");
   });
 
   it("resolves arena from synced vb_hall across allMatches", () => {
