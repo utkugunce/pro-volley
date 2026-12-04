@@ -119,7 +119,7 @@ describe("volleyboxExcel", () => {
       },
     ];
 
-    const rows = buildVolleyboxExcelRows(matches);
+    const rows = buildVolleyboxExcelRows(matches, { todayIso: "2026-11-25" });
     expect(rows).toHaveLength(2);
     expect(rows[0]).toEqual([
       "Women",
@@ -182,5 +182,187 @@ describe("volleyboxExcel", () => {
     expect(text).toContain('name="Matches"');
     expect(text).toContain("xl/worksheets/sheet1.xml");
     expect(text).toContain("Vodafone Sultanlar Ligi");
+  });
+
+  it("skips unannounced halls and past unscored matches", () => {
+    const matches: Match[] = [
+      {
+        id: "skip-hall",
+        date: "2026-11-29",
+        time: "15:00",
+        hall: "Açıklanacak",
+        category: "Vodafone Sultanlar Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "6. Hafta",
+        match_no: "skip-hall",
+        home_team: "Team A",
+        away_team: "Team B",
+        status: "upcoming",
+      },
+      {
+        id: "skip-tbd",
+        date: "2026-11-29",
+        time: "15:00",
+        hall: "TBD",
+        category: "Vodafone Sultanlar Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "6. Hafta",
+        match_no: "skip-tbd",
+        home_team: "Team A",
+        away_team: "Team B",
+        status: "upcoming",
+      },
+      {
+        id: "skip-past-unscored",
+        date: "2026-11-20",
+        time: "15:00",
+        hall: "Burhan Felek",
+        category: "Vodafone Sultanlar Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "5. Hafta",
+        match_no: "skip-past-unscored",
+        home_team: "Team A",
+        away_team: "Team B",
+        status: "upcoming",
+      },
+      {
+        id: "keep-future",
+        date: "2026-11-29",
+        time: "15:00",
+        hall: "Burhan Felek",
+        category: "Vodafone Sultanlar Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "6. Hafta",
+        match_no: "keep-future",
+        home_team: "Team A",
+        away_team: "Team B",
+        status: "upcoming",
+      },
+    ];
+
+    const rows = buildVolleyboxExcelRows(matches, { todayIso: "2026-11-25" });
+    expect(rows).toHaveLength(1);
+    expect(rows[0][1]).toBe("2026-11-29");
+    expect(rows[0][8]).toBeNull();
+    expect(rows[0][9]).toBeNull();
+  });
+
+  it("outputs 3-0 or 0-3 for forfeit matches even when set scores are 0-0", () => {
+    const matches: Match[] = [
+      {
+        id: "forfeit-home",
+        date: "2026-11-20",
+        time: "14:00",
+        hall: "Burhan Felek",
+        category: "Kadınlar 1. Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "A Grubu",
+        match_no: "forfeit-home",
+        home_team: "Team A",
+        away_team: "Team B",
+        home_score: 0,
+        away_score: 0,
+        set_scores: ["25-0", "25-0", "25-0"],
+        status: "finished",
+      },
+      {
+        id: "forfeit-away",
+        date: "2026-11-20",
+        time: "16:00",
+        hall: "Burhan Felek",
+        category: "Kadınlar 1. Ligi",
+        age_group: "Büyük Kadınlar",
+        gender: "Kadın",
+        group: "A Grubu",
+        match_no: "forfeit-away",
+        home_team: "Team C",
+        away_team: "Team D",
+        home_score: 0,
+        away_score: 0,
+        set_scores: ["0-25", "0-25", "0-25"],
+        status: "finished",
+      },
+    ];
+
+    const rows = buildVolleyboxExcelRows(matches, { todayIso: "2026-11-25" });
+    expect(rows).toHaveLength(2);
+    expect(rows[0][8]).toBe(3);
+    expect(rows[0][9]).toBe(0);
+    expect(rows[1][8]).toBe(0);
+    expect(rows[1][9]).toBe(3);
+  });
+
+  it("resolves play-off, semi-final, 3rd place, final, and default 1st round", () => {
+    const base: Match = {
+      id: "r1",
+      date: "2026-11-22",
+      time: "19:00",
+      hall: "Burhan Felek",
+      category: "Vodafone Sultanlar Ligi",
+      age_group: "Büyük Kadınlar",
+      gender: "Kadın",
+      group: "",
+      match_no: "r1",
+      home_team: "Team A",
+      away_team: "Team B",
+      status: "upcoming",
+    };
+
+    expect(resolveVolleyboxExcelRound({ ...base, group: "Play-Off Çeyrek Final" })).toBe("Play-Off");
+    expect(resolveVolleyboxExcelRound({ ...base, group: "Yarı Final" })).toBe("Semi Final");
+    expect(resolveVolleyboxExcelRound({ ...base, group: "3.'lük Maçı" })).toBe("3rd place match");
+    expect(resolveVolleyboxExcelRound({ ...base, group: "Final Etabı" })).toBe("final");
+    expect(resolveVolleyboxExcelRound({ ...base, group: "" })).toBe("1st round");
+  });
+
+  it("resolves arena from synced vb_hall across allMatches", () => {
+    const syncedMatch: Match = {
+      id: "synced-1",
+      city: "Ankara",
+      date: "2026-11-15",
+      time: "14:00",
+      hall: "Başkent Spor Salonu",
+      category: "Kadınlar 1. Ligi",
+      age_group: "Büyük Kadınlar",
+      gender: "Kadın",
+      group: "A Grubu",
+      match_no: "synced-1",
+      home_team: "Team X",
+      away_team: "Team Y",
+      status: "finished",
+      home_score: 3,
+      away_score: 1,
+      volleybox: {
+        synced: true,
+        vb_hall: "Başkent Voleybol Salonu",
+      },
+    };
+    const unsyncedMatch: Match = {
+      id: "unsynced-1",
+      city: "Ankara",
+      date: "2026-11-29",
+      time: "14:00",
+      hall: "Başkent Spor Salonu",
+      category: "Kadınlar 1. Ligi",
+      age_group: "Büyük Kadınlar",
+      gender: "Kadın",
+      group: "A Grubu",
+      match_no: "unsynced-1",
+      home_team: "Team Z",
+      away_team: "Team W",
+      status: "upcoming",
+    };
+
+    const rows = buildVolleyboxExcelRows([unsyncedMatch], {
+      allMatches: [syncedMatch, unsyncedMatch],
+      todayIso: "2026-11-25",
+    });
+    expect(rows).toHaveLength(1);
+    expect(rows[0][10]).toBe("Başkent Voleybol Salonu");
   });
 });

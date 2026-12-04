@@ -1,4 +1,5 @@
 import type { Match } from "@/types/fixture";
+import { getMatchForfeitInfo } from "@/utils/forfeit";
 import { trLower } from "@/utils/turkishLocale";
 import {
   getResolvedVolleyboxHallName,
@@ -79,6 +80,25 @@ export function formatExcelTime(rawTime?: string): string {
   return "";
 }
 
+/** Returns true when hall is placeholder/unannounced ("Açıklanacak", "TBD", "-", empty). */
+export function isUnannouncedHall(hall?: string | null): boolean {
+  const clean = trLower((hall || "").trim());
+  return !clean || clean === "tbd" || clean === "-" || clean.includes("açıklanacak") || clean.includes("aciklanacak");
+}
+
+function getTodayIstanbulIso(): string {
+  try {
+    return new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Europe/Istanbul",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).format(new Date());
+  } catch {
+    return new Date().toISOString().slice(0, 10);
+  }
+}
+
 /** Resolves the exact Volleybox Tournament name (without trailing season). */
 export function resolveVolleyboxExcelTournament(match: Match): string {
   const catLower = trLower(match.category || "");
@@ -101,19 +121,42 @@ export function resolveVolleyboxExcelTournament(match: Match): string {
 export function resolveVolleyboxExcelRound(match: Match, weekHint?: string): string {
   const catLower = trLower(match.category || "");
   const groupRaw = (match.group || "").trim();
+  const groupLower = trLower(groupRaw);
   const weekSource = (weekHint || match.week || groupRaw).trim();
   const weekMatch = weekSource.match(/(\d+)\s*\.\s*hafta/i) || weekSource.match(/^(\d+)$/);
   const weekNum = weekMatch ? parseInt(weekMatch[1], 10) : null;
 
-  if (catLower.includes("2. lig") || catLower.includes("2.lig")) {
-    const gm = groupRaw.match(/(\d+)/);
-    return gm ? `Group ${parseInt(gm[1], 10)}` : "Regular Season";
-  }
-
-  const isSingleGroup = catLower.includes("sultanlar");
   const grpLetterMatch =
     groupRaw.toUpperCase().match(/\b([A-J])\b/) ||
     groupRaw.toUpperCase().match(/^([A-J])\s*GRUB/);
+  const grpNumMatch = groupRaw.match(/(\d+)/);
+
+  // 1. Play-off / eleme turları
+  if (groupLower.includes("yarı final") || groupLower.includes("yari final")) {
+    if (grpLetterMatch) return `Semi Final - Group ${grpLetterMatch[1]}`;
+    if (grpNumMatch) return `Semi Final - Group ${parseInt(grpNumMatch[1], 10)}`;
+    return "Semi Final";
+  }
+  if (groupLower.includes("3.'lük") || groupLower.includes("3.lük") || groupLower.includes("3-4")) {
+    return "3rd place match";
+  }
+  if (groupLower.includes("play-off") || groupLower.includes("playoff")) {
+    if (grpLetterMatch) return `Playoff Group ${grpLetterMatch[1]}`;
+    return "Play-Off";
+  }
+  if (groupLower.includes("final")) {
+    if (grpLetterMatch) return `Final - Group ${grpLetterMatch[1]}`;
+    if (grpNumMatch) return `Final - Group ${parseInt(grpNumMatch[1], 10)}`;
+    return "final";
+  }
+
+  // 2. Kadınlar 2. Ligi (Group 1..16)
+  if (catLower.includes("2. lig") || catLower.includes("2.lig")) {
+    return grpNumMatch ? `Group ${parseInt(grpNumMatch[1], 10)}` : "1st round";
+  }
+
+  // 3. Çok gruplu lig (A..J Grubu) + hafta
+  const isSingleGroup = catLower.includes("sultanlar");
   if (grpLetterMatch && !isSingleGroup) {
     const letter = grpLetterMatch[1];
     if (weekNum && weekNum >= 1 && weekNum <= 28) {
@@ -122,16 +165,17 @@ export function resolveVolleyboxExcelRound(match: Match, weekHint?: string): str
     return `Group ${letter}`;
   }
 
-  const grpNumMatch = groupRaw.match(/(\d+)/);
+  // 4. Sayısal grup (1..64. Grup)
   if (grpNumMatch && !isSingleGroup && !weekSource.match(/hafta/i)) {
     return `Group ${parseInt(grpNumMatch[1], 10)}`;
   }
 
+  // 5. Normal sezon haftaları (Sultanlar vb.)
   if (weekNum && weekNum >= 1 && weekNum <= 36) {
     return `regular season - ${volleyboxOrdinal(weekNum)} round`;
   }
 
-  return "Regular Season";
+  return "1st round";
 }
 
 function parseSets(match: Match): [number | null, number | null] {
@@ -149,15 +193,38 @@ function parseSets(match: Match): [number | null, number | null] {
     const b = parseInt(m[2], 10);
     if (a > 0 || b > 0) return [a, b];
   }
+
+  const forfeit = getMatchForfeitInfo(match);
+  if (forfeit.isForfeit && forfeit.winner) {
+    return forfeit.winner === "home" ? [3, 0] : [0, 3];
+  }
+
   return [null, null];
 }
 
-/** Converts Match objects to Volleybox Excel rows (skipping rows without valid ISO date). */
-export function buildVolleyboxExcelRows(matches: Match[]): VolleyboxExcelRow[] {
+export interface BuildVolleyboxExcelOptions {
+  allMatches?: Match[];
+  todayIso?: string;
+}
+
+/** Converts Match objects to Volleybox Excel rows following Volleybox import rules. */
+export function buildVolleyboxExcelRows(
+  matches: Match[],
+  options: BuildVolleyboxExcelOptions = {}
+): VolleyboxExcelRow[] {
+  const todayIso = options.todayIso || getTodayIstanbulIso();
+  const refMatches = options.allMatches || matches;
   const rows: VolleyboxExcelRow[] = [];
+
   for (const m of matches) {
     const isoDate = toIsoDate(m.date);
     if (!isoDate) continue;
+    if (isUnannouncedHall(m.hall)) continue;
+
+    const [homeSets, awaySets] = parseSets(m);
+    const isPlayed = homeSets !== null && awaySets !== null;
+    // Volleybox geçmiş tarihli skorsuz maç girişine izin vermez
+    if (!isPlayed && isoDate < todayIso) continue;
 
     const homeTeam = (
       m.volleybox?.host_name ||
@@ -169,8 +236,13 @@ export function buildVolleyboxExcelRows(matches: Match[]): VolleyboxExcelRow[] {
     ).trim();
     if (!homeTeam || !awayTeam) continue;
 
-    const [homeSets, awaySets] = parseSets(m);
-    const arena = getResolvedVolleyboxHallName(m.hall || "", m.volleybox?.vb_hall ?? undefined);
+    const arena = getResolvedVolleyboxHallName(
+      m.hall || "",
+      m.city,
+      refMatches,
+      m.volleybox?.vb_hall ?? undefined
+    );
+    if (!arena || arena === "-") continue;
 
     rows.push([
       "Women",
@@ -183,7 +255,7 @@ export function buildVolleyboxExcelRows(matches: Match[]): VolleyboxExcelRow[] {
       awayTeam,
       homeSets,
       awaySets,
-      arena === "-" ? "" : arena,
+      arena,
     ]);
   }
   return rows.sort((a, b) => a[1].localeCompare(b[1]) || a[2].localeCompare(b[2]));
@@ -367,7 +439,7 @@ export function buildVolleyboxXlsxBytes(rows: readonly VolleyboxExcelRow[]): Uin
   const contentTypes =
     '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
     '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
-    '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+    '<Default Extension="rels" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.relationships+xml"/>' +
     '<Default Extension="xml" ContentType="application/xml"/>' +
     '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
     '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' +
@@ -416,12 +488,16 @@ export function buildVolleyboxXlsxBytes(rows: readonly VolleyboxExcelRow[]): Uin
 }
 
 /** Triggers browser download of one or more <=200-row Volleybox .xlsx files. */
-export function downloadVolleyboxExcelFiles(matches: Match[], filenamePrefix = "volleybox_matches"): number {
-  const rows = buildVolleyboxExcelRows(matches);
+export function downloadVolleyboxExcelFiles(
+  matches: Match[],
+  filenamePrefix = "volleybox_import",
+  options: BuildVolleyboxExcelOptions = {}
+): number {
+  const rows = buildVolleyboxExcelRows(matches, options);
   if (rows.length === 0) return 0;
 
   const chunks = chunkVolleyboxExcelRows(rows, VOLLEYBOX_EXCEL_MAX_ROWS);
-  const stamp = new Date().toISOString().slice(0, 10);
+  const stamp = getTodayIstanbulIso();
 
   chunks.forEach((chunk, idx) => {
     const bytes = buildVolleyboxXlsxBytes(chunk);

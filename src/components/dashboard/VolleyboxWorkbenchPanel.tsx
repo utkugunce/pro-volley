@@ -235,7 +235,8 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
     if (!canExportExcel) return;
     downloadVolleyboxExcelFiles(
       activeItems as Match[],
-      `volleybox_${activeTab}`
+      `volleybox_import_${activeTab}`,
+      { allMatches: matches }
     );
   };
 
