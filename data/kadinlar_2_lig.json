@@ -3,7 +3,7 @@
     "lig_adi": "Uzman Posta Kadınlar Voleybol 2. Ligi",
     "sezon": "2026-2027",
     "kategori": "Büyük Kadınlar",
-    "guncellenme_zamani": "2026-12-08T00:45:57.789186",
+    "guncellenme_zamani": "2026-12-07T22:18:40.215710",
     "toplam_grup_sayisi": 16,
     "toplam_takim_sayisi": 162,
     "toplam_mac_sayisi": 1116,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047/matches"
     },
     "volleybox_synced_matches": 1105,
-    "volleybox_sync_updated_at": "2026-12-08T00:51:14.680007"
+    "volleybox_sync_updated_at": "2026-12-07T22:18:40.215954"
   },
   "gruplar": [
     {
@@ -6391,9 +6391,9 @@
           "takim_b_logo": "/logos/buyukcekmece-voleybol-akademisi-sk-t6389.png",
           "set_a": "",
           "set_b": "",
-          "skor": "3 - 0",
+          "skor": "- : -",
           "set_sonuclari": "",
-          "durum": "BİTTİ",
+          "durum": "OYNANACAK",
           "mac_durumu_kod": "O",
           "takim_a_volleybox_url": "https://women.volleybox.net/tr/bb-spor-kulubu-ii-t45548",
           "takim_a_volleybox_name": "İBB Spor Kulübü II",
@@ -103123,9 +103123,9 @@
       "takim_b_logo": "/logos/buyukcekmece-voleybol-akademisi-sk-t6389.png",
       "set_a": "",
       "set_b": "",
-      "skor": "3 - 0",
+      "skor": "- : -",
       "set_sonuclari": "",
-      "durum": "BİTTİ",
+      "durum": "OYNANACAK",
       "mac_durumu_kod": "O",
       "takim_a_volleybox_url": "https://women.volleybox.net/tr/bb-spor-kulubu-ii-t45548",
       "takim_a_volleybox_name": "İBB Spor Kulübü II",
