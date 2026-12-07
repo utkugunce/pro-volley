@@ -180,7 +180,10 @@ describe("volleyboxExcel", () => {
     expect(bytes[3]).toBe(0x04);
     const text = new TextDecoder().decode(bytes);
     expect(text).toContain('name="Matches"');
+    expect(text).toContain('name="Seasons"');
+    expect(text).toContain('<dimension ref="A1:K2"/>');
     expect(text).toContain("xl/worksheets/sheet1.xml");
+    expect(text).toContain("xl/worksheets/sheet2.xml");
     expect(text).toContain("Vodafone Sultanlar Ligi");
   });
 

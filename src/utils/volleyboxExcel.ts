@@ -387,7 +387,29 @@ function buildSheetXml(
   return (
     '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
     '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+    `<dimension ref="A1:K${allRows.length}"/>` +
     `<sheetData>${rowXml.join("")}</sheetData>` +
+    "</worksheet>"
+  );
+}
+
+function buildSeasonsSheetXml(): string {
+  const seasons: string[] = [];
+  for (let y = 2031; y >= 2020; y--) {
+    const next = String((y + 1) % 100).padStart(2, "0");
+    seasons.push(`${y}/${next}`);
+  }
+  const rowsXml = seasons
+    .map(
+      (s, idx) =>
+        `<row r="${idx + 1}"><c r="A${idx + 1}" t="inlineStr"><is><t>${s}</t></is></c></row>`
+    )
+    .join("");
+  return (
+    '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+    `<dimension ref="A1:A${seasons.length}"/>` +
+    `<sheetData>${rowsXml}</sheetData>` +
     "</worksheet>"
   );
 }
@@ -487,6 +509,7 @@ export function buildVolleyboxXlsxBytes(rows: readonly VolleyboxExcelRow[]): Uin
     '<Default Extension="xml" ContentType="application/xml"/>' +
     '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
     '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' +
+    '<Override PartName="/xl/worksheets/sheet2.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' +
     '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>' +
     "</Types>";
 
@@ -499,14 +522,15 @@ export function buildVolleyboxXlsxBytes(rows: readonly VolleyboxExcelRow[]): Uin
   const workbook =
     '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
     '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">' +
-    `<sheets><sheet name="${escapeXml(VOLLEYBOX_EXCEL_SHEET_NAME)}" sheetId="1" r:id="rId1"/></sheets>` +
+    `<sheets><sheet name="${escapeXml(VOLLEYBOX_EXCEL_SHEET_NAME)}" sheetId="1" state="visible" r:id="rId1"/><sheet name="Seasons" sheetId="2" state="hidden" r:id="rId2"/></sheets>` +
     "</workbook>";
 
   const workbookRels =
     '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
     '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
     '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/>' +
-    '<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>' +
+    '<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet2.xml"/>' +
+    '<Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>' +
     "</Relationships>";
 
   const styles =
@@ -517,9 +541,11 @@ export function buildVolleyboxXlsxBytes(rows: readonly VolleyboxExcelRow[]): Uin
     '<borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>' +
     '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>' +
     '<cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs>' +
+    '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>' +
     "</styleSheet>";
 
   const sheet1 = buildSheetXml(VOLLEYBOX_EXCEL_HEADERS, rows);
+  const sheet2 = buildSeasonsSheetXml();
 
   return buildStoreZip([
     { name: "[Content_Types].xml", data: enc.encode(contentTypes) },
@@ -528,6 +554,7 @@ export function buildVolleyboxXlsxBytes(rows: readonly VolleyboxExcelRow[]): Uin
     { name: "xl/_rels/workbook.xml.rels", data: enc.encode(workbookRels) },
     { name: "xl/styles.xml", data: enc.encode(styles) },
     { name: "xl/worksheets/sheet1.xml", data: enc.encode(sheet1) },
+    { name: "xl/worksheets/sheet2.xml", data: enc.encode(sheet2) },
   ]);
 }
 
