@@ -20,8 +20,6 @@ import {
   PanelRightOpen,
 } from "lucide-react";
 import type { Match, StandingItem } from "@/types/fixture";
-import { BrandLogo } from "@/components/BrandLogo";
-import { SettingsControls } from "@/components/SettingsControls";
 import { VolleyboxWorkbenchPanel } from "@/components/dashboard/VolleyboxWorkbenchPanel";
 import { FixtureTable } from "@/components/FixtureTable";
 import { MatchInspectorPanel } from "@/components/match/MatchInspectorPanel";
@@ -275,29 +273,17 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
 
   return (
     <div className="min-h-screen bg-canvas text-ink flex flex-col">
-      {/* Üst Bar */}
-      <header className="bg-canvas/95 backdrop-blur border-b border-line/70 sticky top-0 z-30">
-        <div className="max-w-screen-2xl mx-auto px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
-          <div className="flex items-center gap-3 flex-wrap">
-            <BrandLogo />
-          </div>
-          <div className="flex items-center gap-2 ml-auto">
-            <SettingsControls />
-          </div>
-        </div>
-      </header>
-
-      <main id="main-content" className="max-w-screen-2xl w-full mx-auto px-3 sm:px-4 py-5 flex-1 space-y-4">
-        {/* Başlık & KPI Şeridi */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 bg-surface border border-line/70 rounded-2xl p-4">
+      <main id="main-content" className="max-w-screen-xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-6 flex-1 space-y-4">
+        {/* Sade Tek Satır Başlık, VB Linkleri ve Özet */}
+        <header className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-4 border-b border-line/50">
           <div className="space-y-1.5">
-            <div>
-              <h1 className="text-lg sm:text-xl font-black text-white tracking-tight">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <h1 className="text-lg sm:text-xl font-bold text-white tracking-tight">
                 TVF → Volleybox Maç Giriş Kokpiti
               </h1>
-              <p className="text-xs text-ink-2 mt-0.5">
-                Sultanlar: {updatedAtByLeague["sultanlar"] || "-"} • 1. Lig: {updatedAtByLeague["1-lig"] || "-"} • 2. Lig: {updatedAtByLeague["2-lig"] || "-"}
-              </p>
+              <span className="text-[11px] text-ink-3 tabular-nums">
+                Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · 1. Lig {updatedAtByLeague["1-lig"] || "-"} · 2. Lig {updatedAtByLeague["2-lig"] || "-"}
+              </span>
             </div>
             {leagueMatchesLinks.length > 0 && (
               <div className="flex flex-wrap items-center gap-1.5">
@@ -307,43 +293,43 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
                     href={lnk.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-canvas hover:bg-surface-raised border border-line/70 text-[11px] font-semibold text-sky-300 hover:text-sky-200 transition-colors"
+                    className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface/70 hover:bg-surface-raised border border-line/50 text-[11px] font-medium text-sky-300 hover:text-sky-200 transition-colors"
                   >
                     <span>{lnk.label}</span>
-                    <ExternalLink size={11} />
+                    <ExternalLink size={10} />
                   </a>
                 ))}
               </div>
             )}
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center">
-            <div className="bg-canvas/70 border border-line/60 rounded-xl px-3 py-2">
-              <div className="text-[10px] uppercase tracking-wider text-ink-3 font-semibold">Toplam</div>
-              <div className="text-base font-black text-white tabular-nums">{stats.total}</div>
+          <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs">
+            <div className="flex items-center gap-1.5">
+              <span className="text-ink-3">Toplam</span>
+              <span className="font-bold text-white tabular-nums">{stats.total}</span>
             </div>
-            <div className="bg-canvas/70 border border-line/60 rounded-xl px-3 py-2">
-              <div className="text-[10px] uppercase tracking-wider text-ink-3 font-semibold">Oynandı</div>
-              <div className="text-base font-black text-amber-400 tabular-nums">{stats.finished}</div>
+            <div className="flex items-center gap-1.5">
+              <span className="text-ink-3">Oynandı</span>
+              <span className="font-bold text-amber-400 tabular-nums">{stats.finished}</span>
             </div>
-            <div className="bg-canvas/70 border border-line/60 rounded-xl px-3 py-2">
-              <div className="text-[10px] uppercase tracking-wider text-ink-3 font-semibold">Gelecek</div>
-              <div className="text-base font-black text-sky-400 tabular-nums">{stats.upcoming}</div>
+            <div className="flex items-center gap-1.5">
+              <span className="text-ink-3">Gelecek</span>
+              <span className="font-bold text-sky-400 tabular-nums">{stats.upcoming}</span>
             </div>
-            <div className="bg-canvas/70 border border-line/60 rounded-xl px-3 py-2">
-              <div className="text-[10px] uppercase tracking-wider text-ink-3 font-semibold">Eşleşmeyen</div>
-              <div className="text-base font-black text-rose-400 tabular-nums">{unmappedTeams.length}</div>
+            <div className="flex items-center gap-1.5">
+              <span className="text-ink-3">Eşleşmeyen</span>
+              <span className="font-bold text-rose-400 tabular-nums">{unmappedTeams.length}</span>
             </div>
-            <div className="bg-canvas/70 border border-line/60 rounded-xl px-3 py-2 col-span-2 sm:col-span-1">
-              <div className="text-[10px] uppercase tracking-wider text-ink-3 font-semibold">Girildi ✓</div>
-              <div className="text-base font-black text-emerald-400 tabular-nums">{stats.enteredCount}</div>
+            <div className="flex items-center gap-1.5">
+              <span className="text-ink-3">Girildi</span>
+              <span className="font-bold text-emerald-400 tabular-nums">{stats.enteredCount}</span>
             </div>
           </div>
-        </div>
+        </header>
 
-        {/* Görünüm Sekmeleri */}
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="inline-flex flex-wrap items-center gap-1 p-1 rounded-xl bg-surface border border-line/80 text-xs font-semibold">
+        {/* Sade Görünüm Sekmeleri */}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line/40 pb-2">
+          <div className="flex flex-wrap items-center gap-1 text-xs font-semibold">
             <button
               type="button"
               onClick={() => setActiveView("workbench")}

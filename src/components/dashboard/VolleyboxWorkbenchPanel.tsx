@@ -469,10 +469,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   return (
     <section
       aria-label={title}
-      className="rounded-2xl bg-surface border border-line/80 shadow-card overflow-hidden"
+      className="rounded-xl bg-surface/60 border border-line/60 overflow-hidden"
     >
       {/* Header Bar */}
-      <div className="px-3.5 sm:px-4 py-3 bg-surface-raised/60 border-b border-line/70 flex flex-wrap items-center justify-between gap-2.5">
+      <div className="px-3.5 sm:px-4 py-2.5 border-b border-line/50 flex flex-wrap items-center justify-between gap-2.5">
         <div className="min-w-0">
           <div className="flex items-center gap-2 flex-wrap">
             <span className="w-2 h-2 rounded-full bg-primary shrink-0" />
@@ -531,7 +531,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
       </div>
 
       {/* Interactive Queue Tabs */}
-      <div className="px-3.5 sm:px-4 py-2.5 border-b border-line/60 bg-canvas/40 flex flex-wrap items-center justify-between gap-2">
+      <div className="px-3.5 sm:px-4 py-2 border-b border-line/40 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" role="tablist" aria-label="Volleybox iş kuyruğu sekmeleri">
           {tabs.map((tab) => {
             const isSelected = activeTab === tab.id;
