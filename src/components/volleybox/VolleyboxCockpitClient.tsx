@@ -306,35 +306,35 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
           <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs">
             <div className="flex items-center gap-1.5">
               <span className="text-ink-3">Toplam</span>
-              <span className="font-bold text-white tabular-nums">{stats.total}</span>
+              <span className="font-semibold text-white tabular-nums">{stats.total}</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span className="text-ink-3">Oynandı</span>
-              <span className="font-bold text-amber-400 tabular-nums">{stats.finished}</span>
+              <span className="font-semibold text-ink tabular-nums">{stats.finished}</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span className="text-ink-3">Gelecek</span>
-              <span className="font-bold text-sky-400 tabular-nums">{stats.upcoming}</span>
+              <span className="font-semibold text-ink tabular-nums">{stats.upcoming}</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span className="text-ink-3">Eşleşmeyen</span>
-              <span className="font-bold text-rose-400 tabular-nums">{unmappedTeams.length}</span>
+              <span className="font-semibold text-ink tabular-nums">{unmappedTeams.length}</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span className="text-ink-3">Girildi</span>
-              <span className="font-bold text-emerald-400 tabular-nums">{stats.enteredCount}</span>
+              <span className="font-semibold text-emerald-400 tabular-nums">{stats.enteredCount}</span>
             </div>
           </div>
         </header>
 
         {/* Sade Görünüm Sekmeleri */}
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line/40 pb-2">
-          <div className="flex flex-wrap items-center gap-1 text-xs font-semibold">
+          <div className="flex flex-wrap items-center gap-1 text-xs font-medium">
             <button
               type="button"
               onClick={() => setActiveView("workbench")}
               className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 ${
-                activeView === "workbench" ? "bg-primary text-primary-fg font-bold" : "text-ink-2 hover:text-white"
+                activeView === "workbench" ? "bg-surface-raised text-white font-semibold border border-line/60" : "text-ink-3 hover:text-white"
               }`}
             >
               <ListChecks size={13} />
@@ -344,7 +344,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
               type="button"
               onClick={() => setActiveView("matches")}
               className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${
-                activeView === "matches" ? "bg-primary text-primary-fg font-bold" : "text-ink-2 hover:text-white"
+                activeView === "matches" ? "bg-surface-raised text-white font-semibold border border-line/60" : "text-ink-3 hover:text-white"
               }`}
             >
               Checklist ({filteredMatches.length})
@@ -353,7 +353,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
               type="button"
               onClick={() => setActiveView("fixture")}
               className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 ${
-                activeView === "fixture" ? "bg-primary text-primary-fg font-bold" : "text-ink-2 hover:text-white"
+                activeView === "fixture" ? "bg-surface-raised text-white font-semibold border border-line/60" : "text-ink-3 hover:text-white"
               }`}
             >
               <Calendar size={13} />
@@ -363,7 +363,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
               type="button"
               onClick={() => setActiveView("unmapped")}
               className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 ${
-                activeView === "unmapped" ? "bg-rose-500 text-white font-bold" : "text-ink-2 hover:text-white"
+                activeView === "unmapped" ? "bg-surface-raised text-white font-semibold border border-line/60" : "text-ink-3 hover:text-white"
               }`}
             >
               <AlertTriangle size={13} />
@@ -373,7 +373,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
               type="button"
               onClick={() => setActiveView("cli")}
               className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 ${
-                activeView === "cli" ? "bg-emerald-500 text-black font-bold" : "text-ink-2 hover:text-white"
+                activeView === "cli" ? "bg-surface-raised text-white font-semibold border border-line/60" : "text-ink-3 hover:text-white"
               }`}
             >
               <Terminal size={13} />

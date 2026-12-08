@@ -129,36 +129,36 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
       id: "missing_scores",
       label: "Skoru Girilecekler",
       count: workbench.counts.missingScores,
-      icon: <CheckCircle2 size={13} className="text-rose-400" />,
-      accentClass: "border-rose-500/40 text-rose-300 bg-rose-500/15",
+      icon: <CheckCircle2 size={13} className="text-ink-2" />,
+      accentClass: "border-line/60 text-ink-2 bg-canvas/60",
     },
     {
       id: "discrepancies",
       label: "Bilgisi Değişenler",
       count: workbench.counts.discrepancies,
-      icon: <AlertTriangle size={13} className="text-amber-400" />,
-      accentClass: "border-amber-500/40 text-amber-300 bg-amber-500/15",
+      icon: <AlertTriangle size={13} className="text-ink-2" />,
+      accentClass: "border-line/60 text-ink-2 bg-canvas/60",
     },
     {
       id: "unsynced",
       label: "VB'ye Girilmeyenler",
       count: workbench.counts.unsynced,
-      icon: <ListChecks size={13} className="text-sky-400" />,
-      accentClass: "border-sky-500/40 text-sky-300 bg-sky-500/15",
+      icon: <ListChecks size={13} className="text-ink-2" />,
+      accentClass: "border-line/60 text-ink-2 bg-canvas/60",
     },
     {
       id: "unmapped_teams",
       label: "Eşleşmeyen Takımlar",
       count: workbench.counts.unmappedTeams,
-      icon: <Users size={13} className="text-purple-400" />,
-      accentClass: "border-purple-500/40 text-purple-300 bg-purple-500/15",
+      icon: <Users size={13} className="text-ink-2" />,
+      accentClass: "border-line/60 text-ink-2 bg-canvas/60",
     },
     {
       id: "standings_anomalies",
       label: "Puan & Hükmen",
       count: workbench.counts.standingsAnomalies,
-      icon: <ShieldAlert size={13} className="text-amber-400" />,
-      accentClass: "border-amber-500/40 text-amber-300 bg-amber-500/15",
+      icon: <ShieldAlert size={13} className="text-ink-2" />,
+      accentClass: "border-line/60 text-ink-2 bg-canvas/60",
     },
   ];
 
@@ -260,21 +260,21 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         <div
           key={m.id}
           onClick={() => onSelectMatch?.(m)}
-          className="p-2.5 sm:p-3 rounded-xl bg-surface-raised/60 hover:bg-surface-raised border border-line/70 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+          className="p-2.5 sm:p-3 rounded-lg bg-canvas/40 hover:bg-surface-raised/50 border border-line/50 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
         >
           <div className="min-w-0 space-y-1">
             <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
-              <span className="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold uppercase text-[10px]">
+              <span className="px-1.5 py-0.5 rounded bg-surface-raised text-ink-2 border border-line/50 font-medium text-[10px]">
                 {effCity || "Genel"}
               </span>
               <span className="font-scoreboard tabular-nums text-ink-2 font-semibold">
                 {m.date} {m.time}
               </span>
-              <span className="text-ink-2 truncate">
+              <span className="text-ink-3 truncate">
                 {m.category}
                 {m.group ? ` · ${m.group}` : ""}
               </span>
-              <span className="px-1.5 py-0.5 rounded bg-surface border border-line/70 text-[10px] font-semibold text-amber-300">
+              <span className="px-1.5 py-0.5 rounded bg-surface/70 border border-line/50 text-[10px] font-medium text-ink-2">
                 Tur: {roundLabel}
               </span>
             </div>
@@ -335,18 +335,18 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         <div
           key={m.id}
           onClick={() => onSelectMatch?.(m)}
-          className="p-2.5 sm:p-3 rounded-xl bg-amber-950/20 hover:bg-amber-950/35 border border-amber-500/40 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+          className="p-2.5 sm:p-3 rounded-lg bg-canvas/40 hover:bg-surface-raised/50 border border-line/50 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
         >
           <div className="min-w-0 space-y-1">
             <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
-              <span className="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold uppercase text-[10px]">
+              <span className="px-1.5 py-0.5 rounded bg-surface-raised text-ink-2 border border-line/50 font-medium text-[10px]">
                 {effCity || "Genel"}
               </span>
-              <span className="text-ink-2 truncate">
+              <span className="text-ink-3 truncate">
                 {m.category}
                 {m.group ? ` · ${m.group}` : ""}
               </span>
-              <span className="px-1.5 py-0.5 rounded bg-surface border border-amber-500/40 text-[10px] font-semibold text-amber-300">
+              <span className="px-1.5 py-0.5 rounded bg-surface/70 border border-line/50 text-[10px] font-medium text-ink-2">
                 Tur: {roundLabel}
               </span>
             </div>
@@ -403,21 +403,21 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
       <div
         key={m.id}
         onClick={() => onSelectMatch?.(m)}
-        className="p-2.5 sm:p-3 rounded-xl bg-surface-raised/60 hover:bg-surface-raised border border-line/70 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+        className="p-2.5 sm:p-3 rounded-lg bg-canvas/40 hover:bg-surface-raised/50 border border-line/50 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
       >
         <div className="min-w-0 space-y-1">
           <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
-            <span className="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold uppercase text-[10px]">
+            <span className="px-1.5 py-0.5 rounded bg-surface-raised text-ink-2 border border-line/50 font-medium text-[10px]">
               {effCity || "Genel"}
             </span>
             <span className="font-scoreboard tabular-nums text-ink font-semibold">
               {m.date} {m.time}
             </span>
-            <span className="text-ink-2 truncate">
+            <span className="text-ink-3 truncate">
               {m.category}
               {m.group ? ` · ${m.group}` : ""}
             </span>
-            <span className="px-1.5 py-0.5 rounded bg-surface border border-line/70 text-[10px] font-semibold text-amber-300">
+            <span className="px-1.5 py-0.5 rounded bg-surface/70 border border-line/50 text-[10px] font-medium text-ink-2">
               Tur: {roundLabel}
             </span>
           </div>
@@ -475,11 +475,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
       <div className="px-3.5 sm:px-4 py-2.5 border-b border-line/50 flex flex-wrap items-center justify-between gap-2.5">
         <div className="min-w-0">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="w-2 h-2 rounded-full bg-primary shrink-0" />
-            <h2 className="text-xs sm:text-sm font-bold text-white uppercase tracking-wider">
+            <h2 className="text-xs sm:text-sm font-semibold text-white">
               {title}
             </h2>
-            <span className="px-2 py-0.5 rounded-full text-[10px] font-scoreboard tabular-nums font-bold bg-primary/15 text-primary border border-primary/30">
+            <span className="px-2 py-0.5 rounded-full text-[11px] font-scoreboard tabular-nums font-medium bg-canvas/60 text-ink-2 border border-line/50">
               %{workbench.counts.syncPercent} VB Senkron ({workbench.counts.syncedMatches}/
               {workbench.counts.totalValidMatches})
             </span>
@@ -542,10 +541,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => handleTabChange(tab.id)}
-                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 border cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 border cursor-pointer ${
                   isSelected
-                    ? "bg-primary text-primary-fg border-primary font-bold"
-                    : "bg-surface text-ink-2 border-line/70 hover:text-white hover:bg-surface-raised"
+                    ? "bg-surface-raised text-white border-line font-semibold"
+                    : "bg-transparent text-ink-3 border-transparent hover:text-white hover:bg-surface-raised/50"
                 }`}
               >
                 {tab.icon}
@@ -610,19 +609,19 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
               <div className="space-y-4">
                 {groupedVisibleMatchQueues.map((leagueBucket) => (
                   <section key={leagueBucket.leagueKey} className="space-y-2">
-                    <div className="flex items-center justify-between px-3 py-2 rounded-xl bg-surface-raised/80 border border-line/80">
-                      <h3 className="text-xs font-black uppercase tracking-wider text-amber-300">
+                    <div className="flex items-center justify-between px-3 py-1.5 rounded-lg bg-surface-raised/40 border border-line/40">
+                      <h3 className="text-xs font-semibold text-white">
                         {leagueBucket.leagueLabel}
                       </h3>
-                      <span className="text-[11px] font-mono font-bold text-ink-2 tabular-nums">
+                      <span className="text-[11px] font-mono text-ink-3 tabular-nums">
                         {leagueBucket.totalCount} maç
                       </span>
                     </div>
-                    <div className="space-y-2.5 pl-0 sm:pl-2">
+                    <div className="space-y-2 pl-0 sm:pl-2">
                       {leagueBucket.groups.map((grp) => (
                         <div key={`${leagueBucket.leagueKey}-${grp.groupName}`} className="space-y-1.5">
-                          <div className="flex items-center justify-between px-2.5 py-1 rounded-lg bg-canvas/80 border border-line/60">
-                            <span className="text-[11px] font-bold text-sky-300">
+                          <div className="flex items-center justify-between px-2.5 py-1 rounded-md bg-canvas/50 border border-line/40">
+                            <span className="text-[11px] font-medium text-ink-2">
                               {grp.groupName}
                             </span>
                             <span className="text-[10px] font-mono text-ink-3 tabular-nums">
