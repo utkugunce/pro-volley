@@ -102,7 +102,7 @@ function getTodayIstanbulIso(): string {
 /** Resolves the exact Volleybox Tournament name (without trailing season). */
 export function resolveVolleyboxExcelTournament(match: Match): string {
   const catLower = trLower(match.category || "");
-  if (catLower.includes("sultanlar")) return "Vodafone Sultanlar Ligi";
+  if (catLower.includes("sultanlar")) return "Turkish League";
   if (catLower.includes("erkekler") && (catLower.includes("1. lig") || catLower.includes("1.lig"))) {
     return "Türkiye Erkekler Voleybol 1. Ligi";
   }

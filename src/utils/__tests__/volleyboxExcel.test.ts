@@ -42,7 +42,7 @@ describe("volleyboxExcel", () => {
       away_score: 1,
       status: "finished",
     };
-    expect(resolveVolleyboxExcelTournament(sultanlarMatch)).toBe("Vodafone Sultanlar Ligi");
+    expect(resolveVolleyboxExcelTournament(sultanlarMatch)).toBe("Turkish League");
     expect(resolveVolleyboxExcelRound(sultanlarMatch)).toBe("regular season - 12nd round");
 
     const lig1Match: Match = {
@@ -125,7 +125,7 @@ describe("volleyboxExcel", () => {
       "Women",
       "2026-11-22",
       "19:00:00",
-      "Vodafone Sultanlar Ligi",
+      "Turkish League",
       "2026/27",
       "regular season - 4th round",
       "Fenerbahçe Medicana",
@@ -144,7 +144,7 @@ describe("volleyboxExcel", () => {
       "Women",
       "2026-11-22",
       "19:00:00",
-      "Vodafone Sultanlar Ligi",
+      "Turkish League",
       "2026/27",
       "regular season - 4th round",
       "Team A",
@@ -184,7 +184,7 @@ describe("volleyboxExcel", () => {
     expect(text).toContain('<dimension ref="A1:K2"/>');
     expect(text).toContain("xl/worksheets/sheet1.xml");
     expect(text).toContain("xl/worksheets/sheet2.xml");
-    expect(text).toContain("Vodafone Sultanlar Ligi");
+    expect(text).toContain("Turkish League");
   });
 
   it("skips unannounced halls and past unscored matches", () => {
