@@ -5,12 +5,6 @@ import "./globals.css";
 import { THEME_INIT_SCRIPT } from "@/theme/theme";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { OfflineBanner } from "@/components/OfflineBanner";
-import { GlobalJsonLd } from "@/components/JsonLd";
-import { ProGlobalTopRibbon } from "@/components/layout/ProGlobalTopRibbon";
-import {
-  AnalyticsConsentWrapper,
-  CookieConsentBanner,
-} from "@/components/analytics/AnalyticsConsent";
 
 const manrope = localFont({
   src: [
@@ -137,11 +131,7 @@ export default function RootLayout({
         >
           Ana içeriğe atla
         </a>
-        <GlobalJsonLd />
-        <ProGlobalTopRibbon />
         {children}
-        <AnalyticsConsentWrapper />
-        <CookieConsentBanner />
         <ServiceWorkerRegister />
         <OfflineBanner />
       </body>
