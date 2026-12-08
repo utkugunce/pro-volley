@@ -456,10 +456,10 @@ describe("volleyboxExcel", () => {
     const rows = buildVolleyboxExcelRows([e1Match, e2Match], { todayIso: "2026-11-25" });
     expect(rows).toHaveLength(2);
     expect(rows[0][0]).toBe("Men");
-    expect(rows[0][3]).toBe("Arabica Coffee House Erkekler Voleybol 1.Ligi");
+    expect(rows[0][3]).toBe("Türkiye Erkekler Voleybol 1. Ligi");
     expect(rows[0][5]).toBe("regular season - 8th round");
     expect(rows[1][0]).toBe("Men");
-    expect(rows[1][3]).toBe("Uzman Posta Erkekler Voleybol 2. Ligi");
+    expect(rows[1][3]).toBe("Türkiye Erkekler Voleybol 2. Ligi");
     expect(rows[1][5]).toBe("Group 3");
   });
 });

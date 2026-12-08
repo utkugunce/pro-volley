@@ -104,10 +104,10 @@ export function resolveVolleyboxExcelTournament(match: Match): string {
   const catLower = trLower(match.category || "");
   if (catLower.includes("sultanlar")) return "Vodafone Sultanlar Ligi";
   if (catLower.includes("erkekler") && (catLower.includes("1. lig") || catLower.includes("1.lig"))) {
-    return "Arabica Coffee House Erkekler Voleybol 1.Ligi";
+    return "Türkiye Erkekler Voleybol 1. Ligi";
   }
   if (catLower.includes("erkekler") && (catLower.includes("2. lig") || catLower.includes("2.lig"))) {
-    return "Uzman Posta Erkekler Voleybol 2. Ligi";
+    return "Türkiye Erkekler Voleybol 2. Ligi";
   }
   if (catLower.includes("1. lig") || catLower.includes("1.lig")) {
     return "Türkiye Kadınlar Voleybol 1. Ligi";

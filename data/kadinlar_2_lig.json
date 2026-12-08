@@ -21563,18 +21563,18 @@
             "guest_name": "Venüs Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": "2026-12-27",
-            "vb_time": "14:00",
+            "vb_date": "2026-12-26",
+            "vb_time": "13:00",
             "vb_hall": "Uşak Kalfa Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2026-12-27",
-              "vb_time": "14:00",
+              "vb_date": "2026-12-26",
+              "vb_time": "13:00",
               "vb_hall": "Uşak Kalfa Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27) | Saat Değişti (TVF: 13:00 / VB: 14:00)"
+              "details": null
             }
           }
         },
@@ -110024,18 +110024,18 @@
         "guest_name": "Venüs Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "14:00",
+        "vb_date": "2026-12-26",
+        "vb_time": "13:00",
         "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "14:00",
+          "vb_date": "2026-12-26",
+          "vb_time": "13:00",
           "vb_hall": "Uşak Kalfa Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27) | Saat Değişti (TVF: 13:00 / VB: 14:00)"
+          "details": null
         }
       }
     },

@@ -4616,18 +4616,18 @@
             "guest_name": "Nilüfer Belediyespor Eker",
             "score": null,
             "has_score": false,
-            "vb_date": "2026-12-13",
-            "vb_time": "16:00",
+            "vb_date": "2026-12-12",
+            "vb_time": "19:30",
             "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2026-12-13",
-              "vb_time": "16:00",
+              "vb_date": "2026-12-12",
+              "vb_time": "19:30",
               "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
-              "details": "Tarih Değişti (TVF: 2026-12-12 / VB: 2026-12-13) | Saat Değişti (TVF: 19:30 / VB: 16:00)"
+              "details": null
             }
           }
         },
@@ -9458,18 +9458,18 @@
         "guest_name": "Nilüfer Belediyespor Eker",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-13",
-        "vb_time": "16:00",
+        "vb_date": "2026-12-12",
+        "vb_time": "19:30",
         "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-13",
-          "vb_time": "16:00",
+          "vb_date": "2026-12-12",
+          "vb_time": "19:30",
           "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-12 / VB: 2026-12-13) | Saat Değişti (TVF: 19:30 / VB: 16:00)"
+          "details": null
         }
       }
     },
