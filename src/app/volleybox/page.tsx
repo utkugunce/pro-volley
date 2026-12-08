@@ -14,7 +14,7 @@ import {
 import { getKadinlar1LigData } from "@/utils/kadinlar1LigServer";
 import { getKadinlar2LigData } from "@/utils/kadinlar2LigServer";
 import { getSultanlarLigiData } from "@/utils/sultanlarLigiServer";
-import { getErkekler1LigData, getErkekler2LigData } from "@/utils/erkeklerLigiServer";
+import { getEfelerLigiData, getErkekler1LigData, getErkekler2LigData } from "@/utils/erkeklerLigiServer";
 import { trLower } from "@/utils/turkishLocale";
 import {
   buildVolleyboxWorkbenchData,
@@ -62,6 +62,15 @@ export default function VolleyboxPage() {
       data: getSultanlarLigiData(),
     },
     {
+      key: "efeler",
+      label: "Efeler Ligi",
+      canonicalCategory: "SMS Grup Efeler Ligi",
+      isSingleGroup: true,
+      gender: "Erkek",
+      ageGroup: "Büyük Erkekler",
+      data: getEfelerLigiData(),
+    },
+    {
       key: "1-lig",
       label: "Kadınlar 1. Lig",
       canonicalCategory: "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
@@ -105,6 +114,7 @@ export default function VolleyboxPage() {
   const unmappedMap = new Map<string, UnmappedTeamItem>();
   const updatedAtByLeague: Record<CockpitLeagueKey, string> = {
     sultanlar: "",
+    efeler: "",
     "1-lig": "",
     "2-lig": "",
     "erkekler-1-lig": "",
@@ -112,6 +122,7 @@ export default function VolleyboxPage() {
   };
   const tournamentUrlsByLeague: Record<CockpitLeagueKey, string> = {
     sultanlar: "",
+    efeler: "",
     "1-lig": "",
     "2-lig": "",
     "erkekler-1-lig": "",

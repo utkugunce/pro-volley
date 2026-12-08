@@ -43,6 +43,7 @@ except Exception:
 from scripts.scrape_sultanlar_ligi import main as run_sultanlar
 from scripts.scrape_kadinlar_1_lig import main as run_kadinlar_1
 from scripts.scrape_kadinlar_2_lig import main as run_kadinlar_2
+from scripts.scrape_efeler_ligi import run_efeler_ligi_scraper as run_efeler
 from scripts.scrape_erkekler_1_lig import run_erkekler_1_lig_scraper as run_erkekler_1
 from scripts.scrape_erkekler_2_lig import run_erkekler_2_lig_scraper as run_erkekler_2
 
@@ -52,6 +53,7 @@ def main():
     parser.add_argument("--sultanlar", action="store_true", help="Yalnızca Vodafone Sultanlar Ligi'ni çek")
     parser.add_argument("--1-lig", dest="kadinlar_1", action="store_true", help="Yalnızca Arabica Coffee House Kadınlar Voleybol 1. Ligi'ni çek")
     parser.add_argument("--2-lig", dest="kadinlar_2", action="store_true", help="Yalnızca Kadınlar 2. Ligi'ni çek")
+    parser.add_argument("--efeler", dest="efeler", action="store_true", help="Yalnızca SMS Grup Efeler Ligi'ni çek")
     parser.add_argument("--erkekler-1", dest="erkekler_1", action="store_true", help="Yalnızca Erkekler Voleybol 1. Ligi'ni çek")
     parser.add_argument("--erkekler-2", dest="erkekler_2", action="store_true", help="Yalnızca Erkekler Voleybol 2. Ligi'ni çek")
     parser.add_argument("--all", action="store_true", help="Tüm profesyonel ligleri (Kadın & Erkek) çek")
@@ -59,10 +61,11 @@ def main():
 
     # Varsayılan: Eğer spesifik bayrak belirtilmemişse Sultanlar + 1. Lig çalıştırılır
     run_all = args.all
-    has_specific = any([args.sultanlar, args.kadinlar_1, args.kadinlar_2, args.erkekler_1, args.erkekler_2])
+    has_specific = any([args.sultanlar, args.kadinlar_1, args.kadinlar_2, args.efeler, args.erkekler_1, args.erkekler_2])
     run_sult = run_all or args.sultanlar or not has_specific
     run_k1 = run_all or args.kadinlar_1 or not has_specific
     run_k2 = run_all or args.kadinlar_2
+    run_ef = run_all or args.efeler
     run_e1 = run_all or args.erkekler_1
     run_e2 = run_all or args.erkekler_2
 
@@ -103,6 +106,16 @@ def main():
         except Exception as e:
             print(f"❌ Kadınlar 2. Ligi hatası: {e}")
             results["Kadınlar 2. Ligi"] = False
+
+    if run_ef:
+        print("\n" + "#" * 70)
+        print("🌟 4. SMS GRUP EFELER LİGİ")
+        print("#" * 70)
+        try:
+            results["Efeler Ligi"] = run_ef()
+        except Exception as e:
+            print(f"❌ Efeler Ligi hatası: {e}")
+            results["Efeler Ligi"] = False
 
     if run_e1:
         print("\n" + "#" * 70)

@@ -95,6 +95,7 @@ export function isProLeagueCategory(category?: string): boolean {
   }
   return (
     lower.includes("sultanlar") ||
+    lower.includes("efeler") ||
     lower.includes("erkekler 1") ||
     lower.includes("erkekler 2") ||
     lower.includes("erkekler voleybol") ||
@@ -123,6 +124,9 @@ export function canonicalizeLeagueCategory(category?: string): string {
   const lower = trLower(clean);
   if (lower.includes("sultanlar")) {
     return "Vodafone Sultanlar Ligi";
+  }
+  if (lower.includes("efeler")) {
+    return "SMS Grup Efeler Ligi";
   }
   if (lower.includes("erkekler") && (lower.includes("1. lig") || lower.includes("1.lig"))) {
     return "Arabica Coffee House Erkekler Voleybol 1. Ligi";
@@ -698,6 +702,9 @@ const LEAGUE_SORT_ORDER: Record<string, number> = {
   sultanlar: 0,
   "Vodafone Sultanlar Ligi": 0,
   "Sultanlar Ligi": 0,
+  efeler: 0.5,
+  "SMS Grup Efeler Ligi": 0.5,
+  "Efeler Ligi": 0.5,
   "1-lig": 1,
   "Arabica Coffee House Kadınlar Voleybol 1. Ligi": 1,
   "Kadınlar 1. Ligi": 1,

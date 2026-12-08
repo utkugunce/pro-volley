@@ -1209,6 +1209,20 @@ def sync_erkekler_2_lig_matches(
         team_alias_map
     )
 
+
+def sync_efeler_ligi_matches(
+    efeler_path: Path,
+    vb_tournaments: Dict[str, List[Dict[str, Any]]] = None,
+    team_alias_map: Dict[str, set] = None
+) -> Tuple[int, int]:
+    return sync_league_json_matches(
+        efeler_path,
+        "SMS Grup Efeler Ligi",
+        "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044",
+        vb_tournaments,
+        team_alias_map
+    )
+
 def main():
     ensure_scraper_dependencies()
     import argparse

@@ -24851,6 +24851,236 @@
         "YEŞİLÇINAR SPOR",
         "Yeşilçınar Voleybol Kulübü"
       ]
+    },
+    {
+      "internal_name": "ZİRAAT BANKKART",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Ziraat Bankkart",
+      "base_name": "Ziraat Bankası Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/ziraat-bankas-ankara-t2007",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "Ziraat Bankası Spor Kulübü",
+        "Ziraat Bankkart",
+        "ZİRAAT BANKKART"
+      ]
+    },
+    {
+      "internal_name": "HALKBANK",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Halkbank Spor Kulübü",
+      "base_name": "Halkbank Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/halkbank-ankara-t1534",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "HALKBANK",
+        "Halkbank Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "FENERBAHÇE MEDICANA",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Fenerbahçe Medicana",
+      "base_name": "Fenerbahçe",
+      "volleybox_url": "https://volleybox.net/fenerbahce-t1496",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "FENERBAHÇE MEDICANA",
+        "Fenerbahçe",
+        "Fenerbahçe Medicana"
+      ]
+    },
+    {
+      "internal_name": "GEBZE BELEDİYESİ SPOR",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Gebze Belediyesi Spor Kulübü",
+      "base_name": "Gebze Belediyesi Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/gebze-belediyesi-t20668",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "GEBZE BELEDİYESİ SPOR",
+        "Gebze Belediyesi Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "GALATASARAY MADEŞ MOBİLYA",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Galatasaray Madeş Mobilya",
+      "base_name": "Galatasaray",
+      "volleybox_url": "https://volleybox.net/galatasaray-istanbul-t1512",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "GALATASARAY MADEŞ MOBİLYA",
+        "Galatasaray",
+        "Galatasaray Madeş Mobilya"
+      ]
+    },
+    {
+      "internal_name": "İBB SPOR KULÜBÜ",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "İBB Spor Kulübü",
+      "base_name": "İBB Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/bb-spor-kulubu-t1563",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "İBB SPOR KULÜBÜ",
+        "İBB Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "SPOR TOTO",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Spor Toto Spor Kulübü",
+      "base_name": "Spor Toto Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/spor-toto-spor-kulubu-t1633",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "SPOR TOTO",
+        "Spor Toto Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "ON HOTELS ALANYA BELEDİYESPOR",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "ON Hotels Alanya Belediyespor",
+      "base_name": "Alanya Belediyespor",
+      "volleybox_url": "https://volleybox.net/alanya-belediyespor-t3651",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "Alanya Belediyespor",
+        "ON HOTELS ALANYA BELEDİYESPOR",
+        "ON Hotels Alanya Belediyespor"
+      ]
+    },
+    {
+      "internal_name": "ALTEKMA",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Altekma SK",
+      "base_name": "Altekma Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/altekma-sk-t3007",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "ALTEKMA",
+        "Altekma SK",
+        "Altekma Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "GAZİANTEP GENÇLİK SPOR",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Gaziantep Gençlik Spor",
+      "base_name": "Gaziantep Gençlik Spor",
+      "volleybox_url": "https://volleybox.net/gaziantep-genclik-spor-t18346",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "GAZİANTEP GENÇLİK SPOR",
+        "Gaziantep Gençlik Spor"
+      ]
+    },
+    {
+      "internal_name": "SULTANBEYLİ BELEDİYE SPOR",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Sultanbeyli Belediyespor",
+      "base_name": "Sultanbeyli Belediyespor",
+      "volleybox_url": "https://volleybox.net/sultanbeyli-belediyespor-t36291",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "SULTANBEYLİ BELEDİYE SPOR",
+        "Sultanbeyli Belediyespor"
+      ]
+    },
+    {
+      "internal_name": "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Akedaş Onikişubat Belediyespor",
+      "base_name": "Onikişubat Belediye Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/kahramanmaras-oniki-subat-belediye-spor-kulubu-t39979",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "AKEDAŞ ONİKİŞUBAT BELEDİYE SPOR",
+        "Akedaş Onikişubat Belediyespor",
+        "Onikişubat Belediye Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "İSTANBUL GENÇLİK",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "İstanbul Gençlik Spor Kulübü",
+      "base_name": "İstanbul Gençlik Spor Kulübü",
+      "volleybox_url": "https://volleybox.net/stanbul-genclik-spor-kulubu-t30038",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "İSTANBUL GENÇLİK",
+        "İstanbul Gençlik Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "SUNGURLU BELEDİYESİ SPOR",
+      "internal_category": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "Sungurlu Belediyespor",
+      "base_name": "Sungurlu Belediyespor",
+      "volleybox_url": "https://volleybox.net/sungurlu-belediyesi-t6580",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "SUNGURLU BELEDİYESİ SPOR",
+        "Sungurlu Belediyespor"
+      ]
     }
   ],
   "leagues": [
@@ -25849,6 +26079,16 @@
       "city_slug": "turkiye",
       "matched_as": "Uzman Posta Erkekler Voleybol 2. Ligi 2026/27",
       "volleybox_url": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046",
+      "age_category": null,
+      "confidence": "verified",
+      "season": "2026/27"
+    },
+    {
+      "internal_name": "SMS Grup Efeler Ligi",
+      "city": "Türkiye",
+      "city_slug": "turkiye",
+      "matched_as": "SMS Grup Efeler Ligi 2026/27",
+      "volleybox_url": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044",
       "age_category": null,
       "confidence": "verified",
       "season": "2026/27"

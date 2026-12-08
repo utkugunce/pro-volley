@@ -103,6 +103,7 @@ function getTodayIstanbulIso(): string {
 export function resolveVolleyboxExcelTournament(match: Match): string {
   const catLower = trLower(match.category || "");
   if (catLower.includes("sultanlar")) return "Turkish League";
+  if (catLower.includes("efeler")) return "Turkish League";
   if (catLower.includes("erkekler") && (catLower.includes("1. lig") || catLower.includes("1.lig"))) {
     return "Türkiye Erkekler Voleybol 1. Ligi";
   }
@@ -202,6 +203,7 @@ export function resolveVolleyboxExcelRound(match: Match, weekHint?: string): str
   // 3. Çok gruplu lig (A..J Grubu) + hafta
   const isSingleGroup =
     catLower.includes("sultanlar") ||
+    catLower.includes("efeler") ||
     (catLower.includes("erkekler") && (catLower.includes("1. lig") || catLower.includes("1.lig")));
   if (grpLetterMatch && !isSingleGroup) {
     const letter = grpLetterMatch[1];

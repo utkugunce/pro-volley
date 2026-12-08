@@ -31,6 +31,11 @@ function readLeagueJson(fileName: string, defaultLig: string): Kadinlar2LigData 
   return JSON.parse(fs.readFileSync(filePath, "utf-8"));
 }
 
+/** Sunucu tarafında SMS Grup Efeler Ligi JSON verisini diskten okur. */
+export function getEfelerLigiData(): Kadinlar2LigData {
+  return readLeagueJson("efeler_ligi.json", "SMS Grup Efeler Ligi");
+}
+
 /** Sunucu tarafında Erkekler Voleybol 1. Ligi JSON verisini diskten okur. */
 export function getErkekler1LigData(): Kadinlar2LigData {
   return readLeagueJson("erkekler_1_lig.json", "Arabica Coffee House Erkekler Voleybol 1. Ligi");

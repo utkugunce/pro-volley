@@ -462,4 +462,28 @@ describe("volleyboxExcel", () => {
     expect(rows[1][3]).toBe("Türkiye Erkekler Voleybol 2. Ligi");
     expect(rows[1][5]).toBe("Group 3");
   });
+
+  it("formats Men gender and Turkish League tournament/round names for Efeler Ligi", () => {
+    const efelerMatch: Match = {
+      id: "ef-1",
+      date: "2026-11-29",
+      time: "17:00",
+      hall: "Burhan Felek",
+      category: "SMS Grup Efeler Ligi",
+      age_group: "Büyük Erkekler",
+      gender: "Erkek",
+      group: "Lig Etabı",
+      week: "9",
+      match_no: "ef-1",
+      home_team: "Halkbank",
+      away_team: "Ziraat Bankkart",
+      status: "upcoming",
+    };
+
+    const rows = buildVolleyboxExcelRows([efelerMatch], { todayIso: "2026-11-25" });
+    expect(rows).toHaveLength(1);
+    expect(rows[0][0]).toBe("Men");
+    expect(rows[0][3]).toBe("Turkish League");
+    expect(rows[0][5]).toBe("regular season - 9th round");
+  });
 });

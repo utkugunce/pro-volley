@@ -33,6 +33,7 @@ const MobileMatchDrawer = dynamic(
 
 export type CockpitLeagueKey =
   | "sultanlar"
+  | "efeler"
   | "1-lig"
   | "2-lig"
   | "erkekler-1-lig"
@@ -273,6 +274,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
   const leagueMatchesLinks: Array<{ key: CockpitLeagueKey; label: string; url: string }> = (
     [
       { key: "sultanlar", label: "Sultanlar VB Maçlar", url: tournamentUrlsByLeague.sultanlar || "" },
+      { key: "efeler", label: "Efeler VB Maçlar", url: tournamentUrlsByLeague.efeler || "" },
       { key: "1-lig", label: "1. Lig VB Maçlar", url: tournamentUrlsByLeague["1-lig"] || "" },
       { key: "2-lig", label: "2. Lig VB Maçlar", url: tournamentUrlsByLeague["2-lig"] || "" },
       { key: "erkekler-1-lig", label: "Erkek 1. Lig VB Maçlar", url: tournamentUrlsByLeague["erkekler-1-lig"] || "" },
@@ -291,7 +293,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
                 TVF → Volleybox Maç Giriş Kokpiti
               </h1>
               <span className="text-[11px] text-ink-3 tabular-nums">
-                Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · K. 1. Lig {updatedAtByLeague["1-lig"] || "-"} · K. 2. Lig {updatedAtByLeague["2-lig"] || "-"} · E. 1. Lig {updatedAtByLeague["erkekler-1-lig"] || "-"} · E. 2. Lig {updatedAtByLeague["erkekler-2-lig"] || "-"}
+                Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · Efeler {updatedAtByLeague["efeler"] || "-"} · K. 1. Lig {updatedAtByLeague["1-lig"] || "-"} · K. 2. Lig {updatedAtByLeague["2-lig"] || "-"} · E. 1. Lig {updatedAtByLeague["erkekler-1-lig"] || "-"} · E. 2. Lig {updatedAtByLeague["erkekler-2-lig"] || "-"}
               </span>
             </div>
             {leagueMatchesLinks.length > 0 && (
@@ -428,6 +430,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
                       [
                         ["all", "Tümü"],
                         ["sultanlar", "Sultanlar"],
+                        ["efeler", "Efeler"],
                         ["1-lig", "K. 1. Lig"],
                         ["2-lig", "K. 2. Lig"],
                         ["erkekler-1-lig", "E. 1. Lig"],
