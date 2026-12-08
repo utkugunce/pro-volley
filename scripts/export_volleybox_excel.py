@@ -123,6 +123,9 @@ def resolve_volleybox_tournament_name(
         for lg in mdata.get("leagues", []):
             lg_url = (lg.get("volleybox_url") or "").rstrip("/")
             if lg_url and t_url and lg_url.split("-o")[-1] == t_url.rstrip("/").split("-o")[-1]:
+                base_name = (lg.get("base_name") or "").strip()
+                if base_name:
+                    return base_name
                 matched_as = (lg.get("matched_as") or "").strip()
                 if matched_as:
                     return re.sub(r"\s+20\d{2}[/-]\d{2}$", "", matched_as).strip()

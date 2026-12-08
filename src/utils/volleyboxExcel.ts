@@ -101,6 +101,11 @@ function getTodayIstanbulIso(): string {
 
 /** Resolves the exact Volleybox Tournament name (without trailing season). */
 export function resolveVolleyboxExcelTournament(match: Match): string {
+  const mapping = resolveVolleyboxLeagueMapping(match.category || "", match.city);
+  if (mapping?.base_name?.trim()) {
+    return mapping.base_name.trim();
+  }
+
   const catLower = trLower(match.category || "");
   if (catLower.includes("sultanlar")) return "Turkish League";
   if (catLower.includes("efeler")) return "Turkish League";
@@ -117,7 +122,6 @@ export function resolveVolleyboxExcelTournament(match: Match): string {
     return "Türkiye Kadınlar Voleybol 2. Ligi";
   }
 
-  const mapping = resolveVolleyboxLeagueMapping(match.category || "", match.city);
   if (mapping?.matched_as) {
     return mapping.matched_as.replace(/\s+20\d{2}[/-]\d{2}$/, "").trim();
   }
