@@ -24834,6 +24834,22 @@
         "TUŞBA GENÇLİK MERKEZİ",
         "Tuşba Gençlik Merkezi SK"
       ]
+    },
+    {
+      "internal_name": "YEŞİLÇINAR SPOR",
+      "internal_category": "Erkekler 2. Ligi",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "matched_as": "Yeşilçınar Voleybol Kulübü",
+      "base_name": "Yeşilçınar Voleybol Kulübü",
+      "volleybox_url": "https://volleybox.net/yesilcnar-spor-t36411",
+      "age_category": null,
+      "confidence": "verified",
+      "verified_at": "2026-12-08",
+      "aliases": [
+        "YEŞİLÇINAR SPOR",
+        "Yeşilçınar Voleybol Kulübü"
+      ]
     }
   ],
   "leagues": [

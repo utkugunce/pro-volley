@@ -29,6 +29,8 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 OUTPUT_FILE = os.path.join(DATA_DIR, "erkekler_2_lig.json")
 VBM_FILE = os.path.join(DATA_DIR, "volleybox-mappings.json")
 
+WITHDRAWN_TEAMS = ("CİZRE ATLETİK", "CIZRE ATLETIK")
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Content-Type": "application/json",
@@ -77,6 +79,8 @@ def extract_standings(snap_dict, group_no: int, team_map):
                             t = item
                         if t:
                             t_name = clean_text(t.get("TAKIMADI", ""))
+                            if any(w in t_name.upper() for w in WITHDRAWN_TEAMS):
+                                continue
                             vb_info = team_map.get(t_name.upper())
                             teams.append({
                                 "sira": int(t.get("SNO", 0)) if str(t.get("SNO", "0")).isdigit() else 0,
@@ -130,6 +134,8 @@ def extract_fixtures(snap_dict, group_no: int, team_map, existing_vb):
                                     skor = f"{set_a} - {set_b}" if (set_a != "" and set_b != "") else "- : -"
                                     t_a = clean_text(m.get("ATAKIMI", ""))
                                     t_b = clean_text(m.get("BTAKIMI", ""))
+                                    if any(w in t_a.upper() for w in WITHDRAWN_TEAMS) or any(w in t_b.upper() for w in WITHDRAWN_TEAMS):
+                                        continue
                                     vb_a = team_map.get(t_a.upper())
                                     vb_b = team_map.get(t_b.upper())
                                     mid = f"e2l_g{group_no}_m{m.get('MACNO', '')}_{m.get('ATAKIMIID', '')}_{m.get('BTAKIMIID', '')}"
