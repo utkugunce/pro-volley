@@ -1,25 +1,24 @@
-import { SultanlarLigiClient } from "@/components/sultanlar-ligi/SultanlarLigiClient";
-import { compactKadinlar2LigData } from "@/utils/kadinlar2LigPayload";
-import { getSultanlarLigiData } from "@/utils/sultanlarLigiServer";
+import VolleyboxPage from "./volleybox/page";
 
 export const revalidate = 300;
 
 export function generateMetadata(): import("next").Metadata {
-  const title = "Pro Voleybol — Sultanlar Ligi, 1. Lig & 2. Lig Canlı Puan Durumu ve Fikstür";
+  const title = "TVF → Volleybox Maç Giriş Kokpiti";
   const description =
-    "Türkiye Voleybol Federasyonu Vodafone Sultanlar Ligi, Arabica Coffee House Kadınlar 1. Ligi ve Uzman Posta Kadınlar 2. Ligi canlı puan durumu, fikstür ve sonuçlar.";
+    "TVF Sultanlar Ligi, Kadınlar 1. Ligi ve Kadınlar 2. Ligi maçlarını Volleybox'a hızlı giriş, Excel (.xlsx) dışa aktarım ve eşleştirme kokpiti.";
 
   return {
     title: {
       absolute: title,
     },
     description,
+    robots: { index: false, follow: false },
     openGraph: {
       title,
       description,
       type: "website",
       locale: "tr_TR",
-      images: [{ url: "/opengraph-image", width: 1200, height: 630, type: "image/png", alt: "Pro Voleybol" }],
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, type: "image/png", alt: "Volleybox Maç Giriş Kokpiti" }],
     },
     twitter: {
       card: "summary_large_image",
@@ -31,6 +30,5 @@ export function generateMetadata(): import("next").Metadata {
 }
 
 export default function Page() {
-  const data = compactKadinlar2LigData(getSultanlarLigiData());
-  return <SultanlarLigiClient initialData={data} initialTab="home" />;
+  return <VolleyboxPage />;
 }

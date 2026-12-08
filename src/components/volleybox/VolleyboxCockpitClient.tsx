@@ -21,7 +21,6 @@ import {
 } from "lucide-react";
 import type { Match, StandingItem } from "@/types/fixture";
 import { BrandLogo } from "@/components/BrandLogo";
-import { LeagueSwitcher } from "@/components/layout/LeagueSwitcher";
 import { SettingsControls } from "@/components/SettingsControls";
 import { VolleyboxWorkbenchPanel } from "@/components/dashboard/VolleyboxWorkbenchPanel";
 import { FixtureTable } from "@/components/FixtureTable";
@@ -281,7 +280,6 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
         <div className="max-w-screen-2xl mx-auto px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
           <div className="flex items-center gap-3 flex-wrap">
             <BrandLogo />
-            <LeagueSwitcher activeLeague="volleybox" />
           </div>
           <div className="flex items-center gap-2 ml-auto">
             <SettingsControls />
