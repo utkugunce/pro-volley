@@ -31,7 +31,12 @@ const MobileMatchDrawer = dynamic(
   { ssr: false }
 );
 
-export type CockpitLeagueKey = "sultanlar" | "1-lig" | "2-lig";
+export type CockpitLeagueKey =
+  | "sultanlar"
+  | "1-lig"
+  | "2-lig"
+  | "erkekler-1-lig"
+  | "erkekler-2-lig";
 
 export interface VolleyboxCockpitMatch {
   id: string;
@@ -69,8 +74,8 @@ interface VolleyboxCockpitClientProps {
   workbenchMatches?: Match[];
   workbenchStandings?: Record<string, StandingItem[]>;
   unmappedTeams: UnmappedTeamItem[];
-  updatedAtByLeague: Record<CockpitLeagueKey, string>;
-  tournamentUrlsByLeague?: Record<CockpitLeagueKey, string>;
+  updatedAtByLeague: Partial<Record<CockpitLeagueKey, string>>;
+  tournamentUrlsByLeague?: Partial<Record<CockpitLeagueKey, string>>;
 }
 
 const STORAGE_KEY = "pv-vb-entered-v1";
@@ -265,10 +270,12 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
 
   const leagueMatchesLinks: Array<{ key: CockpitLeagueKey; label: string; url: string }> = (
     [
-      { key: "sultanlar", label: "Sultanlar VB Maçlar", url: tournamentUrlsByLeague.sultanlar },
-      { key: "1-lig", label: "1. Lig VB Maçlar", url: tournamentUrlsByLeague["1-lig"] },
-      { key: "2-lig", label: "2. Lig VB Maçlar", url: tournamentUrlsByLeague["2-lig"] },
-    ] as const
+      { key: "sultanlar", label: "Sultanlar VB Maçlar", url: tournamentUrlsByLeague.sultanlar || "" },
+      { key: "1-lig", label: "1. Lig VB Maçlar", url: tournamentUrlsByLeague["1-lig"] || "" },
+      { key: "2-lig", label: "2. Lig VB Maçlar", url: tournamentUrlsByLeague["2-lig"] || "" },
+      { key: "erkekler-1-lig", label: "Erkek 1. Lig VB Maçlar", url: tournamentUrlsByLeague["erkekler-1-lig"] || "" },
+      { key: "erkekler-2-lig", label: "Erkek 2. Lig VB Maçlar", url: tournamentUrlsByLeague["erkekler-2-lig"] || "" },
+    ] as Array<{ key: CockpitLeagueKey; label: string; url: string }>
   ).filter((item) => Boolean(item.url));
 
   return (
@@ -282,7 +289,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
                 TVF → Volleybox Maç Giriş Kokpiti
               </h1>
               <span className="text-[11px] text-ink-3 tabular-nums">
-                Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · 1. Lig {updatedAtByLeague["1-lig"] || "-"} · 2. Lig {updatedAtByLeague["2-lig"] || "-"}
+                Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · K. 1. Lig {updatedAtByLeague["1-lig"] || "-"} · K. 2. Lig {updatedAtByLeague["2-lig"] || "-"} · E. 1. Lig {updatedAtByLeague["erkekler-1-lig"] || "-"} · E. 2. Lig {updatedAtByLeague["erkekler-2-lig"] || "-"}
               </span>
             </div>
             {leagueMatchesLinks.length > 0 && (
@@ -418,8 +425,10 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
                       [
                         ["all", "Tümü"],
                         ["sultanlar", "Sultanlar"],
-                        ["1-lig", "1. Lig"],
-                        ["2-lig", "2. Lig"],
+                        ["1-lig", "K. 1. Lig"],
+                        ["2-lig", "K. 2. Lig"],
+                        ["erkekler-1-lig", "E. 1. Lig"],
+                        ["erkekler-2-lig", "E. 2. Lig"],
                       ] as const
                     ).map(([key, label]) => (
                       <button

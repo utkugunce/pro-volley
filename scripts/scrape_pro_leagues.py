@@ -43,6 +43,8 @@ except Exception:
 from scripts.scrape_sultanlar_ligi import main as run_sultanlar
 from scripts.scrape_kadinlar_1_lig import main as run_kadinlar_1
 from scripts.scrape_kadinlar_2_lig import main as run_kadinlar_2
+from scripts.scrape_erkekler_1_lig import run_erkekler_1_lig_scraper as run_erkekler_1
+from scripts.scrape_erkekler_2_lig import run_erkekler_2_lig_scraper as run_erkekler_2
 
 
 def main():
@@ -50,14 +52,19 @@ def main():
     parser.add_argument("--sultanlar", action="store_true", help="Yalnızca Vodafone Sultanlar Ligi'ni çek")
     parser.add_argument("--1-lig", dest="kadinlar_1", action="store_true", help="Yalnızca Arabica Coffee House Kadınlar Voleybol 1. Ligi'ni çek")
     parser.add_argument("--2-lig", dest="kadinlar_2", action="store_true", help="Yalnızca Kadınlar 2. Ligi'ni çek")
-    parser.add_argument("--all", action="store_true", help="Sultanlar + 1. Lig + 2. Lig tamamını çek")
+    parser.add_argument("--erkekler-1", dest="erkekler_1", action="store_true", help="Yalnızca Erkekler Voleybol 1. Ligi'ni çek")
+    parser.add_argument("--erkekler-2", dest="erkekler_2", action="store_true", help="Yalnızca Erkekler Voleybol 2. Ligi'ni çek")
+    parser.add_argument("--all", action="store_true", help="Tüm profesyonel ligleri (Kadın & Erkek) çek")
     args = parser.parse_args()
 
     # Varsayılan: Eğer spesifik bayrak belirtilmemişse Sultanlar + 1. Lig çalıştırılır
     run_all = args.all
-    run_sult = run_all or args.sultanlar or (not args.sultanlar and not args.kadinlar_1 and not args.kadinlar_2)
-    run_k1 = run_all or args.kadinlar_1 or (not args.sultanlar and not args.kadinlar_1 and not args.kadinlar_2)
+    has_specific = any([args.sultanlar, args.kadinlar_1, args.kadinlar_2, args.erkekler_1, args.erkekler_2])
+    run_sult = run_all or args.sultanlar or not has_specific
+    run_k1 = run_all or args.kadinlar_1 or not has_specific
     run_k2 = run_all or args.kadinlar_2
+    run_e1 = run_all or args.erkekler_1
+    run_e2 = run_all or args.erkekler_2
 
     print("=" * 80)
     print("🏆 TVF PROFESYONEL LİGLER VERİ SENKRONİZASYONU")
@@ -96,6 +103,26 @@ def main():
         except Exception as e:
             print(f"❌ Kadınlar 2. Ligi hatası: {e}")
             results["Kadınlar 2. Ligi"] = False
+
+    if run_e1:
+        print("\n" + "#" * 70)
+        print("🏐 4. ERKEKLER VOLEYBOL 1. LİGİ")
+        print("#" * 70)
+        try:
+            results["Erkekler 1. Ligi"] = run_erkekler_1()
+        except Exception as e:
+            print(f"❌ Erkekler 1. Ligi hatası: {e}")
+            results["Erkekler 1. Ligi"] = False
+
+    if run_e2:
+        print("\n" + "#" * 70)
+        print("🏐 5. ERKEKLER VOLEYBOL 2. LİGİ")
+        print("#" * 70)
+        try:
+            results["Erkekler 2. Ligi"] = run_erkekler_2()
+        except Exception as e:
+            print(f"❌ Erkekler 2. Ligi hatası: {e}")
+            results["Erkekler 2. Ligi"] = False
 
     print("\n" + "=" * 80)
     print("📋 ÖZET SONUÇLAR:")

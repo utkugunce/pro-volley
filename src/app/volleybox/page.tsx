@@ -14,6 +14,7 @@ import {
 import { getKadinlar1LigData } from "@/utils/kadinlar1LigServer";
 import { getKadinlar2LigData } from "@/utils/kadinlar2LigServer";
 import { getSultanlarLigiData } from "@/utils/sultanlarLigiServer";
+import { getErkekler1LigData, getErkekler2LigData } from "@/utils/erkeklerLigiServer";
 import { trLower } from "@/utils/turkishLocale";
 import {
   getVolleyboxTournamentMatchesUrl,
@@ -46,6 +47,8 @@ export default function VolleyboxPage() {
     label: string;
     canonicalCategory: string;
     isSingleGroup: boolean;
+    gender: "Kadın" | "Erkek";
+    ageGroup: string;
     data: Kadinlar2LigData;
   }[] = [
     {
@@ -53,6 +56,8 @@ export default function VolleyboxPage() {
       label: "Sultanlar Ligi",
       canonicalCategory: "Vodafone Sultanlar Ligi",
       isSingleGroup: true,
+      gender: "Kadın",
+      ageGroup: "Büyük Kadınlar",
       data: getSultanlarLigiData(),
     },
     {
@@ -60,6 +65,8 @@ export default function VolleyboxPage() {
       label: "Kadınlar 1. Lig",
       canonicalCategory: "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
       isSingleGroup: false,
+      gender: "Kadın",
+      ageGroup: "Büyük Kadınlar",
       data: getKadinlar1LigData(),
     },
     {
@@ -67,7 +74,27 @@ export default function VolleyboxPage() {
       label: "Kadınlar 2. Lig",
       canonicalCategory: "Kadınlar 2. Ligi",
       isSingleGroup: false,
+      gender: "Kadın",
+      ageGroup: "Büyük Kadınlar",
       data: getKadinlar2LigData(),
+    },
+    {
+      key: "erkekler-1-lig",
+      label: "Erkekler 1. Lig",
+      canonicalCategory: "Arabica Coffee House Erkekler Voleybol 1. Ligi",
+      isSingleGroup: true,
+      gender: "Erkek",
+      ageGroup: "Büyük Erkekler",
+      data: getErkekler1LigData(),
+    },
+    {
+      key: "erkekler-2-lig",
+      label: "Erkekler 2. Lig",
+      canonicalCategory: "Erkekler 2. Ligi",
+      isSingleGroup: false,
+      gender: "Erkek",
+      ageGroup: "Büyük Erkekler",
+      data: getErkekler2LigData(),
     },
   ];
 
@@ -79,11 +106,15 @@ export default function VolleyboxPage() {
     sultanlar: "",
     "1-lig": "",
     "2-lig": "",
+    "erkekler-1-lig": "",
+    "erkekler-2-lig": "",
   };
   const tournamentUrlsByLeague: Record<CockpitLeagueKey, string> = {
     sultanlar: "",
     "1-lig": "",
     "2-lig": "",
+    "erkekler-1-lig": "",
+    "erkekler-2-lig": "",
   };
 
   for (const ds of datasets) {
@@ -143,8 +174,8 @@ export default function VolleyboxPage() {
 
       const converted = convertK2MatchToMatch(rawMatch, {
         category: ds.canonicalCategory,
-        age_group: "Büyük Kadınlar",
-        gender: "Kadın",
+        age_group: ds.ageGroup,
+        gender: ds.gender,
       });
       if (!converted.id) {
         converted.id = matchId;

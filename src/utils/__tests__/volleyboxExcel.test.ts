@@ -421,4 +421,45 @@ describe("volleyboxExcel", () => {
     expect(rows[1][6]).toBe("Fenerbahçe");
     expect(rows[1][7]).toBe("Galatasaray");
   });
+
+  it("formats Men gender and tournament/round names for Erkekler 1. Ligi and 2. Ligi", () => {
+    const e1Match: Match = {
+      id: "e1-1",
+      date: "2026-11-29",
+      time: "14:00",
+      hall: "TVF 50. Yıl",
+      category: "Arabica Coffee House Erkekler Voleybol 1. Ligi",
+      age_group: "Büyük Erkekler",
+      gender: "Erkek",
+      group: "Genel",
+      week: "8",
+      match_no: "e1-1",
+      home_team: "Team A",
+      away_team: "Team B",
+      status: "upcoming",
+    };
+    const e2Match: Match = {
+      id: "e2-1",
+      date: "2026-11-29",
+      time: "16:00",
+      hall: "Burhan Felek",
+      category: "Erkekler 2. Ligi",
+      age_group: "Büyük Erkekler",
+      gender: "Erkek",
+      group: "Grup 3",
+      match_no: "e2-1",
+      home_team: "Team C",
+      away_team: "Team D",
+      status: "upcoming",
+    };
+
+    const rows = buildVolleyboxExcelRows([e1Match, e2Match], { todayIso: "2026-11-25" });
+    expect(rows).toHaveLength(2);
+    expect(rows[0][0]).toBe("Men");
+    expect(rows[0][3]).toBe("Arabica Coffee House Erkekler Voleybol 1.Ligi");
+    expect(rows[0][5]).toBe("regular season - 8th round");
+    expect(rows[1][0]).toBe("Men");
+    expect(rows[1][3]).toBe("Uzman Posta Erkekler Voleybol 2. Ligi");
+    expect(rows[1][5]).toBe("Group 3");
+  });
 });

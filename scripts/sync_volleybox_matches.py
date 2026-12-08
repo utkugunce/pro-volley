@@ -1181,6 +1181,34 @@ def sync_sultanlar_ligi_matches(
         team_alias_map
     )
 
+
+def sync_erkekler_1_lig_matches(
+    e1_path: Path,
+    vb_tournaments: Dict[str, List[Dict[str, Any]]] = None,
+    team_alias_map: Dict[str, set] = None
+) -> Tuple[int, int]:
+    return sync_league_json_matches(
+        e1_path,
+        "Arabica Coffee House Erkekler Voleybol 1. Ligi",
+        "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045",
+        vb_tournaments,
+        team_alias_map
+    )
+
+
+def sync_erkekler_2_lig_matches(
+    e2_path: Path,
+    vb_tournaments: Dict[str, List[Dict[str, Any]]] = None,
+    team_alias_map: Dict[str, set] = None
+) -> Tuple[int, int]:
+    return sync_league_json_matches(
+        e2_path,
+        "Erkekler 2. Ligi",
+        "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046",
+        vb_tournaments,
+        team_alias_map
+    )
+
 def main():
     ensure_scraper_dependencies()
     import argparse

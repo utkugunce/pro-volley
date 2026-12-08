@@ -95,6 +95,9 @@ export function isProLeagueCategory(category?: string): boolean {
   }
   return (
     lower.includes("sultanlar") ||
+    lower.includes("erkekler 1") ||
+    lower.includes("erkekler 2") ||
+    lower.includes("erkekler voleybol") ||
     lower.includes("kadınlar 1") ||
     lower.includes("kadinlar 1") ||
     lower.includes("kadınlar 2") ||
@@ -102,7 +105,9 @@ export function isProLeagueCategory(category?: string): boolean {
     lower.includes("arabica") ||
     lower.includes("uzman posta") ||
     lower.includes("büyük kadınlar") ||
-    lower.includes("buyuk kadinlar")
+    lower.includes("buyuk kadinlar") ||
+    lower.includes("büyük erkekler") ||
+    lower.includes("buyuk erkekler")
   );
 }
 
@@ -118,6 +123,12 @@ export function canonicalizeLeagueCategory(category?: string): string {
   const lower = trLower(clean);
   if (lower.includes("sultanlar")) {
     return "Vodafone Sultanlar Ligi";
+  }
+  if (lower.includes("erkekler") && (lower.includes("1. lig") || lower.includes("1.lig"))) {
+    return "Arabica Coffee House Erkekler Voleybol 1. Ligi";
+  }
+  if (lower.includes("erkekler") && (lower.includes("2. lig") || lower.includes("2.lig"))) {
+    return "Erkekler 2. Ligi";
   }
   if (
     lower.includes("arabica") ||
@@ -200,6 +211,8 @@ export function toVolleyboxMatchesUrl(url?: string | null): string | null {
   let clean = url.trim().replace(/\/+$/, "");
   if (clean.startsWith("https://women.volleybox.net/") && !clean.includes("/tr/")) {
     clean = clean.replace("https://women.volleybox.net/", "https://women.volleybox.net/tr/");
+  } else if (clean.startsWith("https://volleybox.net/") && !clean.includes("/tr/")) {
+    clean = clean.replace("https://volleybox.net/", "https://volleybox.net/tr/");
   }
   if (!clean.endsWith("/matches")) {
     clean = `${clean}/matches`;
@@ -691,6 +704,14 @@ const LEAGUE_SORT_ORDER: Record<string, number> = {
   "2-lig": 2,
   "Kadınlar 2. Ligi": 2,
   "Kadınlar 2. Lig": 2,
+  "erkekler-1-lig": 3,
+  "Arabica Coffee House Erkekler Voleybol 1. Ligi": 3,
+  "Erkekler 1. Ligi": 3,
+  "Erkekler 1. Lig": 3,
+  "erkekler-2-lig": 4,
+  "Erkekler 2. Ligi": 4,
+  "Uzman Posta Erkekler Voleybol 2. Ligi": 4,
+  "Erkekler 2. Lig": 4,
 };
 
 /** Groups items first by league, then by group name within each league. */
