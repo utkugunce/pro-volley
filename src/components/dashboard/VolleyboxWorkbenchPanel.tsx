@@ -26,6 +26,7 @@ import {
   groupItemsByLeagueAndGroup,
   resolveVolleyboxLeagueMapping,
   type VolleyboxQueueTab,
+  type VolleyboxWorkbenchData,
 } from "@/utils/volleyboxWorkbench";
 import { downloadVolleyboxExcelFiles, resolveVolleyboxExcelRound } from "@/utils/volleyboxExcel";
 
@@ -37,6 +38,7 @@ interface VolleyboxWorkbenchPanelProps {
   isPartialData?: boolean;
   hideEnsureFullData?: boolean;
   showLeagueFilter?: boolean;
+  initialWorkbenchData?: VolleyboxWorkbenchData;
   onEnsureFullData?: () => void;
   onSelectMatch?: (match: Match) => void;
 }
@@ -51,6 +53,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   isPartialData = false,
   hideEnsureFullData = false,
   showLeagueFilter = false,
+  initialWorkbenchData,
   onEnsureFullData,
   onSelectMatch,
 }) => {
@@ -71,10 +74,12 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
     return matches.filter((m) => canonicalizeLeagueCategory(m.category) === leagueFilter);
   }, [matches, showLeagueFilter, leagueFilter]);
 
-  const workbench = useMemo(
-    () => buildVolleyboxWorkbenchData(scopedMatches, standings, city),
-    [scopedMatches, standings, city]
-  );
+  const workbench = useMemo(() => {
+    if (initialWorkbenchData && (!showLeagueFilter || leagueFilter === "all")) {
+      return initialWorkbenchData;
+    }
+    return buildVolleyboxWorkbenchData(scopedMatches, standings, city);
+  }, [initialWorkbenchData, showLeagueFilter, leagueFilter, scopedMatches, standings, city]);
 
   // Pick a meaningful default active tab with actionable items if missing_scores is empty
   const [activeTab, setActiveTab] = useState<VolleyboxQueueTab>(() => {

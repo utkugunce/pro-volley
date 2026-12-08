@@ -17,6 +17,7 @@ import { getSultanlarLigiData } from "@/utils/sultanlarLigiServer";
 import { getErkekler1LigData, getErkekler2LigData } from "@/utils/erkeklerLigiServer";
 import { trLower } from "@/utils/turkishLocale";
 import {
+  buildVolleyboxWorkbenchData,
   getVolleyboxTournamentMatchesUrl,
   resolveVolleyboxTeamMapping,
   toVolleyboxMatchesUrl,
@@ -258,11 +259,18 @@ export default function VolleyboxPage() {
     }
   }
 
+  const initialWorkbenchData = buildVolleyboxWorkbenchData(
+    workbenchMatches,
+    workbenchStandings,
+    "Türkiye"
+  );
+
   return (
     <VolleyboxCockpitClient
       matches={matches}
       workbenchMatches={workbenchMatches}
       workbenchStandings={workbenchStandings}
+      initialWorkbenchData={initialWorkbenchData}
       unmappedTeams={Array.from(unmappedMap.values())}
       updatedAtByLeague={updatedAtByLeague}
       tournamentUrlsByLeague={tournamentUrlsByLeague}

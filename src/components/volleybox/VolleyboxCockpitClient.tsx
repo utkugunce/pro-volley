@@ -24,7 +24,7 @@ import { VolleyboxWorkbenchPanel } from "@/components/dashboard/VolleyboxWorkben
 import { FixtureTable } from "@/components/FixtureTable";
 import { MatchInspectorPanel } from "@/components/match/MatchInspectorPanel";
 import { downloadVolleyboxExcelFiles, resolveVolleyboxExcelRound } from "@/utils/volleyboxExcel";
-import { groupItemsByLeagueAndGroup } from "@/utils/volleyboxWorkbench";
+import { groupItemsByLeagueAndGroup, type VolleyboxWorkbenchData } from "@/utils/volleyboxWorkbench";
 
 const MobileMatchDrawer = dynamic(
   () => import("@/components/MobileMatchDrawer").then((mod) => mod.MobileMatchDrawer),
@@ -73,6 +73,7 @@ interface VolleyboxCockpitClientProps {
   matches: VolleyboxCockpitMatch[];
   workbenchMatches?: Match[];
   workbenchStandings?: Record<string, StandingItem[]>;
+  initialWorkbenchData?: VolleyboxWorkbenchData;
   unmappedTeams: UnmappedTeamItem[];
   updatedAtByLeague: Partial<Record<CockpitLeagueKey, string>>;
   tournamentUrlsByLeague?: Partial<Record<CockpitLeagueKey, string>>;
@@ -90,6 +91,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
   matches,
   workbenchMatches = [],
   workbenchStandings = {},
+  initialWorkbenchData,
   unmappedTeams,
   updatedAtByLeague,
   tournamentUrlsByLeague = { sultanlar: "", "1-lig": "", "2-lig": "" },
@@ -407,6 +409,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
               <VolleyboxWorkbenchPanel
                 matches={workbenchMatches}
                 standings={workbenchStandings}
+                initialWorkbenchData={initialWorkbenchData}
                 city="Türkiye"
                 title="Tüm Pro Ligler — Volleybox Operatör İş Kuyruğu"
                 showLeagueFilter
