@@ -1358,7 +1358,7 @@ def main():
         vb_matches = fetch_volleybox_tournament_matches(url)
         print(f"   -> {len(vb_matches)} maç tespit edildi.")
 
-        age_cat = l.get("age_category", "").lower()
+        age_cat = (l.get("age_category") or "").lower()
         if city:
             add_vb_matches(vb_tournaments, normalize_tourn_key(internal_name, city), vb_matches)
             add_vb_matches(vb_tournaments, f"{internal_name}::{city}", vb_matches)

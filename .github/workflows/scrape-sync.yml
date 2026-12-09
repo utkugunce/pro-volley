@@ -205,9 +205,7 @@ jobs:
           )
 
           EXISTING=$(gh issue list --state open --label automation \
-
             --search "TVF sync failed in:title" --json number,title \
-
             --jq '[.[] | select(.title | contains("TVF sync failed"))][0].number // empty')
 
           if [ -n "$EXISTING" ]; then
