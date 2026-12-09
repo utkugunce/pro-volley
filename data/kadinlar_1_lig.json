@@ -3,7 +3,7 @@
     "lig_adi": "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
     "sezon": "2026-2027",
     "kategori": "Kadınlar 1. Ligi",
-    "guncellenme_zamani": "2026-12-08T21:46:47.615203",
+    "guncellenme_zamani": "2026-12-09T12:24:28.871675",
     "toplam_grup_sayisi": 2,
     "toplam_takim_sayisi": 28,
     "toplam_mac_sayisi": 196,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210/matches"
     },
     "volleybox_synced_matches": 196,
-    "volleybox_sync_updated_at": "2026-12-08T21:47:45.427969"
+    "volleybox_sync_updated_at": "2026-12-09T12:25:30.762221"
   },
   "gruplar": [
     {
@@ -4624,17 +4624,17 @@
             "score": null,
             "has_score": false,
             "vb_date": "2026-12-12",
-            "vb_time": "18:00",
+            "vb_time": "14:00",
             "vb_hall": "Akhisar Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
+              "has_diff": false,
               "date_diff": false,
-              "time_diff": true,
+              "time_diff": false,
               "hall_diff": false,
               "vb_date": "2026-12-12",
-              "vb_time": "18:00",
+              "vb_time": "14:00",
               "vb_hall": "Akhisar Spor Salonu",
-              "details": "Saat Değişti (TVF: 14:00 / VB: 18:00)"
+              "details": null
             }
           }
         },
@@ -15012,17 +15012,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": "18:00",
+        "vb_time": "14:00",
         "vb_hall": "Akhisar Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": "18:00",
+          "vb_time": "14:00",
           "vb_hall": "Akhisar Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 18:00)"
+          "details": null
         }
       }
     },

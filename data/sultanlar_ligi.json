@@ -3,7 +3,7 @@
     "lig_adi": "Vodafone Sultanlar Ligi",
     "sezon": "2026-2027",
     "kategori": "Sultanlar Ligi",
-    "guncellenme_zamani": "2026-12-08T21:46:18.593799",
+    "guncellenme_zamani": "2026-12-09T12:23:54.836042",
     "toplam_grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 119,
@@ -15,8 +15,8 @@
       "volleybox_turnuva": "https://women.volleybox.net/tr/women-vodafone-sultanlar-ligi-2026-27-o45086",
       "volleybox_maclar": "https://women.volleybox.net/tr/women-vodafone-sultanlar-ligi-2026-27-o45086/matches"
     },
-    "volleybox_synced_matches": 96,
-    "volleybox_sync_updated_at": "2026-12-08T21:46:39.479636"
+    "volleybox_synced_matches": 119,
+    "volleybox_sync_updated_at": "2026-12-09T12:24:20.732810"
   },
   "gruplar": [
     {
@@ -4602,18 +4602,25 @@
           "takim_a_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
           "takim_b_volleybox_name": "Eczacıbaşı Peron İstanbul",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428264",
+            "url": "https://women.volleybox.net/tr/afyon-belediye-yuntas-spor-kulubu-eczacbas-spor-kulubu-c428264",
+            "host_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
+            "guest_name": "Eczacıbaşı Peron İstanbul",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-05",
+            "vb_time": "16:00",
+            "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-05",
+              "vb_time": "16:00",
+              "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+              "details": null
             }
           }
         },
@@ -5003,18 +5010,25 @@
           "takim_a_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
           "takim_b_volleybox_name": "VakıfBank",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428366",
+            "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-vakfbank-c428366",
+            "host_name": "Manisa Büyükşehir Belediyespor Kulübü",
+            "guest_name": "VakıfBank",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-19",
+            "vb_time": "17:00",
+            "vb_hall": "Muradiye Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-19",
+              "vb_time": "17:00",
+              "vb_hall": "Muradiye Spor Salonu",
+              "details": null
             }
           }
         },
@@ -5404,18 +5418,25 @@
           "takim_a_volleybox_name": "Kuzeyboru",
           "takim_b_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428257",
+            "url": "https://women.volleybox.net/tr/kuzeyboru-manisa-buyuksehir-belediyespor-kulubu-c428257",
+            "host_name": "Kuzeyboru",
+            "guest_name": "Manisa Büyükşehir Belediyespor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "13:00",
+            "vb_hall": "Aksaray Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "13:00",
+              "vb_hall": "Aksaray Spor Salonu",
+              "details": null
             }
           }
         },
@@ -5448,18 +5469,25 @@
           "takim_a_volleybox_name": "İlbank",
           "takim_b_volleybox_name": "Zeren Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428262",
+            "url": "https://women.volleybox.net/tr/lbank-zeren-spor-kulubu-c428262",
+            "host_name": "İlbank",
+            "guest_name": "Zeren Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5492,18 +5520,25 @@
           "takim_a_volleybox_name": "Nilüfer Belediyespor Eker",
           "takim_b_volleybox_name": "Galatasaray Daikin",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428261",
+            "url": "https://women.volleybox.net/tr/nilufer-belediyespor-galatasaray-c428261",
+            "host_name": "Nilüfer Belediyespor Eker",
+            "guest_name": "Galatasaray Daikin",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "17:00",
+            "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "17:00",
+              "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5536,18 +5571,25 @@
           "takim_a_volleybox_name": "Türk Hava Yolları SK",
           "takim_b_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428258",
+            "url": "https://women.volleybox.net/tr/turk-hava-yollar-sk-afyon-belediye-yuntas-spor-kulubu-c428258",
+            "host_name": "Türk Hava Yolları SK",
+            "guest_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "13:00",
+            "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "13:00",
+              "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5580,18 +5622,25 @@
           "takim_a_volleybox_name": "Fenerbahçe Medicana",
           "takim_b_volleybox_name": "Beşiktaş",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428263",
+            "url": "https://women.volleybox.net/tr/fenerbahce-besiktas-c428263",
+            "host_name": "Fenerbahçe Medicana",
+            "guest_name": "Beşiktaş",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5624,18 +5673,25 @@
           "takim_a_volleybox_name": "VakıfBank",
           "takim_b_volleybox_name": "Göztepe Yuppo",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428259",
+            "url": "https://women.volleybox.net/tr/vakfbank-goztepe-sk-c428259",
+            "host_name": "VakıfBank",
+            "guest_name": "Göztepe Yuppo",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "14:00",
+            "vb_hall": "Vakıfbank Spor Sarayı",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "14:00",
+              "vb_hall": "Vakıfbank Spor Sarayı",
+              "details": null
             }
           }
         },
@@ -5668,18 +5724,25 @@
           "takim_a_volleybox_name": "Aras Kargo Spor Kulübü",
           "takim_b_volleybox_name": "Eczacıbaşı Peron İstanbul",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428260",
+            "url": "https://women.volleybox.net/tr/aras-kargo-spor-kulubu-eczacbas-spor-kulubu-c428260",
+            "host_name": "Aras Kargo Spor Kulübü",
+            "guest_name": "Eczacıbaşı Peron İstanbul",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-02",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-02",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -5712,18 +5775,25 @@
           "takim_a_volleybox_name": "Beşiktaş",
           "takim_b_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428265",
+            "url": "https://women.volleybox.net/tr/besiktas-manisa-buyuksehir-belediyespor-kulubu-c428265",
+            "host_name": "Beşiktaş",
+            "guest_name": "Manisa Büyükşehir Belediyespor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-08",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-08",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5756,18 +5826,25 @@
           "takim_a_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
           "takim_b_volleybox_name": "Nilüfer Belediyespor Eker",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428272",
+            "url": "https://women.volleybox.net/tr/afyon-belediye-yuntas-spor-kulubu-nilufer-belediyespor-c428272",
+            "host_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
+            "guest_name": "Nilüfer Belediyespor Eker",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-09",
+            "vb_time": "15:00",
+            "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-09",
+              "vb_time": "15:00",
+              "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+              "details": null
             }
           }
         },
@@ -5800,18 +5877,25 @@
           "takim_a_volleybox_name": "Zeren Spor Kulübü",
           "takim_b_volleybox_name": "VakıfBank",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428275",
+            "url": "https://women.volleybox.net/tr/zeren-spor-kulubu-vakfbank-c428275",
+            "host_name": "Zeren Spor Kulübü",
+            "guest_name": "VakıfBank",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-09",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-09",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5844,18 +5928,25 @@
           "takim_a_volleybox_name": "Eczacıbaşı Peron İstanbul",
           "takim_b_volleybox_name": "İlbank",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428279",
+            "url": "https://women.volleybox.net/tr/eczacbas-spor-kulubu-lbank-c428279",
+            "host_name": "Eczacıbaşı Peron İstanbul",
+            "guest_name": "İlbank",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-09",
+            "vb_time": "18:00",
+            "vb_hall": "Eczacıbaşı Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-09",
+              "vb_time": "18:00",
+              "vb_hall": "Eczacıbaşı Spor Salonu",
+              "details": null
             }
           }
         },
@@ -5888,18 +5979,25 @@
           "takim_a_volleybox_name": "Galatasaray Daikin",
           "takim_b_volleybox_name": "Aras Kargo Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428267",
+            "url": "https://women.volleybox.net/tr/galatasaray-aras-kargo-spor-kulubu-c428267",
+            "host_name": "Galatasaray Daikin",
+            "guest_name": "Aras Kargo Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-09",
+            "vb_time": "13:00",
+            "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-09",
+              "vb_time": "13:00",
+              "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5932,18 +6030,25 @@
           "takim_a_volleybox_name": "Türk Hava Yolları SK",
           "takim_b_volleybox_name": "Kuzeyboru",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428276",
+            "url": "https://women.volleybox.net/tr/turk-hava-yollar-sk-kuzeyboru-c428276",
+            "host_name": "Türk Hava Yolları SK",
+            "guest_name": "Kuzeyboru",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-09",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-09",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -5976,18 +6081,25 @@
           "takim_a_volleybox_name": "Göztepe Yuppo",
           "takim_b_volleybox_name": "Fenerbahçe Medicana",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428277",
+            "url": "https://women.volleybox.net/tr/goztepe-sk-fenerbahce-c428277",
+            "host_name": "Göztepe Yuppo",
+            "guest_name": "Fenerbahçe Medicana",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-09",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-09",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -6020,18 +6132,25 @@
           "takim_a_volleybox_name": "Kuzeyboru",
           "takim_b_volleybox_name": "Beşiktaş",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428342",
+            "url": "https://women.volleybox.net/tr/kuzeyboru-besiktas-c428342",
+            "host_name": "Kuzeyboru",
+            "guest_name": "Beşiktaş",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "14:00",
+            "vb_hall": "Aksaray Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "14:00",
+              "vb_hall": "Aksaray Spor Salonu",
+              "details": null
             }
           }
         },
@@ -6064,18 +6183,25 @@
           "takim_a_volleybox_name": "İlbank",
           "takim_b_volleybox_name": "Galatasaray Daikin",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428357",
+            "url": "https://women.volleybox.net/tr/lbank-galatasaray-c428357",
+            "host_name": "İlbank",
+            "guest_name": "Galatasaray Daikin",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -6108,18 +6234,25 @@
           "takim_a_volleybox_name": "Nilüfer Belediyespor Eker",
           "takim_b_volleybox_name": "Türk Hava Yolları SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428351",
+            "url": "https://women.volleybox.net/tr/nilufer-belediyespor-turk-hava-yollar-sk-c428351",
+            "host_name": "Nilüfer Belediyespor Eker",
+            "guest_name": "Türk Hava Yolları SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -6152,18 +6285,25 @@
           "takim_a_volleybox_name": "Fenerbahçe Medicana",
           "takim_b_volleybox_name": "Zeren Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428358",
+            "url": "https://women.volleybox.net/tr/fenerbahce-zeren-spor-kulubu-c428358",
+            "host_name": "Fenerbahçe Medicana",
+            "guest_name": "Zeren Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -6196,18 +6336,25 @@
           "takim_a_volleybox_name": "VakıfBank",
           "takim_b_volleybox_name": "Eczacıbaşı Peron İstanbul",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428343",
+            "url": "https://women.volleybox.net/tr/vakfbank-eczacbas-spor-kulubu-c428343",
+            "host_name": "VakıfBank",
+            "guest_name": "Eczacıbaşı Peron İstanbul",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "14:00",
+            "vb_hall": "Vakıfbank Spor Sarayı",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "14:00",
+              "vb_hall": "Vakıfbank Spor Sarayı",
+              "details": null
             }
           }
         },
@@ -6240,18 +6387,25 @@
           "takim_a_volleybox_name": "Aras Kargo Spor Kulübü",
           "takim_b_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428359",
+            "url": "https://women.volleybox.net/tr/aras-kargo-spor-kulubu-afyon-belediye-yuntas-spor-kulubu-c428359",
+            "host_name": "Aras Kargo Spor Kulübü",
+            "guest_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -6284,18 +6438,25 @@
           "takim_a_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
           "takim_b_volleybox_name": "Göztepe Yuppo",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428352",
+            "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-goztepe-sk-c428352",
+            "host_name": "Manisa Büyükşehir Belediyespor Kulübü",
+            "guest_name": "Göztepe Yuppo",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "16:00",
+            "vb_hall": "Muradiye Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "16:00",
+              "vb_hall": "Muradiye Spor Salonu",
+              "details": null
             }
           }
         }
@@ -10500,18 +10661,25 @@
       "takim_a_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
       "takim_b_volleybox_name": "Eczacıbaşı Peron İstanbul",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428264",
+        "url": "https://women.volleybox.net/tr/afyon-belediye-yuntas-spor-kulubu-eczacbas-spor-kulubu-c428264",
+        "host_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
+        "guest_name": "Eczacıbaşı Peron İstanbul",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-05",
+        "vb_time": "16:00",
+        "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-05",
+          "vb_time": "16:00",
+          "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -10901,18 +11069,25 @@
       "takim_a_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
       "takim_b_volleybox_name": "VakıfBank",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428366",
+        "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-vakfbank-c428366",
+        "host_name": "Manisa Büyükşehir Belediyespor Kulübü",
+        "guest_name": "VakıfBank",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-19",
+        "vb_time": "17:00",
+        "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-19",
+          "vb_time": "17:00",
+          "vb_hall": "Muradiye Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11302,18 +11477,25 @@
       "takim_a_volleybox_name": "Kuzeyboru",
       "takim_b_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428257",
+        "url": "https://women.volleybox.net/tr/kuzeyboru-manisa-buyuksehir-belediyespor-kulubu-c428257",
+        "host_name": "Kuzeyboru",
+        "guest_name": "Manisa Büyükşehir Belediyespor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "13:00",
+        "vb_hall": "Aksaray Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "13:00",
+          "vb_hall": "Aksaray Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11346,18 +11528,25 @@
       "takim_a_volleybox_name": "İlbank",
       "takim_b_volleybox_name": "Zeren Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428262",
+        "url": "https://women.volleybox.net/tr/lbank-zeren-spor-kulubu-c428262",
+        "host_name": "İlbank",
+        "guest_name": "Zeren Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11390,18 +11579,25 @@
       "takim_a_volleybox_name": "Nilüfer Belediyespor Eker",
       "takim_b_volleybox_name": "Galatasaray Daikin",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428261",
+        "url": "https://women.volleybox.net/tr/nilufer-belediyespor-galatasaray-c428261",
+        "host_name": "Nilüfer Belediyespor Eker",
+        "guest_name": "Galatasaray Daikin",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "17:00",
+        "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "17:00",
+          "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11434,18 +11630,25 @@
       "takim_a_volleybox_name": "Türk Hava Yolları SK",
       "takim_b_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428258",
+        "url": "https://women.volleybox.net/tr/turk-hava-yollar-sk-afyon-belediye-yuntas-spor-kulubu-c428258",
+        "host_name": "Türk Hava Yolları SK",
+        "guest_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11478,18 +11681,25 @@
       "takim_a_volleybox_name": "Fenerbahçe Medicana",
       "takim_b_volleybox_name": "Beşiktaş",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428263",
+        "url": "https://women.volleybox.net/tr/fenerbahce-besiktas-c428263",
+        "host_name": "Fenerbahçe Medicana",
+        "guest_name": "Beşiktaş",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11522,18 +11732,25 @@
       "takim_a_volleybox_name": "VakıfBank",
       "takim_b_volleybox_name": "Göztepe Yuppo",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428259",
+        "url": "https://women.volleybox.net/tr/vakfbank-goztepe-sk-c428259",
+        "host_name": "VakıfBank",
+        "guest_name": "Göztepe Yuppo",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "14:00",
+        "vb_hall": "Vakıfbank Spor Sarayı",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "14:00",
+          "vb_hall": "Vakıfbank Spor Sarayı",
+          "details": null
         }
       }
     },
@@ -11566,18 +11783,25 @@
       "takim_a_volleybox_name": "Aras Kargo Spor Kulübü",
       "takim_b_volleybox_name": "Eczacıbaşı Peron İstanbul",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428260",
+        "url": "https://women.volleybox.net/tr/aras-kargo-spor-kulubu-eczacbas-spor-kulubu-c428260",
+        "host_name": "Aras Kargo Spor Kulübü",
+        "guest_name": "Eczacıbaşı Peron İstanbul",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -11610,18 +11834,25 @@
       "takim_a_volleybox_name": "Beşiktaş",
       "takim_b_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428265",
+        "url": "https://women.volleybox.net/tr/besiktas-manisa-buyuksehir-belediyespor-kulubu-c428265",
+        "host_name": "Beşiktaş",
+        "guest_name": "Manisa Büyükşehir Belediyespor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-08",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-08",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11654,18 +11885,25 @@
       "takim_a_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
       "takim_b_volleybox_name": "Nilüfer Belediyespor Eker",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428272",
+        "url": "https://women.volleybox.net/tr/afyon-belediye-yuntas-spor-kulubu-nilufer-belediyespor-c428272",
+        "host_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
+        "guest_name": "Nilüfer Belediyespor Eker",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "15:00",
+        "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "15:00",
+          "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11698,18 +11936,25 @@
       "takim_a_volleybox_name": "Zeren Spor Kulübü",
       "takim_b_volleybox_name": "VakıfBank",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428275",
+        "url": "https://women.volleybox.net/tr/zeren-spor-kulubu-vakfbank-c428275",
+        "host_name": "Zeren Spor Kulübü",
+        "guest_name": "VakıfBank",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11742,18 +11987,25 @@
       "takim_a_volleybox_name": "Eczacıbaşı Peron İstanbul",
       "takim_b_volleybox_name": "İlbank",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428279",
+        "url": "https://women.volleybox.net/tr/eczacbas-spor-kulubu-lbank-c428279",
+        "host_name": "Eczacıbaşı Peron İstanbul",
+        "guest_name": "İlbank",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "18:00",
+        "vb_hall": "Eczacıbaşı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "18:00",
+          "vb_hall": "Eczacıbaşı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11786,18 +12038,25 @@
       "takim_a_volleybox_name": "Galatasaray Daikin",
       "takim_b_volleybox_name": "Aras Kargo Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428267",
+        "url": "https://women.volleybox.net/tr/galatasaray-aras-kargo-spor-kulubu-c428267",
+        "host_name": "Galatasaray Daikin",
+        "guest_name": "Aras Kargo Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11830,18 +12089,25 @@
       "takim_a_volleybox_name": "Türk Hava Yolları SK",
       "takim_b_volleybox_name": "Kuzeyboru",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428276",
+        "url": "https://women.volleybox.net/tr/turk-hava-yollar-sk-kuzeyboru-c428276",
+        "host_name": "Türk Hava Yolları SK",
+        "guest_name": "Kuzeyboru",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -11874,18 +12140,25 @@
       "takim_a_volleybox_name": "Göztepe Yuppo",
       "takim_b_volleybox_name": "Fenerbahçe Medicana",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428277",
+        "url": "https://women.volleybox.net/tr/goztepe-sk-fenerbahce-c428277",
+        "host_name": "Göztepe Yuppo",
+        "guest_name": "Fenerbahçe Medicana",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -11918,18 +12191,25 @@
       "takim_a_volleybox_name": "Kuzeyboru",
       "takim_b_volleybox_name": "Beşiktaş",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428342",
+        "url": "https://women.volleybox.net/tr/kuzeyboru-besiktas-c428342",
+        "host_name": "Kuzeyboru",
+        "guest_name": "Beşiktaş",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "14:00",
+        "vb_hall": "Aksaray Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "14:00",
+          "vb_hall": "Aksaray Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11962,18 +12242,25 @@
       "takim_a_volleybox_name": "İlbank",
       "takim_b_volleybox_name": "Galatasaray Daikin",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428357",
+        "url": "https://women.volleybox.net/tr/lbank-galatasaray-c428357",
+        "host_name": "İlbank",
+        "guest_name": "Galatasaray Daikin",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -12006,18 +12293,25 @@
       "takim_a_volleybox_name": "Nilüfer Belediyespor Eker",
       "takim_b_volleybox_name": "Türk Hava Yolları SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428351",
+        "url": "https://women.volleybox.net/tr/nilufer-belediyespor-turk-hava-yollar-sk-c428351",
+        "host_name": "Nilüfer Belediyespor Eker",
+        "guest_name": "Türk Hava Yolları SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -12050,18 +12344,25 @@
       "takim_a_volleybox_name": "Fenerbahçe Medicana",
       "takim_b_volleybox_name": "Zeren Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428358",
+        "url": "https://women.volleybox.net/tr/fenerbahce-zeren-spor-kulubu-c428358",
+        "host_name": "Fenerbahçe Medicana",
+        "guest_name": "Zeren Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -12094,18 +12395,25 @@
       "takim_a_volleybox_name": "VakıfBank",
       "takim_b_volleybox_name": "Eczacıbaşı Peron İstanbul",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428343",
+        "url": "https://women.volleybox.net/tr/vakfbank-eczacbas-spor-kulubu-c428343",
+        "host_name": "VakıfBank",
+        "guest_name": "Eczacıbaşı Peron İstanbul",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "14:00",
+        "vb_hall": "Vakıfbank Spor Sarayı",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "14:00",
+          "vb_hall": "Vakıfbank Spor Sarayı",
+          "details": null
         }
       }
     },
@@ -12138,18 +12446,25 @@
       "takim_a_volleybox_name": "Aras Kargo Spor Kulübü",
       "takim_b_volleybox_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428359",
+        "url": "https://women.volleybox.net/tr/aras-kargo-spor-kulubu-afyon-belediye-yuntas-spor-kulubu-c428359",
+        "host_name": "Aras Kargo Spor Kulübü",
+        "guest_name": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -12182,18 +12497,25 @@
       "takim_a_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
       "takim_b_volleybox_name": "Göztepe Yuppo",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428352",
+        "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-goztepe-sk-c428352",
+        "host_name": "Manisa Büyükşehir Belediyespor Kulübü",
+        "guest_name": "Göztepe Yuppo",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "16:00",
+        "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "16:00",
+          "vb_hall": "Muradiye Spor Salonu",
+          "details": null
         }
       }
     }

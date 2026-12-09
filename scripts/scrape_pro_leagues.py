@@ -43,7 +43,7 @@ except Exception:
 from scripts.scrape_sultanlar_ligi import main as run_sultanlar
 from scripts.scrape_kadinlar_1_lig import main as run_kadinlar_1
 from scripts.scrape_kadinlar_2_lig import main as run_kadinlar_2
-from scripts.scrape_efeler_ligi import run_efeler_ligi_scraper as run_efeler
+from scripts.scrape_efeler_ligi import run_efeler_ligi_scraper as run_efeler_fn
 from scripts.scrape_erkekler_1_lig import run_erkekler_1_lig_scraper as run_erkekler_1
 from scripts.scrape_erkekler_2_lig import run_erkekler_2_lig_scraper as run_erkekler_2
 
@@ -112,7 +112,7 @@ def main():
         print("🌟 4. SMS GRUP EFELER LİGİ")
         print("#" * 70)
         try:
-            results["Efeler Ligi"] = run_ef()
+            results["Efeler Ligi"] = run_efeler_fn()
         except Exception as e:
             print(f"❌ Efeler Ligi hatası: {e}")
             results["Efeler Ligi"] = False
