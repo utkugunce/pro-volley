@@ -64,6 +64,7 @@ ENV/
 Thumbs.db
 
 data/raw/
+data/.cache/
 data/.volleybox_names_cache.json
 data/.volleybox_auth.json
 data/.volleybox_browser_profile/

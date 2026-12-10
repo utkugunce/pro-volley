@@ -17,6 +17,7 @@ import sys
 import re
 import json
 import time
+import random
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from typing import Dict, Any, List, Optional, Tuple
@@ -301,10 +302,68 @@ def get_cffi_client(target: str = "safari17_0"):
     return c
 
 
+VOLLEYBOX_CACHE_DIR = BASE_DIR / "data" / ".cache" / "volleybox"
+VOLLEYBOX_CACHE_TTL_SECONDS = int(os.environ.get("VOLLEYBOX_CACHE_TTL_SECONDS", "3600"))
+_VOLLEYBOX_RATE_LIMITED = False
+
+
+def _is_rate_limited_response(resp) -> bool:
+    if resp is None:
+        return False
+    if resp.status_code == 429:
+        return True
+    if resp.status_code == 403:
+        body = (getattr(resp, "text", "") or "").lower()
+        if "1015" in body or "rate limit" in body or "you are being rate limited" in body:
+            return True
+    return False
+
+
+def _load_cached_tournament_matches(tournament_id: str) -> Optional[List[Dict[str, Any]]]:
+    if VOLLEYBOX_CACHE_TTL_SECONDS <= 0 or os.environ.get("VOLLEYBOX_NO_CACHE") == "1":
+        return None
+    cache_path = VOLLEYBOX_CACHE_DIR / f"{tournament_id}.json"
+    if not cache_path.exists():
+        return None
+    try:
+        age = time.time() - cache_path.stat().st_mtime
+        if age > VOLLEYBOX_CACHE_TTL_SECONDS:
+            return None
+        with open(cache_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, list) and len(data) > 0:
+            print(f"  📦 Volleybox önbelleğinden okundu (o{tournament_id}, {int(age // 60)} dk önce): {len(data)} maç")
+            return data
+    except Exception:
+        return None
+    return None
+
+
+def _save_cached_tournament_matches(tournament_id: str, matches: List[Dict[str, Any]]) -> None:
+    if not matches or VOLLEYBOX_CACHE_TTL_SECONDS <= 0:
+        return
+    try:
+        VOLLEYBOX_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cache_path = VOLLEYBOX_CACHE_DIR / f"{tournament_id}.json"
+        with open(cache_path, "w", encoding="utf-8") as f:
+            json.dump(matches, f, ensure_ascii=False)
+    except Exception:
+        pass
+
+
 def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, Any]]:
+    global _VOLLEYBOX_RATE_LIMITED
     ensure_scraper_dependencies()
     tournament_id = extract_tournament_id(tournament_url)
     if not tournament_id:
+        return []
+
+    cached = _load_cached_tournament_matches(tournament_id)
+    if cached is not None:
+        return cached
+
+    if _VOLLEYBOX_RATE_LIMITED:
+        print(f"  [UYARI] Önceki istekte Volleybox hız sınırı (1015/429) görüldüğü için atlanıyor ({tournament_url.split('/')[-1]}). Kayıtlı eşleşmeler korunacak.")
         return []
 
     matches_url = tournament_url.rstrip("/") + "/matches"
@@ -313,13 +372,17 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
     try:
         if HAS_CURL_CFFI:
             resp = None
-            for imp in ["safari17_0", "chrome124", "safari15_5", "chrome120"]:
+            for idx, imp in enumerate(["safari17_0", "chrome124"]):
+                if idx > 0:
+                    time.sleep(random.uniform(2.0, 3.5))
                 try:
                     if client:
                         client.close()
                     client = get_cffi_client(imp)
                     resp = client.get(matches_url, timeout=15.0)
                     if resp.status_code == 200:
+                        break
+                    if _is_rate_limited_response(resp):
                         break
                 except Exception:
                     continue
@@ -329,8 +392,9 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             client = httpx.Client(headers=HEADERS, timeout=15.0, follow_redirects=True)
             resp = client.get(matches_url, timeout=15.0)
 
-        if resp.status_code == 429:
-            print(f"  [UYARI] Volleybox hız sınırına (429) ulaşıldı ({tournament_url.split('/')[-1]}). Mevcut veriler korunuyor.")
+        if _is_rate_limited_response(resp):
+            _VOLLEYBOX_RATE_LIMITED = True
+            print(f"  [UYARI] Volleybox hız sınırına (429/1015) ulaşıldı ({tournament_url.split('/')[-1]}). Kalan Volleybox istekleri durduruluyor ve mevcut veriler korunuyor.")
             client.close()
             return []
         if resp.status_code == 403:
@@ -367,15 +431,19 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
     for rid in sorted(round_ids, key=lambda x: int(x) if x.isdigit() else 0):
         round_url = f"{matches_url}?round_id={rid}"
         try:
+            time.sleep(random.uniform(2.0, 3.5))
             r_resp = client.get(round_url, timeout=15.0)
-            if r_resp.status_code == 429:
-                print(f"  [UYARI] Round {rid} için hız sınırına (429) ulaşıldı, ana sayfadaki maçlar kullanılıyor.")
+            if _is_rate_limited_response(r_resp):
+                _VOLLEYBOX_RATE_LIMITED = True
+                print(f"  [UYARI] Round {rid} için Volleybox hız sınırına (429/1015) ulaşıldı, kalan istekler durduruluyor.")
+                break
+            if r_resp.status_code == 403:
+                print(f"  [UYARI] Round {rid} için 403 döndü, ana sayfadaki maçlar kullanılıyor.")
                 break
             r_resp.raise_for_status()
             r_soup = BeautifulSoup(r_resp.text, "html.parser")
             boxes = r_soup.find_all("div", class_=lambda c: c and "match_box" in str(c))
             all_match_boxes.extend(boxes)
-            time.sleep(1.0)
         except Exception as ex:
             print(f"  [UYARI] Round {rid} maçları çekilemedi ({round_url}): {ex}")
 
@@ -463,6 +531,9 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             "url": m_link,
             "round": round_name
         })
+
+    if parsed_matches and not _VOLLEYBOX_RATE_LIMITED:
+        _save_cached_tournament_matches(tournament_id, parsed_matches)
 
     return parsed_matches
 

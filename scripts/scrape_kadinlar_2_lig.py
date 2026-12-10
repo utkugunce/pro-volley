@@ -301,7 +301,7 @@ def run_kadinlar_2_lig_scraper(silent: bool = False):
     log("=" * 70)
     
     os.makedirs(DATA_DIR, exist_ok=True)
-    vb_teams = fetch_volleybox_teams()
+    vb_teams = None
     
     client = httpx.Client(headers=HEADERS, timeout=30)
     
@@ -448,7 +448,9 @@ def run_kadinlar_2_lig_scraper(silent: bool = False):
                 vb_name = m_info.get("matched_as")
                 logo_val = m_info.get("local_logo") or m_info.get("logo_url")
             else:
-                # 2. Canlı Volleybox fuzzy matching fallback
+                # 2. Canlı Volleybox fuzzy matching fallback (yalnızca eşleşmeyen takım varsa çek)
+                if vb_teams is None:
+                    vb_teams = fetch_volleybox_teams()
                 vb_url, vb_name = match_volleybox(t_name, vb_teams)
                 logo_val = None
 
