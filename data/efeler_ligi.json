@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "SMS Grup Efeler Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-09T12:35:08.956680",
+    "guncellenme_zamani": "2026-12-10T11:27:10.659541",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 105,
@@ -11,9 +11,7 @@
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/efeler-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044"
-    },
-    "volleybox_synced_matches": 105,
-    "volleybox_sync_updated_at": "2026-12-09T12:35:30.689443"
+    }
   },
   "gruplar": [
     {
@@ -399,8 +397,7 @@
           "volleybox_name": "Sungurlu Belediyespor"
         }
       ],
-      "mac_sayisi": 105,
-      "fikstur": []
+      "mac_sayisi": 105
     }
   ],
   "tum_takimlar": [

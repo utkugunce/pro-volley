@@ -2,18 +2,16 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-09T12:33:24.907098",
+    "guncellenme_zamani": "2026-12-10T11:27:15.296268",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
-    "toplam_mac_sayisi": 102,
+    "toplam_mac_sayisi": 103,
     "tamamlanan_mac_sayisi": 67,
     "volleybox_eslesme_sayisi": 14,
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-1-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
-    },
-    "volleybox_synced_matches": 102,
-    "volleybox_sync_updated_at": "2026-12-09T12:33:49.394548"
+    }
   },
   "gruplar": [
     {
@@ -426,8 +424,7 @@
           "volleybox_name": "SULTANBEYLİ BELEDİYE SPOR"
         }
       ],
-      "mac_sayisi": 102,
-      "fikstur": []
+      "mac_sayisi": 103
     }
   ],
   "tum_takimlar": [
@@ -6039,6 +6036,35 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "e1l_m118_2699_2710",
+      "mac_no": "118",
+      "grup_no": 1,
+      "grup_adi": "Genel",
+      "hafta": 17,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "15:00",
+      "sehir": "İZMİR",
+      "salon": "TVF ATATÜRK VOLEYBOL SPOR KOMPLEKSİ",
+      "takim_a": "ARKAS SPOR",
+      "takim_b": "TOKAT BELEDİYE SPOR",
+      "takim_a_id": "2699",
+      "takim_b_id": "2710",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7722699.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7722710.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/arkas-spor-kulubu-t1329",
+      "takim_b_volleybox_url": "https://volleybox.net/tokat-belediye-plevnespor-t1887",
+      "takim_a_volleybox_name": "Arkas Spor",
+      "takim_b_volleybox_name": "Tokat Belediyespor"
     }
   ]
 }

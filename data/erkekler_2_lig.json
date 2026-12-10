@@ -2,18 +2,16 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-09T12:33:53.801478",
+    "guncellenme_zamani": "2026-12-10T11:27:19.564032",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
-    "toplam_mac_sayisi": 368,
+    "toplam_mac_sayisi": 374,
     "tamamlanan_mac_sayisi": 285,
     "volleybox_eslesme_sayisi": 49,
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-2-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
-    },
-    "volleybox_synced_matches": 368,
-    "volleybox_sync_updated_at": "2026-12-09T12:34:33.534890"
+    }
   },
   "gruplar": [
     {
@@ -318,8 +316,7 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 84,
-      "fikstur": []
+      "mac_sayisi": 86
     },
     {
       "grup_no": 2,
@@ -650,8 +647,7 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 110,
-      "fikstur": []
+      "mac_sayisi": 111
     },
     {
       "grup_no": 3,
@@ -982,8 +978,7 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 94,
-      "fikstur": []
+      "mac_sayisi": 94
     },
     {
       "grup_no": 4,
@@ -1206,8 +1201,7 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 46,
-      "fikstur": []
+      "mac_sayisi": 47
     },
     {
       "grup_no": 5,
@@ -1403,8 +1397,7 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 34,
-      "fikstur": []
+      "mac_sayisi": 36
     }
   ],
   "tum_takimlar": [
@@ -7045,6 +7038,64 @@
       }
     },
     {
+      "id": "e2l_g1_m92_2761_2740",
+      "mac_no": "92",
+      "grup_no": 1,
+      "grup_adi": "Grup 1",
+      "hafta": 19,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "BURSA",
+      "salon": "YENİŞEHİR SPOR SALONU",
+      "takim_a": "YENİŞEHİR BLD. SPOR",
+      "takim_b": "KARACABEY BELEDİYE",
+      "takim_a_id": "2761",
+      "takim_b_id": "2740",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/yenisehir-belediyespor-t1384",
+      "takim_b_volleybox_url": "https://volleybox.net/karacabey-belediyesi-spor-t10962",
+      "takim_a_volleybox_name": "Yenişehir Belediyespor",
+      "takim_b_volleybox_name": "Karacabey Belediye Spor"
+    },
+    {
+      "id": "e2l_g1_m91_2764_2733",
+      "mac_no": "91",
+      "grup_no": 1,
+      "grup_adi": "Grup 1",
+      "hafta": 19,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "19:00",
+      "sehir": "İZMİR",
+      "salon": "GAZİEMİR SPOR SALONU",
+      "takim_a": "ALTELİFE YSK YILDIZ SPOR",
+      "takim_b": "GÜNER KARAKAYA",
+      "takim_a_id": "2764",
+      "takim_b_id": "2733",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/yldz-voleybol-t21561",
+      "takim_b_volleybox_url": "https://volleybox.net/guner-karakaya-spor-kulubu-t36414",
+      "takim_a_volleybox_name": "alteLife YSK Yıldız Spor Kulübü",
+      "takim_b_volleybox_name": "Güner Karakaya Spor Kulübü"
+    },
+    {
       "id": "e2l_g2_m4_2725_2716",
       "mac_no": "4",
       "grup_no": 2,
@@ -12653,6 +12704,35 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "e2l_g2_m111_2750_2739",
+      "mac_no": "111",
+      "grup_no": 2,
+      "grup_adi": "Grup 2",
+      "hafta": 19,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "18:00",
+      "sehir": "İSTANBUL",
+      "salon": "OĞUZ CANPOLAT ANADOLU LİSESİ SPOR SALONU",
+      "takim_a": "OĞUZ CANPOLAT ANADOLU LİSESİ",
+      "takim_b": "İSTANBUL VOLEYBOL",
+      "takim_a_id": "2750",
+      "takim_b_id": "2739",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/oguz-canpolat-anadolu-lisesi-spor-kulubu-t45618",
+      "takim_b_volleybox_url": "https://volleybox.net/stanbul-voleybol-kulubu-t10955",
+      "takim_a_volleybox_name": "Oğuz Canpolat Anadolu Lisesi Spor Kulübü",
+      "takim_b_volleybox_name": "İstanbul Voleybol Kulübü"
     },
     {
       "id": "e2l_g3_m6_2746_2759",
@@ -19795,6 +19875,35 @@
       }
     },
     {
+      "id": "e2l_g4_m45_2726_2760",
+      "mac_no": "45",
+      "grup_no": 4,
+      "grup_adi": "Grup 4",
+      "hafta": 12,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "ELAZIĞ",
+      "salon": "AHMET AYTAR SPOR SALONU",
+      "takim_a": "ELAZIĞ GENÇLİK SPOR",
+      "takim_b": "YENİ SOLHAN SPOR",
+      "takim_a_id": "2726",
+      "takim_b_id": "2760",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/elazg-genclik-ve-spor-l-mudurlugu-sk-t36272",
+      "takim_b_volleybox_url": "https://volleybox.net/solhan-spor-kulubu-t4536",
+      "takim_a_volleybox_name": "Elazığ Gençlik Ve Spor İl Müdürlüğü SK",
+      "takim_b_volleybox_name": "Yeni Solhan Spor"
+    },
+    {
       "id": "e2l_g5_m2_2754_2756",
       "mac_no": "2",
       "grup_no": 5,
@@ -21527,6 +21636,64 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "e2l_g5_m46_2734_2742",
+      "mac_no": "46",
+      "grup_no": 5,
+      "grup_adi": "Grup 5",
+      "hafta": 12,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "13:00",
+      "sehir": "HAKKARİ",
+      "salon": "MERKEZ SPOR SALONU",
+      "takim_a": "HAKKARİ GENÇLİK MERKEZİ",
+      "takim_b": "KAYAPINAR BLD. SPOR",
+      "takim_a_id": "2734",
+      "takim_b_id": "2742",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/hakkari-genclik-merkezi-t36413",
+      "takim_b_volleybox_url": "https://volleybox.net/oz-kayapnar-belediye-spor-kulubu-t45606",
+      "takim_a_volleybox_name": "Hakkari Gençlik Merkezi Spor Kulübü",
+      "takim_b_volleybox_name": "Kayapınar Belediye Spor Kulübü"
+    },
+    {
+      "id": "e2l_g5_m47_2738_2754",
+      "mac_no": "47",
+      "grup_no": 5,
+      "grup_adi": "Grup 5",
+      "hafta": 12,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "14:00",
+      "sehir": "HATAY",
+      "salon": "İSKENDERUN SPOR SALONU",
+      "takim_a": "İSKENDERUN MAS SPOR",
+      "takim_b": "SEYHAN BLD. SPOR",
+      "takim_a_id": "2738",
+      "takim_b_id": "2754",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/skenderun-mehmet-akif-ersoy-smac-spor-kulubu-t45612",
+      "takim_b_volleybox_url": "https://volleybox.net/seyhan-belediyesi-t20874",
+      "takim_a_volleybox_name": "Mas Smaç Spor Kulübü",
+      "takim_b_volleybox_name": "Seyhan Belediyespor"
     }
   ]
 }
