@@ -3,7 +3,7 @@
     "lig_adi": "Uzman Posta Kadınlar Voleybol 2. Ligi",
     "sezon": "2026-2027",
     "kategori": "Büyük Kadınlar",
-    "guncellenme_zamani": "2026-12-11T02:12:40.957025",
+    "guncellenme_zamani": "2026-12-11T11:41:47.519316",
     "toplam_grup_sayisi": 16,
     "toplam_takim_sayisi": 162,
     "toplam_mac_sayisi": 1237,
@@ -15,8 +15,8 @@
       "volleybox_turnuva": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047",
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047/matches"
     },
-    "volleybox_synced_matches": 1203,
-    "volleybox_sync_updated_at": "2026-12-11T02:12:40.957324"
+    "volleybox_synced_matches": 1237,
+    "volleybox_sync_updated_at": "2026-12-11T11:50:23.601896"
   },
   "gruplar": [
     {
@@ -3988,18 +3988,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-t20984",
           "takim_b_volleybox_name": "Bahçelievler Belediyespor ll",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428863",
+            "url": "https://women.volleybox.net/tr/basaksehir-voleybol-kulubu-bahcelievler-belediyespor-ll-c428863",
+            "host_name": "Başakşehir Voleybol Kulübü",
+            "guest_name": "Bahçelievler Belediyespor ll",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "19:00",
+            "vb_hall": "Başakşehir Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "19:00",
+              "vb_hall": "Başakşehir Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -4032,18 +4039,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/arnavutkoy-bld-t13576",
           "takim_b_volleybox_name": "Arnavutköy Belediyesi SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428864",
+            "url": "https://women.volleybox.net/tr/besiktas-ll-arnavutkoy-belediyesi-sk-c428864",
+            "host_name": "Beşiktaş BJK Kabataş Vakfı Özel Okulları",
+            "guest_name": "Arnavutköy Belediyesi SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "19:00",
+            "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "19:00",
+              "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -4076,18 +4090,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/buyuk-resitpasa-orta-okulu-sk-t32144",
           "takim_b_volleybox_name": "Büyük Reşitpaşa Orta Okulu SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428869",
+            "url": "https://women.volleybox.net/tr/yesilyurt-spor-kulubu-ii-buyuk-resitpasa-ortaokulu-sk-c428869",
+            "host_name": "Yeşilyurt Spor Kulübü II",
+            "guest_name": "Büyük Reşitpaşa Ortaokulu SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "20:00",
+            "vb_hall": "Yeşilyurt SK Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "20:00",
+              "vb_hall": "Yeşilyurt SK Spor Salonu",
+              "details": null
             }
           }
         }
@@ -7960,18 +7981,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-t36166",
           "takim_b_volleybox_name": "Eyüpsultan Belediyesi SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428847",
+            "url": "https://women.volleybox.net/tr/bizimkent-spor-kulubu-eyupsultan-belediyesi-sk-c428847",
+            "host_name": "Bizimkent Spor Kulübü",
+            "guest_name": "Eyüpsultan Belediyesi SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "Beylikdüzü Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -8004,18 +8032,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/sultangazi-belediyesi-spor-kulubu-t36144",
           "takim_b_volleybox_name": "Sultangazi Belediyesi Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428862",
+            "url": "https://women.volleybox.net/tr/smac-sk-sultangazi-belediyesi-spor-kulubu-c428862",
+            "host_name": "Smaç SK",
+            "guest_name": "Sultangazi Belediyesi Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "18:30",
+            "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "18:30",
+              "vb_hall": "Beylikdüzü Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -8048,18 +8083,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/silivri-cagrbey-sk-t17181",
           "takim_b_volleybox_name": "Silivri Çağrıbey SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428839",
+            "url": "https://women.volleybox.net/tr/buyukcekmece-voleybol-akademisi-sk-silivri-cagrbey-sk-c428839",
+            "host_name": "Büyükçekmece Voleybol Akademisi SK",
+            "guest_name": "Silivri Çağrıbey SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "14:00",
+            "vb_hall": "Mimar Sinan Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "14:00",
+              "vb_hall": "Mimar Sinan Spor Salonu",
+              "details": null
             }
           }
         },
@@ -8092,18 +8134,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/unsped-spor-kulubu-t13566",
           "takim_b_volleybox_name": "Ünsped Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428848",
+            "url": "https://women.volleybox.net/tr/bb-spor-kulubu-ii-unsped-spor-kulubu-c428848",
+            "host_name": "İBB Spor Kulübü II",
+            "guest_name": "Ünsped Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi",
+              "details": null
             }
           }
         },
@@ -8136,18 +8185,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/roberteam-spor-t32150",
           "takim_b_volleybox_name": "Roberteam Spor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428859",
+            "url": "https://women.volleybox.net/tr/avrupa-voleybol-gelisim-spor-kulubu-robert-spor-kulubu-c428859",
+            "host_name": "Avrupa Voleybol Gelişim Spor Kulübü",
+            "guest_name": "Roberteam Spor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "17:00",
+            "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "17:00",
+              "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+              "details": null
             }
           }
         }
@@ -12071,18 +12127,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/cekmekoy-stanbul-sk-t25888",
           "takim_b_volleybox_name": "Çekmeköy İstanbul SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428840",
+            "url": "https://women.volleybox.net/tr/dogu-akademi-spor-kulubu-cekmekoy-stanbul-sk-c428840",
+            "host_name": "Doğu Akademi Spor Kulübü",
+            "guest_name": "Çekmeköy İstanbul SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "14:00",
+            "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "14:00",
+              "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+              "details": null
             }
           }
         },
@@ -12115,18 +12178,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/bayrampasa-belediye-spor-kulubu-t53609",
           "takim_b_volleybox_name": "Bayrampaşa Belediye Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428858",
+            "url": "https://women.volleybox.net/tr/altnyurt-spor-kulubu-bayrampasa-belediye-spor-kulubu-c428858",
+            "host_name": "Altınyurt Spor Kulübü",
+            "guest_name": "Bayrampaşa Belediye Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:30",
+            "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:30",
+              "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+              "details": null
             }
           }
         },
@@ -12159,18 +12229,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/stanbul-anka-spor-t36163",
           "takim_b_volleybox_name": "İstanbul Anka Spor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428865",
+            "url": "https://women.volleybox.net/tr/kuzey-yldzlar-spor-kulubu-stanbul-anka-spor-c428865",
+            "host_name": "Kuzey Yıldızları Speed Spor",
+            "guest_name": "İstanbul Anka Spor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "19:00",
+            "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "19:00",
+              "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+              "details": null
             }
           }
         }
@@ -15354,18 +15431,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/kamarin-spor-kulubu-t36145",
           "takim_b_volleybox_name": "Asya Kartalları Kamarin SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428849",
+            "url": "https://women.volleybox.net/tr/stanbul-alp-spor-kulubu-kamarin-spor-kulubu-c428849",
+            "host_name": "İstanbul Alp Spor Kulübü",
+            "guest_name": "Asya Kartalları Kamarin SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "Yakacık İTO Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "Yakacık İTO Spor Salonu",
+              "details": null
             }
           }
         },
@@ -15398,18 +15482,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/nar-kumasclk-cengelkoy-voleybol-t16876",
           "takim_b_volleybox_name": "Çengelköy Voleybol Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428868",
+            "url": "https://women.volleybox.net/tr/kartal-belediyespor-cengelkoy-voleybol-kulubu-c428868",
+            "host_name": "Kartal Belediyespor",
+            "guest_name": "Çengelköy Voleybol Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "19:30",
+            "vb_hall": "Yakacık İTO Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "19:30",
+              "vb_hall": "Yakacık İTO Spor Salonu",
+              "details": null
             }
           }
         }
@@ -20379,18 +20470,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/balkesir-buyuksehir-belediyespor-t2978",
           "takim_b_volleybox_name": "Balıkesir Büyükşehir Belediyespor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428833",
+            "url": "https://women.volleybox.net/tr/ayvalk-gelisim-spor-kulubu-balkesir-buyuksehir-belediyespor-c428833",
+            "host_name": "Ayvalık Gelişim Spor Kulübü",
+            "guest_name": "Balıkesir Büyükşehir Belediyespor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "13:00",
+            "vb_hall": "Ayvalık Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "13:00",
+              "vb_hall": "Ayvalık Spor Salonu",
+              "details": null
             }
           }
         },
@@ -20423,18 +20521,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/yesil-bayramic-sk-t2995",
           "takim_b_volleybox_name": "Yeşil Bayramiç SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428850",
+            "url": "https://women.volleybox.net/tr/ayvalkspor-yesil-bayramic-sk-c428850",
+            "host_name": "Bahçeşehir Koleji Ayvalıkspor",
+            "guest_name": "Yeşil Bayramiç SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "Ayvalık Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "Ayvalık Spor Salonu",
+              "details": null
             }
           }
         },
@@ -20467,18 +20572,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/bandrma-celikspor-t36097",
           "takim_b_volleybox_name": "Bandırma Çelikspor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428841",
+            "url": "https://women.volleybox.net/tr/can-kale-spor-kulubu-bandrma-celikspor-c428841",
+            "host_name": "Çan Kale Spor Kulübü",
+            "guest_name": "Bandırma Çelikspor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "14:00",
+            "vb_hall": "Şehit Halil İbrahim Eriç Kapalı Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "14:00",
+              "vb_hall": "Şehit Halil İbrahim Eriç Kapalı Spor Salonu",
+              "details": null
             }
           }
         }
@@ -24402,18 +24514,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/karsyaka-sk-ii-t19819",
           "takim_b_volleybox_name": "Endo Karşıyaka SK II",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428851",
+            "url": "https://women.volleybox.net/tr/venus-spor-kulubu-karsyaka-sk-ii-c428851",
+            "host_name": "Venüs Spor Kulübü",
+            "guest_name": "Endo Karşıyaka SK II",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "Gaziemir Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "Gaziemir Spor Salonu",
+              "details": null
             }
           }
         }
@@ -33529,18 +33648,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/elit-akdeniz-spor-kulubu-t36089",
           "takim_b_volleybox_name": "Elit Akdeniz Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428852",
+            "url": "https://women.volleybox.net/tr/denizli-buyuksehir-belediyespor-ii-elit-akdeniz-spor-kulubu-c428852",
+            "host_name": "Denizli Büyükşehir Belediyespor II",
+            "guest_name": "Elit Akdeniz Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "Sarayköy Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "Sarayköy Spor Salonu",
+              "details": null
             }
           }
         }
@@ -36673,18 +36799,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/ekerspor-t53368",
           "takim_b_volleybox_name": "Eker Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428853",
+            "url": "https://women.volleybox.net/tr/bursa-koc-spor-kulubu-eker-spor-kulubu-c428853",
+            "host_name": "Bursa Koç Spor Kulübü",
+            "guest_name": "Eker Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "Çekirge Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "Çekirge Spor Salonu",
+              "details": null
             }
           }
         },
@@ -36717,18 +36850,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/gemlik-stiklal-spor-t32159",
           "takim_b_volleybox_name": "Gemlik İstiklal Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428866",
+            "url": "https://women.volleybox.net/tr/mg-spor-kulubu-gemlik-stiklal-spor-kulubu-c428866",
+            "host_name": "MG Spor Kulübü",
+            "guest_name": "Gemlik İstiklal Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "19:00",
+            "vb_hall": "Çekirge Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "19:00",
+              "vb_hall": "Çekirge Spor Salonu",
+              "details": null
             }
           }
         },
@@ -36761,18 +36901,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/sehir-koleji-egitim-kultur-sk-t32067",
           "takim_b_volleybox_name": "Şehir Koleji Eğitim Kültür SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428842",
+            "url": "https://women.volleybox.net/tr/negol-orhaniye-voleybol-sk-sehir-koleji-egitim-kultur-sk-c428842",
+            "host_name": "Mehmet Ege İnşaat Orhaniyespor Voleybol Kulübü",
+            "guest_name": "Şehir Koleji Eğitim Kültür SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "14:00",
+            "vb_hall": "İnegöl Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "14:00",
+              "vb_hall": "İnegöl Spor Salonu",
+              "details": null
             }
           }
         },
@@ -36805,18 +36952,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/eskisehir-peyman-sk-t17180",
           "takim_b_volleybox_name": "Peyman Spor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428860",
+            "url": "https://women.volleybox.net/tr/karacabey-belediye-spor-eskisehir-peyman-sk-c428860",
+            "host_name": "Karacabey Belediye Spor",
+            "guest_name": "Eskişehir Peyman SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "17:30",
+            "vb_hall": "Karacabey Atatürk Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "17:30",
+              "vb_hall": "Karacabey Atatürk Spor Salonu",
+              "details": null
             }
           }
         }
@@ -41735,18 +41889,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-t40630",
           "takim_b_volleybox_name": "Serdivan Belediyesi Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428854",
+            "url": "https://women.volleybox.net/tr/duzce-voleybol-sk-serdivan-belediyesi-spor-kulubu-c428854",
+            "host_name": "Düzce Voleybol SK",
+            "guest_name": "Serdivan Belediyesi Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "18 Temmuz Kapalı Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "18 Temmuz Kapalı Spor Salonu",
+              "details": null
             }
           }
         }
@@ -45976,18 +46137,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/eryaman-gelisim-sk-t13588",
           "takim_b_volleybox_name": "Eryaman Gençlik SK",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428834",
+            "url": "https://women.volleybox.net/tr/mke-ankaragucu-eryaman-gelisim-sk-c428834",
+            "host_name": "MKE Ankaragücü Temiz Enerji Birliği Spor Kulübü",
+            "guest_name": "Eryaman Gelişim SK",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "13:00",
+            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "13:00",
+              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+              "details": null
             }
           }
         }
@@ -49809,18 +49977,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/als-voleybol-t19501",
           "takim_b_volleybox_name": "Media First TMS Voleybol Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428829",
+            "url": "https://women.volleybox.net/tr/lbank-iii-tms-voleybol-spor-kulubu-c428829",
+            "host_name": "İlbank III",
+            "guest_name": "Media First TMS Voleybol Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-10",
+            "vb_time": "10:00",
+            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-10",
+              "vb_time": "10:00",
+              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -49853,18 +50028,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/etimesgut-belediyesi-gelisim-sk-t30345",
           "takim_b_volleybox_name": "Etimesgut Belediyesi Voleybol Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428830",
+            "url": "https://women.volleybox.net/tr/caba-spor-kulubu-etimesgut-belediyesi-voleybol-kulubu-c428830",
+            "host_name": "Çaba Spor Kulübü",
+            "guest_name": "Etimesgut Belediyesi Voleybol Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "11:00",
+            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "11:00",
+              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -49897,18 +50079,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/lbank-iii-t40631",
           "takim_b_volleybox_name": "İlbank III",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428831",
+            "url": "https://women.volleybox.net/tr/ted-ankara-kolejliler-ii-lbank-iii-c428831",
+            "host_name": "TED Ankara Kolejliler II",
+            "guest_name": "İlbank III",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -49941,18 +50130,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/ahmet-hamdi-tanpnar-ortaokulu-t20533",
           "takim_b_volleybox_name": "AHTO Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428832",
+            "url": "https://women.volleybox.net/tr/tms-voleybol-spor-kulubu-ahmet-hamdi-tanpnar-ortaokulu-sk-c428832",
+            "host_name": "Media First TMS Voleybol Spor Kulübü",
+            "guest_name": "AHTO Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-16",
+            "vb_time": "19:00",
+            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-16",
+              "vb_time": "19:00",
+              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -49985,18 +50181,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/english-time-spor-t36069",
           "takim_b_volleybox_name": "English Time Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428835",
+            "url": "https://women.volleybox.net/tr/baskent-arma-spor-english-time-spor-kulubu-c428835",
+            "host_name": "Başkent Arma Spor",
+            "guest_name": "English Time Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "13:00",
+            "vb_hall": "TVF Beştepe Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "13:00",
+              "vb_hall": "TVF Beştepe Voleybol Salonu",
+              "details": null
             }
           }
         },
@@ -50029,18 +50232,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/yedidagspor-t23365",
           "takim_b_volleybox_name": "Yedidağ Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428855",
+            "url": "https://women.volleybox.net/tr/baskent-zirve-spor-kulubu-yedidag-spor-kulubu-c428855",
+            "host_name": "Başkent Zirve Spor Kulübü",
+            "guest_name": "Yedidağ Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "16:00",
+            "vb_hall": "TVF Beştepe Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "16:00",
+              "vb_hall": "TVF Beştepe Voleybol Salonu",
+              "details": null
             }
           }
         }
@@ -56842,18 +57052,18 @@
             "guest_name": "Konelsis Enerji Samsunspor",
             "score": null,
             "has_score": false,
-            "vb_date": "2026-12-20",
-            "vb_time": "13:00",
+            "vb_date": "2026-12-19",
+            "vb_time": "16:00",
             "vb_hall": "Ordu Atatürk Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2026-12-20",
-              "vb_time": "13:00",
+              "vb_date": "2026-12-19",
+              "vb_time": "16:00",
               "vb_hall": "Ordu Atatürk Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 16:00 / VB: 13:00)"
+              "details": null
             }
           }
         },
@@ -57906,18 +58116,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/sigortamdeniz-52-camlk-spor-t7344",
           "takim_b_volleybox_name": "52 Çamlık Spor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428843",
+            "url": "https://women.volleybox.net/tr/hopa-belediyespor-52-camlk-spor-c428843",
+            "host_name": "Hopa Belediyespor",
+            "guest_name": "52 Çamlık Spor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "14:00",
+            "vb_hall": "Hopa Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "14:00",
+              "vb_hall": "Hopa Spor Salonu",
+              "details": null
             }
           }
         },
@@ -57950,18 +58167,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/samsunspor-t31533",
           "takim_b_volleybox_name": "Konelsis Enerji Samsunspor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428836",
+            "url": "https://women.volleybox.net/tr/corum-arena-spor-samsunspor-c428836",
+            "host_name": "Çorum Arena Spor",
+            "guest_name": "Konelsis Enerji Samsunspor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "13:00",
+            "vb_hall": "Çorum Atatürk Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "13:00",
+              "vb_hall": "Çorum Atatürk Spor Salonu",
+              "details": null
             }
           }
         },
@@ -57994,18 +58218,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/fndkl-1974-spor-kulubu-t37153",
           "takim_b_volleybox_name": "Superpool Fındıklı 1974 Spor Kulübü",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428844",
+            "url": "https://women.volleybox.net/tr/osmanck-belediyespor-fndkl-1974-spor-kulubu-c428844",
+            "host_name": "Akça Grup Osmancık Belediyespor",
+            "guest_name": "Superpool Fındıklı 1974 Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "14:00",
+            "vb_hall": "Osmancık Kapalı Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "14:00",
+              "vb_hall": "Osmancık Kapalı Spor Salonu",
+              "details": null
             }
           }
         }
@@ -64021,18 +64252,25 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/gaziantep-belediye-sk-t28164",
           "takim_b_volleybox_name": "Gaziantep Büyükşehir Belediyespor",
           "volleybox": {
-            "synced": false,
-            "match_id": null,
-            "url": null,
-            "host_name": null,
-            "guest_name": null,
+            "synced": true,
+            "match_id": "428837",
+            "url": "https://women.volleybox.net/tr/ekol-spor-kulubu-gaziantep-buyuksehir-belediyespor-c428837",
+            "host_name": "MSE Filo Elazığ Ekol Spor Kulübü",
+            "guest_name": "Gaziantep Büyükşehir Belediyespor",
             "score": null,
             "has_score": false,
-            "vb_date": null,
-            "vb_time": null,
-            "vb_hall": null,
+            "vb_date": "2027-01-17",
+            "vb_time": "13:00",
+            "vb_hall": "Ahmet Aytar Spor Salonu",
             "discrepancy": {
-              "has_diff": false
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "13:00",
+              "vb_hall": "Ahmet Aytar Spor Salonu",
+              "details": null
             }
           }
         }
@@ -112719,18 +112957,18 @@
         "guest_name": "Konelsis Enerji Samsunspor",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-20",
-        "vb_time": "13:00",
+        "vb_date": "2026-12-19",
+        "vb_time": "16:00",
         "vb_hall": "Ordu Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-20",
-          "vb_time": "13:00",
+          "vb_date": "2026-12-19",
+          "vb_time": "16:00",
           "vb_hall": "Ordu Atatürk Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 16:00 / VB: 13:00)"
+          "details": null
         }
       }
     },
@@ -125054,18 +125292,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/als-voleybol-t19501",
       "takim_b_volleybox_name": "Media First TMS Voleybol Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428829",
+        "url": "https://women.volleybox.net/tr/lbank-iii-tms-voleybol-spor-kulubu-c428829",
+        "host_name": "İlbank III",
+        "guest_name": "Media First TMS Voleybol Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-10",
+        "vb_time": "10:00",
+        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "10:00",
+          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -127495,18 +127740,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/etimesgut-belediyesi-gelisim-sk-t30345",
       "takim_b_volleybox_name": "Etimesgut Belediyesi Voleybol Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428830",
+        "url": "https://women.volleybox.net/tr/caba-spor-kulubu-etimesgut-belediyesi-voleybol-kulubu-c428830",
+        "host_name": "Çaba Spor Kulübü",
+        "guest_name": "Etimesgut Belediyesi Voleybol Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "11:00",
+        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "11:00",
+          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -128202,18 +128454,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/lbank-iii-t40631",
       "takim_b_volleybox_name": "İlbank III",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428831",
+        "url": "https://women.volleybox.net/tr/ted-ankara-kolejliler-ii-lbank-iii-c428831",
+        "host_name": "TED Ankara Kolejliler II",
+        "guest_name": "İlbank III",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -128654,18 +128913,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/ahmet-hamdi-tanpnar-ortaokulu-t20533",
       "takim_b_volleybox_name": "AHTO Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428832",
+        "url": "https://women.volleybox.net/tr/tms-voleybol-spor-kulubu-ahmet-hamdi-tanpnar-ortaokulu-sk-c428832",
+        "host_name": "Media First TMS Voleybol Spor Kulübü",
+        "guest_name": "AHTO Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-16",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -128749,18 +129015,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/balkesir-buyuksehir-belediyespor-t2978",
       "takim_b_volleybox_name": "Balıkesir Büyükşehir Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428833",
+        "url": "https://women.volleybox.net/tr/ayvalk-gelisim-spor-kulubu-balkesir-buyuksehir-belediyespor-c428833",
+        "host_name": "Ayvalık Gelişim Spor Kulübü",
+        "guest_name": "Balıkesir Büyükşehir Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "13:00",
+        "vb_hall": "Ayvalık Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "13:00",
+          "vb_hall": "Ayvalık Spor Salonu",
+          "details": null
         }
       }
     },
@@ -128793,18 +129066,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/eryaman-gelisim-sk-t13588",
       "takim_b_volleybox_name": "Eryaman Gençlik SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428834",
+        "url": "https://women.volleybox.net/tr/mke-ankaragucu-eryaman-gelisim-sk-c428834",
+        "host_name": "MKE Ankaragücü Temiz Enerji Birliği Spor Kulübü",
+        "guest_name": "Eryaman Gelişim SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -128837,18 +129117,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/english-time-spor-t36069",
       "takim_b_volleybox_name": "English Time Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428835",
+        "url": "https://women.volleybox.net/tr/baskent-arma-spor-english-time-spor-kulubu-c428835",
+        "host_name": "Başkent Arma Spor",
+        "guest_name": "English Time Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Beştepe Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Beştepe Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -128881,18 +129168,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/samsunspor-t31533",
       "takim_b_volleybox_name": "Konelsis Enerji Samsunspor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428836",
+        "url": "https://women.volleybox.net/tr/corum-arena-spor-samsunspor-c428836",
+        "host_name": "Çorum Arena Spor",
+        "guest_name": "Konelsis Enerji Samsunspor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "13:00",
+        "vb_hall": "Çorum Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "13:00",
+          "vb_hall": "Çorum Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -128925,18 +129219,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/gaziantep-belediye-sk-t28164",
       "takim_b_volleybox_name": "Gaziantep Büyükşehir Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428837",
+        "url": "https://women.volleybox.net/tr/ekol-spor-kulubu-gaziantep-buyuksehir-belediyespor-c428837",
+        "host_name": "MSE Filo Elazığ Ekol Spor Kulübü",
+        "guest_name": "Gaziantep Büyükşehir Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "13:00",
+        "vb_hall": "Ahmet Aytar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "13:00",
+          "vb_hall": "Ahmet Aytar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -128969,18 +129270,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/silivri-cagrbey-sk-t17181",
       "takim_b_volleybox_name": "Silivri Çağrıbey SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428839",
+        "url": "https://women.volleybox.net/tr/buyukcekmece-voleybol-akademisi-sk-silivri-cagrbey-sk-c428839",
+        "host_name": "Büyükçekmece Voleybol Akademisi SK",
+        "guest_name": "Silivri Çağrıbey SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "14:00",
+        "vb_hall": "Mimar Sinan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "14:00",
+          "vb_hall": "Mimar Sinan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129013,18 +129321,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/cekmekoy-stanbul-sk-t25888",
       "takim_b_volleybox_name": "Çekmeköy İstanbul SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428840",
+        "url": "https://women.volleybox.net/tr/dogu-akademi-spor-kulubu-cekmekoy-stanbul-sk-c428840",
+        "host_name": "Doğu Akademi Spor Kulübü",
+        "guest_name": "Çekmeköy İstanbul SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "14:00",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "14:00",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129057,18 +129372,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/bandrma-celikspor-t36097",
       "takim_b_volleybox_name": "Bandırma Çelikspor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428841",
+        "url": "https://women.volleybox.net/tr/can-kale-spor-kulubu-bandrma-celikspor-c428841",
+        "host_name": "Çan Kale Spor Kulübü",
+        "guest_name": "Bandırma Çelikspor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "14:00",
+        "vb_hall": "Şehit Halil İbrahim Eriç Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "14:00",
+          "vb_hall": "Şehit Halil İbrahim Eriç Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129101,18 +129423,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/sehir-koleji-egitim-kultur-sk-t32067",
       "takim_b_volleybox_name": "Şehir Koleji Eğitim Kültür SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428842",
+        "url": "https://women.volleybox.net/tr/negol-orhaniye-voleybol-sk-sehir-koleji-egitim-kultur-sk-c428842",
+        "host_name": "Mehmet Ege İnşaat Orhaniyespor Voleybol Kulübü",
+        "guest_name": "Şehir Koleji Eğitim Kültür SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "14:00",
+        "vb_hall": "İnegöl Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "14:00",
+          "vb_hall": "İnegöl Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129145,18 +129474,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/sigortamdeniz-52-camlk-spor-t7344",
       "takim_b_volleybox_name": "52 Çamlık Spor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428843",
+        "url": "https://women.volleybox.net/tr/hopa-belediyespor-52-camlk-spor-c428843",
+        "host_name": "Hopa Belediyespor",
+        "guest_name": "52 Çamlık Spor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "14:00",
+        "vb_hall": "Hopa Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "14:00",
+          "vb_hall": "Hopa Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129189,18 +129525,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/fndkl-1974-spor-kulubu-t37153",
       "takim_b_volleybox_name": "Superpool Fındıklı 1974 Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428844",
+        "url": "https://women.volleybox.net/tr/osmanck-belediyespor-fndkl-1974-spor-kulubu-c428844",
+        "host_name": "Akça Grup Osmancık Belediyespor",
+        "guest_name": "Superpool Fındıklı 1974 Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "14:00",
+        "vb_hall": "Osmancık Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "14:00",
+          "vb_hall": "Osmancık Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129233,18 +129576,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-t36166",
       "takim_b_volleybox_name": "Eyüpsultan Belediyesi SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428847",
+        "url": "https://women.volleybox.net/tr/bizimkent-spor-kulubu-eyupsultan-belediyesi-sk-c428847",
+        "host_name": "Bizimkent Spor Kulübü",
+        "guest_name": "Eyüpsultan Belediyesi SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "Beylikdüzü Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -129277,18 +129627,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/unsped-spor-kulubu-t13566",
       "takim_b_volleybox_name": "Ünsped Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428848",
+        "url": "https://women.volleybox.net/tr/bb-spor-kulubu-ii-unsped-spor-kulubu-c428848",
+        "host_name": "İBB Spor Kulübü II",
+        "guest_name": "Ünsped Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -129321,18 +129678,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/kamarin-spor-kulubu-t36145",
       "takim_b_volleybox_name": "Asya Kartalları Kamarin SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428849",
+        "url": "https://women.volleybox.net/tr/stanbul-alp-spor-kulubu-kamarin-spor-kulubu-c428849",
+        "host_name": "İstanbul Alp Spor Kulübü",
+        "guest_name": "Asya Kartalları Kamarin SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "Yakacık İTO Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "Yakacık İTO Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129365,18 +129729,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/yesil-bayramic-sk-t2995",
       "takim_b_volleybox_name": "Yeşil Bayramiç SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428850",
+        "url": "https://women.volleybox.net/tr/ayvalkspor-yesil-bayramic-sk-c428850",
+        "host_name": "Bahçeşehir Koleji Ayvalıkspor",
+        "guest_name": "Yeşil Bayramiç SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "Ayvalık Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "Ayvalık Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129409,18 +129780,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/karsyaka-sk-ii-t19819",
       "takim_b_volleybox_name": "Endo Karşıyaka SK II",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428851",
+        "url": "https://women.volleybox.net/tr/venus-spor-kulubu-karsyaka-sk-ii-c428851",
+        "host_name": "Venüs Spor Kulübü",
+        "guest_name": "Endo Karşıyaka SK II",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129453,18 +129831,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/elit-akdeniz-spor-kulubu-t36089",
       "takim_b_volleybox_name": "Elit Akdeniz Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428852",
+        "url": "https://women.volleybox.net/tr/denizli-buyuksehir-belediyespor-ii-elit-akdeniz-spor-kulubu-c428852",
+        "host_name": "Denizli Büyükşehir Belediyespor II",
+        "guest_name": "Elit Akdeniz Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "Sarayköy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "Sarayköy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129497,18 +129882,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/ekerspor-t53368",
       "takim_b_volleybox_name": "Eker Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428853",
+        "url": "https://women.volleybox.net/tr/bursa-koc-spor-kulubu-eker-spor-kulubu-c428853",
+        "host_name": "Bursa Koç Spor Kulübü",
+        "guest_name": "Eker Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "Çekirge Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "Çekirge Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129541,18 +129933,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-t40630",
       "takim_b_volleybox_name": "Serdivan Belediyesi Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428854",
+        "url": "https://women.volleybox.net/tr/duzce-voleybol-sk-serdivan-belediyesi-spor-kulubu-c428854",
+        "host_name": "Düzce Voleybol SK",
+        "guest_name": "Serdivan Belediyesi Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "18 Temmuz Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "18 Temmuz Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129585,18 +129984,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/yedidagspor-t23365",
       "takim_b_volleybox_name": "Yedidağ Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428855",
+        "url": "https://women.volleybox.net/tr/baskent-zirve-spor-kulubu-yedidag-spor-kulubu-c428855",
+        "host_name": "Başkent Zirve Spor Kulübü",
+        "guest_name": "Yedidağ Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Beştepe Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Beştepe Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -129680,18 +130086,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/bayrampasa-belediye-spor-kulubu-t53609",
       "takim_b_volleybox_name": "Bayrampaşa Belediye Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428858",
+        "url": "https://women.volleybox.net/tr/altnyurt-spor-kulubu-bayrampasa-belediye-spor-kulubu-c428858",
+        "host_name": "Altınyurt Spor Kulübü",
+        "guest_name": "Bayrampaşa Belediye Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "16:30",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "16:30",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129724,18 +130137,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/roberteam-spor-t32150",
       "takim_b_volleybox_name": "Roberteam Spor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428859",
+        "url": "https://women.volleybox.net/tr/avrupa-voleybol-gelisim-spor-kulubu-robert-spor-kulubu-c428859",
+        "host_name": "Avrupa Voleybol Gelişim Spor Kulübü",
+        "guest_name": "Roberteam Spor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "17:00",
+        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "17:00",
+          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -129768,18 +130188,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/eskisehir-peyman-sk-t17180",
       "takim_b_volleybox_name": "Peyman Spor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428860",
+        "url": "https://women.volleybox.net/tr/karacabey-belediye-spor-eskisehir-peyman-sk-c428860",
+        "host_name": "Karacabey Belediye Spor",
+        "guest_name": "Eskişehir Peyman SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "17:30",
+        "vb_hall": "Karacabey Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "17:30",
+          "vb_hall": "Karacabey Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129812,18 +130239,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/sultangazi-belediyesi-spor-kulubu-t36144",
       "takim_b_volleybox_name": "Sultangazi Belediyesi Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428862",
+        "url": "https://women.volleybox.net/tr/smac-sk-sultangazi-belediyesi-spor-kulubu-c428862",
+        "host_name": "Smaç SK",
+        "guest_name": "Sultangazi Belediyesi Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "18:30",
+        "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "18:30",
+          "vb_hall": "Beylikdüzü Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -129856,18 +130290,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-t20984",
       "takim_b_volleybox_name": "Bahçelievler Belediyespor ll",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428863",
+        "url": "https://women.volleybox.net/tr/basaksehir-voleybol-kulubu-bahcelievler-belediyespor-ll-c428863",
+        "host_name": "Başakşehir Voleybol Kulübü",
+        "guest_name": "Bahçelievler Belediyespor ll",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "19:00",
+        "vb_hall": "Başakşehir Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "19:00",
+          "vb_hall": "Başakşehir Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -129900,18 +130341,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/arnavutkoy-bld-t13576",
       "takim_b_volleybox_name": "Arnavutköy Belediyesi SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428864",
+        "url": "https://women.volleybox.net/tr/besiktas-ll-arnavutkoy-belediyesi-sk-c428864",
+        "host_name": "Beşiktaş BJK Kabataş Vakfı Özel Okulları",
+        "guest_name": "Arnavutköy Belediyesi SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "19:00",
+        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "19:00",
+          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -129944,18 +130392,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/stanbul-anka-spor-t36163",
       "takim_b_volleybox_name": "İstanbul Anka Spor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428865",
+        "url": "https://women.volleybox.net/tr/kuzey-yldzlar-spor-kulubu-stanbul-anka-spor-c428865",
+        "host_name": "Kuzey Yıldızları Speed Spor",
+        "guest_name": "İstanbul Anka Spor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "19:00",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "19:00",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -129988,18 +130443,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/gemlik-stiklal-spor-t32159",
       "takim_b_volleybox_name": "Gemlik İstiklal Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428866",
+        "url": "https://women.volleybox.net/tr/mg-spor-kulubu-gemlik-stiklal-spor-kulubu-c428866",
+        "host_name": "MG Spor Kulübü",
+        "guest_name": "Gemlik İstiklal Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "19:00",
+        "vb_hall": "Çekirge Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "19:00",
+          "vb_hall": "Çekirge Spor Salonu",
+          "details": null
         }
       }
     },
@@ -130032,18 +130494,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/nar-kumasclk-cengelkoy-voleybol-t16876",
       "takim_b_volleybox_name": "Çengelköy Voleybol Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428868",
+        "url": "https://women.volleybox.net/tr/kartal-belediyespor-cengelkoy-voleybol-kulubu-c428868",
+        "host_name": "Kartal Belediyespor",
+        "guest_name": "Çengelköy Voleybol Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "19:30",
+        "vb_hall": "Yakacık İTO Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "19:30",
+          "vb_hall": "Yakacık İTO Spor Salonu",
+          "details": null
         }
       }
     },
@@ -130076,18 +130545,25 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/buyuk-resitpasa-orta-okulu-sk-t32144",
       "takim_b_volleybox_name": "Büyük Reşitpaşa Orta Okulu SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428869",
+        "url": "https://women.volleybox.net/tr/yesilyurt-spor-kulubu-ii-buyuk-resitpasa-ortaokulu-sk-c428869",
+        "host_name": "Yeşilyurt Spor Kulübü II",
+        "guest_name": "Büyük Reşitpaşa Ortaokulu SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-17",
+        "vb_time": "20:00",
+        "vb_hall": "Yeşilyurt SK Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "20:00",
+          "vb_hall": "Yeşilyurt SK Spor Salonu",
+          "details": null
         }
       }
     }

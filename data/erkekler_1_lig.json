@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-10T11:27:15.296268",
+    "guncellenme_zamani": "2026-12-11T11:51:21.264752",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 103,
@@ -11,7 +11,9 @@
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-1-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
-    }
+    },
+    "volleybox_synced_matches": 103,
+    "volleybox_sync_updated_at": "2026-12-11T11:52:16.134707"
   },
   "gruplar": [
     {
@@ -424,7 +426,8 @@
           "volleybox_name": "SULTANBEYLİ BELEDİYE SPOR"
         }
       ],
-      "mac_sayisi": 103
+      "mac_sayisi": 103,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -6064,7 +6067,29 @@
       "takim_a_volleybox_url": "https://volleybox.net/arkas-spor-kulubu-t1329",
       "takim_b_volleybox_url": "https://volleybox.net/tokat-belediye-plevnespor-t1887",
       "takim_a_volleybox_name": "Arkas Spor",
-      "takim_b_volleybox_name": "Tokat Belediyespor"
+      "takim_b_volleybox_name": "Tokat Belediyespor",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428846",
+        "url": "https://volleybox.net/tr/arkas-spor-kulubu-tokat-belediyespor-c428846",
+        "host_name": "Arkas Spor",
+        "guest_name": "Tokat Belediyespor",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-17",
+        "vb_time": "15:00",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "15:00",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
+        }
+      }
     }
   ]
 }
