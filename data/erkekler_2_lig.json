@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-11T11:52:20.617778",
+    "guncellenme_zamani": "2026-12-12T12:53:10.626935",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
     "toplam_mac_sayisi": 374,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
     },
     "volleybox_synced_matches": 374,
-    "volleybox_sync_updated_at": "2026-12-11T11:53:11.856498"
+    "volleybox_sync_updated_at": "2026-12-12T12:53:59.034621"
   },
   "gruplar": [
     {
@@ -11694,7 +11694,7 @@
       "devre": 2,
       "tarih": "20.12.2026",
       "gun": "PAZAR",
-      "saat": "15:00",
+      "saat": "18:00",
       "sehir": "TEKİRDAĞ",
       "salon": "ÇERKEZKÖY SPOR SALONU",
       "takim_a": "ÇERKEZKÖY VOLEYBOL AKADEMİ",
@@ -11725,14 +11725,14 @@
         "vb_time": "15:00",
         "vb_hall": "Çerkezköy Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "15:00",
           "vb_hall": "Çerkezköy Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 15:00)"
         }
       }
     },

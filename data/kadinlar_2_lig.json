@@ -3,7 +3,7 @@
     "lig_adi": "Uzman Posta Kadınlar Voleybol 2. Ligi",
     "sezon": "2026-2027",
     "kategori": "Büyük Kadınlar",
-    "guncellenme_zamani": "2026-12-12T02:00:45.671431",
+    "guncellenme_zamani": "2026-12-12T12:42:37.197430",
     "toplam_grup_sayisi": 16,
     "toplam_takim_sayisi": 162,
     "toplam_mac_sayisi": 1237,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047/matches"
     },
     "volleybox_synced_matches": 1237,
-    "volleybox_sync_updated_at": "2026-12-12T02:00:45.671605"
+    "volleybox_sync_updated_at": "2026-12-12T12:51:17.042859"
   },
   "gruplar": [
     {
@@ -7176,14 +7176,14 @@
             "vb_time": "15:00",
             "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2026-12-20",
               "vb_time": "15:00",
               "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-              "details": null
+              "details": "Saat Değişti (TVF: 19:30 / VB: 15:00)"
             }
           }
         },
@@ -23505,14 +23505,14 @@
             "vb_time": "14:00",
             "vb_hall": "Turgutlu Yıldırım Beyazıt Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
-              "time_diff": false,
+              "has_diff": true,
+              "date_diff": true,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2026-12-20",
               "vb_time": "14:00",
               "vb_hall": "Turgutlu Yıldırım Beyazıt Spor Salonu",
-              "details": null
+              "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 18:30 / VB: 14:00)"
             }
           }
         },
@@ -40880,14 +40880,14 @@
             "vb_time": "16:00",
             "vb_hall": "18 Temmuz Kapalı Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2026-12-20",
               "vb_time": "16:00",
               "vb_hall": "18 Temmuz Kapalı Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 19:00 / VB: 16:00)"
             }
           }
         },
@@ -113114,14 +113114,14 @@
         "vb_time": "14:00",
         "vb_hall": "Turgutlu Yıldırım Beyazıt Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "14:00",
           "vb_hall": "Turgutlu Yıldırım Beyazıt Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 18:30 / VB: 14:00)"
         }
       }
     },
@@ -115715,14 +115715,14 @@
         "vb_time": "16:00",
         "vb_hall": "18 Temmuz Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "16:00",
           "vb_hall": "18 Temmuz Kapalı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 19:00 / VB: 16:00)"
         }
       }
     },
@@ -115868,14 +115868,14 @@
         "vb_time": "15:00",
         "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "15:00",
           "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-          "details": null
+          "details": "Saat Değişti (TVF: 19:30 / VB: 15:00)"
         }
       }
     },

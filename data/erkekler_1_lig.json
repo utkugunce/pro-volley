@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-11T11:51:21.264752",
+    "guncellenme_zamani": "2026-12-12T12:52:12.869413",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 103,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
     "volleybox_synced_matches": 103,
-    "volleybox_sync_updated_at": "2026-12-11T11:52:16.134707"
+    "volleybox_sync_updated_at": "2026-12-12T12:53:06.174389"
   },
   "gruplar": [
     {
@@ -4468,7 +4468,7 @@
       "devre": 1,
       "tarih": "14.12.2026",
       "gun": "PAZARTESİ",
-      "saat": "16:00",
+      "saat": "14:00",
       "sehir": "İSTANBUL",
       "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
       "takim_a": "FENERBAHÇE MEDICANA",
@@ -4499,14 +4499,14 @@
         "vb_time": "16:00",
         "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-14",
           "vb_time": "16:00",
           "vb_hall": "TVF Burhan Felek Voleybol Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:00 / VB: 16:00)"
         }
       }
     },
