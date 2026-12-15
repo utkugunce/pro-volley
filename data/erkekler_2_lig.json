@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-14T17:01:51.711634",
+    "guncellenme_zamani": "2026-12-15T12:33:38.078455",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
     "toplam_mac_sayisi": 374,
@@ -11,9 +11,7 @@
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-2-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
-    },
-    "volleybox_synced_matches": 374,
-    "volleybox_sync_updated_at": "2026-12-14T17:02:41.098923"
+    }
   },
   "gruplar": [
     {
@@ -318,8 +316,7 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 86,
-      "fikstur": []
+      "mac_sayisi": 86
     },
     {
       "grup_no": 2,
@@ -650,8 +647,7 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 111,
-      "fikstur": []
+      "mac_sayisi": 111
     },
     {
       "grup_no": 3,
@@ -982,8 +978,7 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 94,
-      "fikstur": []
+      "mac_sayisi": 94
     },
     {
       "grup_no": 4,
@@ -1206,8 +1201,7 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 47,
-      "fikstur": []
+      "mac_sayisi": 47
     },
     {
       "grup_no": 5,
@@ -1403,8 +1397,7 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 36,
-      "fikstur": []
+      "mac_sayisi": 36
     }
   ],
   "tum_takimlar": [
@@ -16590,7 +16583,7 @@
       "devre": 2,
       "tarih": "20.12.2026",
       "gun": "PAZAR",
-      "saat": "13:00",
+      "saat": "15:00",
       "sehir": "KONYA",
       "salon": "KONYA TEKNİK ÜNİVERSİTESİ SPOR SALONU",
       "takim_a": "KONYA B.ŞEHİR BLD. SPOR",

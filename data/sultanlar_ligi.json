@@ -3,7 +3,7 @@
     "lig_adi": "Vodafone Sultanlar Ligi",
     "sezon": "2026-2027",
     "kategori": "Sultanlar Ligi",
-    "guncellenme_zamani": "2026-12-14T16:47:51.607056",
+    "guncellenme_zamani": "2026-12-15T12:32:06.480058",
     "toplam_grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 119,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-vodafone-sultanlar-ligi-2026-27-o45086/matches"
     },
     "volleybox_synced_matches": 119,
-    "volleybox_sync_updated_at": "2026-12-14T16:48:49.245472"
+    "volleybox_sync_updated_at": "2026-12-15T12:33:04.697226"
   },
   "gruplar": [
     {
@@ -5680,18 +5680,18 @@
             "guest_name": "Galatasaray Daikin",
             "score": null,
             "has_score": false,
-            "vb_date": "2027-01-02",
-            "vb_time": "17:00",
+            "vb_date": "2027-01-03",
+            "vb_time": "16:00",
             "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2027-01-02",
-              "vb_time": "17:00",
+              "vb_date": "2027-01-03",
+              "vb_time": "16:00",
               "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
-              "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02) | Saat Değişti (TVF: 16:00 / VB: 17:00)"
+              "details": null
             }
           }
         },
@@ -5731,18 +5731,18 @@
             "guest_name": "Eczacıbaşı Peron İstanbul",
             "score": null,
             "has_score": false,
-            "vb_date": "2027-01-02",
-            "vb_time": "16:00",
+            "vb_date": "2027-01-03",
+            "vb_time": "19:00",
             "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2027-01-02",
-              "vb_time": "16:00",
+              "vb_date": "2027-01-03",
+              "vb_time": "19:00",
               "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-              "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02) | Saat Değişti (TVF: 19:00 / VB: 16:00)"
+              "details": null
             }
           }
         },
@@ -11739,18 +11739,18 @@
         "guest_name": "Galatasaray Daikin",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "17:00",
+        "vb_date": "2027-01-03",
+        "vb_time": "16:00",
         "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "17:00",
+          "vb_date": "2027-01-03",
+          "vb_time": "16:00",
           "vb_hall": "TVF Cengiz Göllü Voleybol Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02) | Saat Değişti (TVF: 16:00 / VB: 17:00)"
+          "details": null
         }
       }
     },
@@ -11790,18 +11790,18 @@
         "guest_name": "Eczacıbaşı Peron İstanbul",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "16:00",
+        "vb_date": "2027-01-03",
+        "vb_time": "19:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "16:00",
+          "vb_date": "2027-01-03",
+          "vb_time": "19:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02) | Saat Değişti (TVF: 19:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
