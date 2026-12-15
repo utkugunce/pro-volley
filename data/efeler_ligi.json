@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "SMS Grup Efeler Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-15T12:33:29.430948",
+    "guncellenme_zamani": "2026-12-15T22:47:22.209311",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 105,
@@ -11,7 +11,9 @@
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/efeler-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044"
-    }
+    },
+    "volleybox_synced_matches": 105,
+    "volleybox_sync_updated_at": "2026-12-15T22:48:12.056731"
   },
   "gruplar": [
     {
@@ -397,7 +399,8 @@
           "volleybox_name": "Sungurlu Belediyespor"
         }
       ],
-      "mac_sayisi": 105
+      "mac_sayisi": 105,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -4615,7 +4618,7 @@
       "devre": 1,
       "tarih": "19.12.2026",
       "gun": "CUMARTESİ",
-      "saat": "19:00",
+      "saat": "18:00",
       "sehir": "İZMİR",
       "salon": "TVF ATATÜRK VOLEYBOL SPOR KOMPLEKSİ",
       "takim_a": "ALTEKMA",
@@ -4646,14 +4649,14 @@
         "vb_time": "19:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-19",
           "vb_time": "19:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 19:00)"
         }
       }
     },
@@ -5102,17 +5105,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "19:00",
+        "vb_time": "14:00",
         "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "19:00",
+          "vb_time": "14:00",
           "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 19:00)"
+          "details": null
         }
       }
     },

@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-15T12:33:38.078455",
+    "guncellenme_zamani": "2026-12-15T22:49:18.175946",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
     "toplam_mac_sayisi": 374,
@@ -11,7 +11,9 @@
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-2-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
-    }
+    },
+    "volleybox_synced_matches": 374,
+    "volleybox_sync_updated_at": "2026-12-15T22:50:06.163509"
   },
   "gruplar": [
     {
@@ -316,7 +318,8 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 86
+      "mac_sayisi": 86,
+      "fikstur": []
     },
     {
       "grup_no": 2,
@@ -647,7 +650,8 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 111
+      "mac_sayisi": 111,
+      "fikstur": []
     },
     {
       "grup_no": 3,
@@ -978,7 +982,8 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 94
+      "mac_sayisi": 94,
+      "fikstur": []
     },
     {
       "grup_no": 4,
@@ -1201,7 +1206,8 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 47
+      "mac_sayisi": 47,
+      "fikstur": []
     },
     {
       "grup_no": 5,
@@ -1397,7 +1403,8 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 36
+      "mac_sayisi": 36,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -16614,14 +16621,14 @@
         "vb_time": "13:00",
         "vb_hall": "Konya Teknik Üniversitesi Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "13:00",
           "vb_hall": "Konya Teknik Üniversitesi Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 15:00 / VB: 13:00)"
         }
       }
     },

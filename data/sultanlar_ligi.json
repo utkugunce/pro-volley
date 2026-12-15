@@ -3,7 +3,7 @@
     "lig_adi": "Vodafone Sultanlar Ligi",
     "sezon": "2026-2027",
     "kategori": "Sultanlar Ligi",
-    "guncellenme_zamani": "2026-12-15T12:32:06.480058",
+    "guncellenme_zamani": "2026-12-15T22:35:17.355449",
     "toplam_grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 119,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-vodafone-sultanlar-ligi-2026-27-o45086/matches"
     },
     "volleybox_synced_matches": 119,
-    "volleybox_sync_updated_at": "2026-12-15T12:33:04.697226"
+    "volleybox_sync_updated_at": "2026-12-15T22:36:15.141534"
   },
   "gruplar": [
     {
@@ -4633,7 +4633,7 @@
           "devre": 1,
           "tarih": "06.01.2027",
           "gun": "ÇARŞAMBA",
-          "saat": "18:00",
+          "saat": "17:00",
           "sehir": "İSTANBUL",
           "salon": "VAKIFBANK SPOR SARAYI",
           "takim_a": "VAKIFBANK",
@@ -4664,14 +4664,14 @@
             "vb_time": "18:00",
             "vb_hall": "Vakıfbank Spor Sarayı",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2027-01-06",
               "vb_time": "18:00",
               "vb_hall": "Vakıfbank Spor Sarayı",
-              "details": null
+              "details": "Saat Değişti (TVF: 17:00 / VB: 18:00)"
             }
           }
         },
@@ -6265,7 +6265,7 @@
           "devre": 2,
           "tarih": "16.01.2027",
           "gun": "CUMARTESİ",
-          "saat": "19:00",
+          "saat": "13:00",
           "sehir": "İSTANBUL",
           "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
           "takim_a": "FENERBAHÇE MEDICANA",
@@ -6296,14 +6296,14 @@
             "vb_time": "19:00",
             "vb_hall": "TVF Burhan Felek Voleybol Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2027-01-16",
               "vb_time": "19:00",
               "vb_hall": "TVF Burhan Felek Voleybol Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 13:00 / VB: 19:00)"
             }
           }
         },
@@ -10692,7 +10692,7 @@
       "devre": 1,
       "tarih": "06.01.2027",
       "gun": "ÇARŞAMBA",
-      "saat": "18:00",
+      "saat": "17:00",
       "sehir": "İSTANBUL",
       "salon": "VAKIFBANK SPOR SARAYI",
       "takim_a": "VAKIFBANK",
@@ -10723,14 +10723,14 @@
         "vb_time": "18:00",
         "vb_hall": "Vakıfbank Spor Sarayı",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-06",
           "vb_time": "18:00",
           "vb_hall": "Vakıfbank Spor Sarayı",
-          "details": null
+          "details": "Saat Değişti (TVF: 17:00 / VB: 18:00)"
         }
       }
     },
@@ -12324,7 +12324,7 @@
       "devre": 2,
       "tarih": "16.01.2027",
       "gun": "CUMARTESİ",
-      "saat": "19:00",
+      "saat": "13:00",
       "sehir": "İSTANBUL",
       "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
       "takim_a": "FENERBAHÇE MEDICANA",
@@ -12355,14 +12355,14 @@
         "vb_time": "19:00",
         "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-16",
           "vb_time": "19:00",
           "vb_hall": "TVF Burhan Felek Voleybol Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 13:00 / VB: 19:00)"
         }
       }
     },

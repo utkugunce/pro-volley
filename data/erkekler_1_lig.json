@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-15T12:33:33.751345",
+    "guncellenme_zamani": "2026-12-15T22:48:16.839906",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 103,
@@ -11,7 +11,9 @@
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-1-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
-    }
+    },
+    "volleybox_synced_matches": 103,
+    "volleybox_sync_updated_at": "2026-12-15T22:49:12.780868"
   },
   "gruplar": [
     {
@@ -424,7 +426,8 @@
           "volleybox_name": "SULTANBEYLİ BELEDİYE SPOR"
         }
       ],
-      "mac_sayisi": 103
+      "mac_sayisi": 103,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -4286,8 +4289,8 @@
         "url": "https://volleybox.net/tr/ziraat-bankas-spor-kulubu-ii-tokat-belediyespor-c422176",
         "host_name": "Ziraat Bankkart II",
         "guest_name": "Tokat Belediyespor",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "12:00",
         "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
@@ -4337,8 +4340,8 @@
         "url": "https://volleybox.net/tr/duzce-belediyesi-spor-akademisi-melikgazi-belediyespor-c422177",
         "host_name": "Düzce Belediyesi Spor Akademisi",
         "guest_name": "Melikgazi Belediyespor",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "14:00",
         "vb_hall": "18 Temmuz Kapalı Spor Salonu",
@@ -4388,8 +4391,8 @@
         "url": "https://volleybox.net/tr/alba-voleybol-kulubu-sanlurfa-buyuksehir-belediyespor-c422178",
         "host_name": "Karapınar Anadolu Leoparları Birlik Akademisi SK",
         "guest_name": "Şanlıurfa Büyükşehir Belediyespor",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "18:00",
         "vb_hall": "Karapınar Atatürk Spor Salonu",
@@ -4439,8 +4442,8 @@
         "url": "https://volleybox.net/tr/niksar-belediyespor-galatasaray-ll-c422179",
         "host_name": "Niksar Belediyespor",
         "guest_name": "Galatasaray ll",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "14:00",
         "vb_hall": "Tokat Merkez Spor Salonu",
@@ -4490,8 +4493,8 @@
         "url": "https://volleybox.net/tr/fenerbahce-ll-siran-akademi-spor-kulubu-c422180",
         "host_name": "Fenerbahçe Medicana II",
         "guest_name": "Ünsal Group Şiran Akademi Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "14:00",
         "vb_hall": "TVF Burhan Felek Voleybol Salonu",
@@ -5006,14 +5009,14 @@
         "vb_time": "19:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-23",
           "vb_time": "19:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": null
+          "details": "Saat Değişti (TVF: 15:00 / VB: 19:00)"
         }
       }
     },
@@ -5783,6 +5786,57 @@
       }
     },
     {
+      "id": "e1l_m115_2702_2709",
+      "mac_no": "115",
+      "grup_no": 1,
+      "grup_adi": "Genel",
+      "hafta": 17,
+      "devre": 2,
+      "tarih": "15.01.2027",
+      "gun": "CUMA",
+      "saat": "14:00",
+      "sehir": "İSTANBUL",
+      "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
+      "takim_a": "GALATASARAY",
+      "takim_b": "ŞANLIURFA BÜYÜKŞEHİR BELEDİYE SPOR",
+      "takim_a_id": "2702",
+      "takim_b_id": "2709",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7722702.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7722709.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/galatasaray-ll-t25101",
+      "takim_b_volleybox_url": "https://volleybox.net/sanlurfa-buyuksehir-belediyespor-t12842",
+      "takim_a_volleybox_name": "Galatasaray ll",
+      "takim_b_volleybox_name": "Şanlıurfa Büyükşehir Belediyespor",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428242",
+        "url": "https://volleybox.net/tr/galatasaray-ll-sanlurfa-buyuksehir-belediyespor-c428242",
+        "host_name": "Galatasaray ll",
+        "guest_name": "Şanlıurfa Büyükşehir Belediyespor",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-16",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-15 / VB: 2027-01-16) | Saat Değişti (TVF: 14:00 / VB: 13:00)"
+        }
+      }
+    },
+    {
       "id": "e1l_m116_2700_2713",
       "mac_no": "116",
       "grup_no": 1,
@@ -5829,57 +5883,6 @@
           "vb_date": "2027-01-16",
           "vb_time": "14:00",
           "vb_hall": "18 Temmuz Kapalı Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "e1l_m115_2702_2709",
-      "mac_no": "115",
-      "grup_no": 1,
-      "grup_adi": "Genel",
-      "hafta": 17,
-      "devre": 2,
-      "tarih": "16.01.2027",
-      "gun": "CUMARTESİ",
-      "saat": "13:00",
-      "sehir": "İSTANBUL",
-      "salon": "TVF BURHAN FELEK VESTEL VOLEYBOL SALONU",
-      "takim_a": "GALATASARAY",
-      "takim_b": "ŞANLIURFA BÜYÜKŞEHİR BELEDİYE SPOR",
-      "takim_a_id": "2702",
-      "takim_b_id": "2709",
-      "takim_a_logo": "https://tvfportal.com/TakimLogo/7722702.png",
-      "takim_b_logo": "https://tvfportal.com/TakimLogo/7722709.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://volleybox.net/galatasaray-ll-t25101",
-      "takim_b_volleybox_url": "https://volleybox.net/sanlurfa-buyuksehir-belediyespor-t12842",
-      "takim_a_volleybox_name": "Galatasaray ll",
-      "takim_b_volleybox_name": "Şanlıurfa Büyükşehir Belediyespor",
-      "volleybox": {
-        "synced": true,
-        "match_id": "428242",
-        "url": "https://volleybox.net/tr/galatasaray-ll-sanlurfa-buyuksehir-belediyespor-c428242",
-        "host_name": "Galatasaray ll",
-        "guest_name": "Şanlıurfa Büyükşehir Belediyespor",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-16",
-        "vb_time": "13:00",
-        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-16",
-          "vb_time": "13:00",
-          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
           "details": null
         }
       }
