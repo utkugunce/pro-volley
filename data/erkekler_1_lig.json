@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-15T22:48:16.839906",
+    "guncellenme_zamani": "2026-12-16T10:21:20.045608",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 103,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
     "volleybox_synced_matches": 103,
-    "volleybox_sync_updated_at": "2026-12-15T22:49:12.780868"
+    "volleybox_sync_updated_at": "2026-12-16T10:22:13.308830"
   },
   "gruplar": [
     {
@@ -5174,6 +5174,57 @@
       }
     },
     {
+      "id": "e1l_m104_2700_2712",
+      "mac_no": "104",
+      "grup_no": 1,
+      "grup_adi": "Genel",
+      "hafta": 15,
+      "devre": 1,
+      "tarih": "26.12.2026",
+      "gun": "CUMARTESİ",
+      "saat": "16:00",
+      "sehir": "DÜZCE",
+      "salon": "18 TEMMUZ SPOR SALONU",
+      "takim_a": "DÜZCE BELEDİYESİ SPOR AKADEMİ",
+      "takim_b": "ÜNSAL GROUP ŞİRAN AKADEMİ",
+      "takim_a_id": "2700",
+      "takim_b_id": "2712",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7722700.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7722712.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/duzce-belediyesi-spor-akademisi-t27015",
+      "takim_b_volleybox_url": "https://volleybox.net/siran-akademi-spor-kulubu-t11123",
+      "takim_a_volleybox_name": "Düzce Belediyesi Spor Akademisi",
+      "takim_b_volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü",
+      "volleybox": {
+        "synced": true,
+        "match_id": "422195",
+        "url": "https://volleybox.net/tr/duzce-belediyesi-spor-akademisi-siran-akademi-spor-kulubu-c422195",
+        "host_name": "Düzce Belediyesi Spor Akademisi",
+        "guest_name": "Ünsal Group Şiran Akademi Spor Kulübü",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-27",
+        "vb_time": "14:00",
+        "vb_hall": "18 Temmuz Kapalı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "14:00",
+          "vb_hall": "18 Temmuz Kapalı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27) | Saat Değişti (TVF: 16:00 / VB: 14:00)"
+        }
+      }
+    },
+    {
       "id": "e1l_m101_2711_2706",
       "mac_no": "101",
       "grup_no": 1,
@@ -5220,57 +5271,6 @@
           "vb_date": "2026-12-27",
           "vb_time": "13:00",
           "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "e1l_m104_2700_2712",
-      "mac_no": "104",
-      "grup_no": 1,
-      "grup_adi": "Genel",
-      "hafta": 15,
-      "devre": 1,
-      "tarih": "27.12.2026",
-      "gun": "PAZAR",
-      "saat": "14:00",
-      "sehir": "DÜZCE",
-      "salon": "18 TEMMUZ SPOR SALONU",
-      "takim_a": "DÜZCE BELEDİYESİ SPOR AKADEMİ",
-      "takim_b": "ÜNSAL GROUP ŞİRAN AKADEMİ",
-      "takim_a_id": "2700",
-      "takim_b_id": "2712",
-      "takim_a_logo": "https://tvfportal.com/TakimLogo/7722700.png",
-      "takim_b_logo": "https://tvfportal.com/TakimLogo/7722712.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://volleybox.net/duzce-belediyesi-spor-akademisi-t27015",
-      "takim_b_volleybox_url": "https://volleybox.net/siran-akademi-spor-kulubu-t11123",
-      "takim_a_volleybox_name": "Düzce Belediyesi Spor Akademisi",
-      "takim_b_volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü",
-      "volleybox": {
-        "synced": true,
-        "match_id": "422195",
-        "url": "https://volleybox.net/tr/duzce-belediyesi-spor-akademisi-siran-akademi-spor-kulubu-c422195",
-        "host_name": "Düzce Belediyesi Spor Akademisi",
-        "guest_name": "Ünsal Group Şiran Akademi Spor Kulübü",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "14:00",
-        "vb_hall": "18 Temmuz Kapalı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "14:00",
-          "vb_hall": "18 Temmuz Kapalı Spor Salonu",
           "details": null
         }
       }
