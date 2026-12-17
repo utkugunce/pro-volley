@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-16T10:22:17.764930",
+    "guncellenme_zamani": "2026-12-17T12:04:26.567217",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
     "toplam_mac_sayisi": 374,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
     },
     "volleybox_synced_matches": 374,
-    "volleybox_sync_updated_at": "2026-12-16T10:23:09.471481"
+    "volleybox_sync_updated_at": "2026-12-17T12:05:20.635028"
   },
   "gruplar": [
     {
@@ -11643,7 +11643,7 @@
       "devre": 2,
       "tarih": "20.12.2026",
       "gun": "PAZAR",
-      "saat": "16:00",
+      "saat": "18:00",
       "sehir": "SAKARYA",
       "salon": "ADAPAZARI-ATATÜRK SPOR SALONU",
       "takim_a": "ERENLER ANADOLU VOLEYBOL",
@@ -11674,14 +11674,14 @@
         "vb_time": "16:00",
         "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "16:00",
           "vb_hall": "Adapazarı Atatürk Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 16:00)"
         }
       }
     },
@@ -16618,17 +16618,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-20",
-        "vb_time": "13:00",
+        "vb_time": "15:00",
         "vb_hall": "Konya Teknik Üniversitesi Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-20",
-          "vb_time": "13:00",
+          "vb_time": "15:00",
           "vb_hall": "Konya Teknik Üniversitesi Spor Salonu",
-          "details": "Saat Değişti (TVF: 15:00 / VB: 13:00)"
+          "details": null
         }
       }
     },

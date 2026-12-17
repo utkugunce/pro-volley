@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-16T10:21:20.045608",
+    "guncellenme_zamani": "2026-12-17T12:03:28.834067",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 103,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
     "volleybox_synced_matches": 103,
-    "volleybox_sync_updated_at": "2026-12-16T10:22:13.308830"
+    "volleybox_sync_updated_at": "2026-12-17T12:04:21.559255"
   },
   "gruplar": [
     {
@@ -4544,8 +4544,8 @@
         "url": "https://volleybox.net/tr/arkas-spor-kulubu-kocaeli-buyuksehir-belediye-kagtspor-c422181",
         "host_name": "Arkas Spor",
         "guest_name": "Kocaeli Büyükşehir Belediye Kağıtspor",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "19:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
@@ -5006,17 +5006,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-23",
-        "vb_time": "19:00",
+        "vb_time": "15:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-23",
-          "vb_time": "19:00",
+          "vb_time": "15:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": "Saat Değişti (TVF: 15:00 / VB: 19:00)"
+          "details": null
         }
       }
     },
@@ -5209,18 +5209,18 @@
         "guest_name": "Ünsal Group Şiran Akademi Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "14:00",
+        "vb_date": "2026-12-26",
+        "vb_time": "16:00",
         "vb_hall": "18 Temmuz Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "14:00",
+          "vb_date": "2026-12-26",
+          "vb_time": "16:00",
           "vb_hall": "18 Temmuz Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27) | Saat Değişti (TVF: 16:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -5821,18 +5821,18 @@
         "guest_name": "Şanlıurfa Büyükşehir Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-16",
-        "vb_time": "13:00",
+        "vb_date": "2027-01-15",
+        "vb_time": "14:00",
         "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-16",
-          "vb_time": "13:00",
+          "vb_date": "2027-01-15",
+          "vb_time": "14:00",
           "vb_hall": "TVF Burhan Felek Voleybol Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-15 / VB: 2027-01-16) | Saat Değişti (TVF: 14:00 / VB: 13:00)"
+          "details": null
         }
       }
     },

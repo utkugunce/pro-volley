@@ -3,7 +3,7 @@
     "lig_adi": "Uzman Posta Kadınlar Voleybol 2. Ligi",
     "sezon": "2026-2027",
     "kategori": "Büyük Kadınlar",
-    "guncellenme_zamani": "2026-12-16T10:11:03.957288",
+    "guncellenme_zamani": "2026-12-17T11:55:58.714243",
     "toplam_grup_sayisi": 16,
     "toplam_takim_sayisi": 162,
     "toplam_mac_sayisi": 1232,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047/matches"
     },
     "volleybox_synced_matches": 1232,
-    "volleybox_sync_updated_at": "2026-12-16T10:20:21.149056"
+    "volleybox_sync_updated_at": "2026-12-17T12:02:28.372233"
   },
   "gruplar": [
     {
@@ -28235,17 +28235,17 @@
             "score": null,
             "has_score": false,
             "vb_date": "2026-12-19",
-            "vb_time": "14:00",
+            "vb_time": "20:00",
             "vb_hall": "Gaziemir Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
+              "has_diff": false,
               "date_diff": false,
-              "time_diff": true,
+              "time_diff": false,
               "hall_diff": false,
               "vb_date": "2026-12-19",
-              "vb_time": "14:00",
+              "vb_time": "20:00",
               "vb_hall": "Gaziemir Spor Salonu",
-              "details": "Saat Değişti (TVF: 20:00 / VB: 14:00)"
+              "details": null
             }
           }
         },
@@ -40621,18 +40621,18 @@
             "guest_name": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü",
             "score": null,
             "has_score": false,
-            "vb_date": "2026-12-20",
-            "vb_time": "14:00",
+            "vb_date": "2026-12-19",
+            "vb_time": "15:00",
             "vb_hall": "Gebze Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2026-12-20",
-              "vb_time": "14:00",
+              "vb_date": "2026-12-19",
+              "vb_time": "15:00",
               "vb_hall": "Gebze Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 15:00 / VB: 14:00)"
+              "details": null
             }
           }
         },
@@ -40827,16 +40827,16 @@
             "has_score": false,
             "vb_date": "2026-12-20",
             "vb_time": "17:00",
-            "vb_hall": "Adapazarı Atatürk Spor Salonu",
+            "vb_hall": "Lütfü Yaman Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
+              "has_diff": false,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": true,
+              "hall_diff": false,
               "vb_date": "2026-12-20",
               "vb_time": "17:00",
-              "vb_hall": "Adapazarı Atatürk Spor Salonu",
-              "details": "Salon Değişti (TVF: LÜTFÜ YAMAN SPOR SALONU / VB: Adapazarı Atatürk Spor Salonu)"
+              "vb_hall": "Lütfü Yaman Spor Salonu",
+              "details": null
             }
           }
         },
@@ -62627,18 +62627,18 @@
             "guest_name": "Forliva Kayseri Atletik Spor",
             "score": null,
             "has_score": false,
-            "vb_date": "2026-12-20",
-            "vb_time": "15:00",
+            "vb_date": "2026-12-18",
+            "vb_time": "17:00",
             "vb_hall": "Malatya Merkez Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": true,
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2026-12-20",
-              "vb_time": "15:00",
+              "vb_date": "2026-12-18",
+              "vb_time": "17:00",
               "vb_hall": "Malatya Merkez Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2026-12-18 / VB: 2026-12-20) | Saat Değişti (TVF: 17:00 / VB: 15:00)"
+              "details": null
             }
           }
         },
@@ -111784,18 +111784,18 @@
         "guest_name": "Forliva Kayseri Atletik Spor",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-20",
-        "vb_time": "15:00",
+        "vb_date": "2026-12-18",
+        "vb_time": "17:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-20",
-          "vb_time": "15:00",
+          "vb_date": "2026-12-18",
+          "vb_time": "17:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-18 / VB: 2026-12-20) | Saat Değişti (TVF: 17:00 / VB: 15:00)"
+          "details": null
         }
       }
     },
@@ -112498,18 +112498,18 @@
         "guest_name": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-20",
-        "vb_time": "14:00",
+        "vb_date": "2026-12-19",
+        "vb_time": "15:00",
         "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-20",
-          "vb_time": "14:00",
+          "vb_date": "2026-12-19",
+          "vb_time": "15:00",
           "vb_hall": "Gebze Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 15:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -113213,17 +113213,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-19",
-        "vb_time": "14:00",
+        "vb_time": "20:00",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": "14:00",
+          "vb_time": "20:00",
           "vb_hall": "Gaziemir Spor Salonu",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -114897,16 +114897,16 @@
         "has_score": false,
         "vb_date": "2026-12-20",
         "vb_time": "17:00",
-        "vb_hall": "Adapazarı Atatürk Spor Salonu",
+        "vb_hall": "Lütfü Yaman Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "17:00",
-          "vb_hall": "Adapazarı Atatürk Spor Salonu",
-          "details": "Salon Değişti (TVF: LÜTFÜ YAMAN SPOR SALONU / VB: Adapazarı Atatürk Spor Salonu)"
+          "vb_hall": "Lütfü Yaman Spor Salonu",
+          "details": null
         }
       }
     },

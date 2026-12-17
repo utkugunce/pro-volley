@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "SMS Grup Efeler Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-16T10:20:25.971609",
+    "guncellenme_zamani": "2026-12-17T12:02:33.285509",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 105,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044"
     },
     "volleybox_synced_matches": 105,
-    "volleybox_sync_updated_at": "2026-12-16T10:21:15.041258"
+    "volleybox_sync_updated_at": "2026-12-17T12:03:23.798428"
   },
   "gruplar": [
     {
@@ -4646,17 +4646,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-19",
-        "vb_time": "19:00",
+        "vb_time": "18:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": "19:00",
+          "vb_time": "18:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 19:00)"
+          "details": null
         }
       }
     },

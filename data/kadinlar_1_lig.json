@@ -3,7 +3,7 @@
     "lig_adi": "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
     "sezon": "2026-2027",
     "kategori": "Kadınlar 1. Ligi",
-    "guncellenme_zamani": "2026-12-16T19:14:08.701584",
+    "guncellenme_zamani": "2026-12-17T11:53:36.192095",
     "toplam_grup_sayisi": 2,
     "toplam_takim_sayisi": 28,
     "toplam_mac_sayisi": 207,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210/matches"
     },
     "volleybox_synced_matches": 207,
-    "volleybox_sync_updated_at": "2026-12-16T10:10:52.896952"
+    "volleybox_sync_updated_at": "2026-12-17T11:55:47.991452"
   },
   "gruplar": [
     {
@@ -5389,17 +5389,17 @@
             "score": null,
             "has_score": false,
             "vb_date": "2027-01-03",
-            "vb_time": "16:00",
+            "vb_time": "15:00",
             "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": true,
+              "has_diff": false,
               "date_diff": false,
-              "time_diff": true,
+              "time_diff": false,
               "hall_diff": false,
               "vb_date": "2027-01-03",
-              "vb_time": "16:00",
+              "vb_time": "15:00",
               "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-              "details": "Saat Değişti (TVF: 15:00 / VB: 16:00)"
+              "details": null
             }
           }
         },
@@ -5746,17 +5746,17 @@
             "score": null,
             "has_score": false,
             "vb_date": "2027-01-10",
-            "vb_time": "16:00",
+            "vb_time": "13:00",
             "vb_hall": "Binnaz Karakaya Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
+              "has_diff": false,
               "date_diff": false,
-              "time_diff": true,
+              "time_diff": false,
               "hall_diff": false,
               "vb_date": "2027-01-10",
-              "vb_time": "16:00",
+              "vb_time": "13:00",
               "vb_hall": "Binnaz Karakaya Spor Salonu",
-              "details": "Saat Değişti (TVF: 13:00 / VB: 16:00)"
+              "details": null
             }
           }
         },
@@ -10727,14 +10727,14 @@
             "vb_time": "13:00",
             "vb_hall": "Süleyman Evcilmen Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
+              "has_diff": true,
+              "date_diff": true,
               "time_diff": false,
               "hall_diff": false,
               "vb_date": "2027-01-03",
               "vb_time": "13:00",
               "vb_hall": "Süleyman Evcilmen Spor Salonu",
-              "details": null
+              "details": "Tarih Değişti (TVF: 2027-01-05 / VB: 2027-01-03)"
             }
           }
         },
@@ -16338,17 +16338,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "16:00",
+        "vb_time": "15:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "16:00",
+          "vb_time": "15:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": "Saat Değişti (TVF: 15:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -16695,17 +16695,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-10",
-        "vb_time": "16:00",
+        "vb_time": "13:00",
         "vb_hall": "Binnaz Karakaya Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-10",
-          "vb_time": "16:00",
+          "vb_time": "13:00",
           "vb_hall": "Binnaz Karakaya Spor Salonu",
-          "details": "Saat Değişti (TVF: 13:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -21288,14 +21288,14 @@
         "vb_time": "13:00",
         "vb_hall": "Süleyman Evcilmen Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "13:00",
           "vb_hall": "Süleyman Evcilmen Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-05 / VB: 2027-01-03)"
         }
       }
     },
