@@ -3,10 +3,10 @@
     "lig_adi": "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
     "sezon": "2026-2027",
     "kategori": "Kadınlar 1. Ligi",
-    "guncellenme_zamani": "2026-12-17T11:53:36.192095",
+    "guncellenme_zamani": "2026-12-18T12:38:02.302511",
     "toplam_grup_sayisi": 2,
     "toplam_takim_sayisi": 28,
-    "toplam_mac_sayisi": 207,
+    "toplam_mac_sayisi": 208,
     "volleybox_eslesme_sayisi": 28,
     "resmi_kaynaklar": {
       "tvf_puan_durumu": "https://tvf.org.tr/lig/kadinlar-1-ligi?sekme=puan-durumu",
@@ -15,15 +15,15 @@
       "volleybox_turnuva": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210",
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210/matches"
     },
-    "volleybox_synced_matches": 207,
-    "volleybox_sync_updated_at": "2026-12-17T11:55:47.991452"
+    "volleybox_synced_matches": 208,
+    "volleybox_sync_updated_at": "2026-12-18T12:40:09.033755"
   },
   "gruplar": [
     {
       "grup_no": 1,
       "grup_adi": "A Grubu",
       "takim_sayisi": 14,
-      "mac_sayisi": 111,
+      "mac_sayisi": 112,
       "puan_durumu": [
         {
           "sira": 1,
@@ -6065,6 +6065,57 @@
               "details": null
             }
           }
+        },
+        {
+          "id": "k1l_g1_m110_2674_2681",
+          "mac_no": "110",
+          "grup_no": 1,
+          "grup_adi": "A Grubu",
+          "hafta": 16,
+          "devre": 2,
+          "tarih": "17.01.2027",
+          "gun": "PAZAR",
+          "saat": "18:00",
+          "sehir": "İZMİR",
+          "salon": "TVF ATATÜRK VOLEYBOL SPOR KOMPLEKSİ",
+          "takim_a": "ALTINORDU",
+          "takim_b": "ECZACIBAŞI",
+          "takim_a_id": "2674",
+          "takim_b_id": "2681",
+          "takim_a_logo": "https://tvfportal.com/TakimLogo/7702674.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/7702681.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/altnordu-voleybol-t11785",
+          "takim_b_volleybox_url": "https://women.volleybox.net/eczacbas-ii-t13581",
+          "takim_a_volleybox_name": "Altınordu Voleybol",
+          "takim_b_volleybox_name": "Eczacıbaşı II",
+          "volleybox": {
+            "synced": true,
+            "match_id": "427876",
+            "url": "https://women.volleybox.net/tr/altnordu-voleybol-eczacbas-ii-c427876",
+            "host_name": "Altınordu Voleybol",
+            "guest_name": "Eczacıbaşı II",
+            "score": null,
+            "has_score": false,
+            "vb_date": "2027-01-17",
+            "vb_time": "18:00",
+            "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+            "discrepancy": {
+              "has_diff": false,
+              "date_diff": false,
+              "time_diff": false,
+              "hall_diff": false,
+              "vb_date": "2027-01-17",
+              "vb_time": "18:00",
+              "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+              "details": null
+            }
+          }
         }
       ]
     },
@@ -10723,18 +10774,18 @@
             "guest_name": "PTT Spor",
             "score": null,
             "has_score": false,
-            "vb_date": "2027-01-03",
+            "vb_date": "2027-01-05",
             "vb_time": "13:00",
             "vb_hall": "Süleyman Evcilmen Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
+              "has_diff": false,
+              "date_diff": false,
               "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2027-01-03",
+              "vb_date": "2027-01-05",
               "vb_time": "13:00",
               "vb_hall": "Süleyman Evcilmen Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2027-01-05 / VB: 2027-01-03)"
+              "details": null
             }
           }
         },
@@ -17016,6 +17067,57 @@
       }
     },
     {
+      "id": "k1l_g1_m110_2674_2681",
+      "mac_no": "110",
+      "grup_no": 1,
+      "grup_adi": "A Grubu",
+      "hafta": 16,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "18:00",
+      "sehir": "İZMİR",
+      "salon": "TVF ATATÜRK VOLEYBOL SPOR KOMPLEKSİ",
+      "takim_a": "ALTINORDU",
+      "takim_b": "ECZACIBAŞI",
+      "takim_a_id": "2674",
+      "takim_b_id": "2681",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/7702674.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/7702681.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/altnordu-voleybol-t11785",
+      "takim_b_volleybox_url": "https://women.volleybox.net/eczacbas-ii-t13581",
+      "takim_a_volleybox_name": "Altınordu Voleybol",
+      "takim_b_volleybox_name": "Eczacıbaşı II",
+      "volleybox": {
+        "synced": true,
+        "match_id": "427876",
+        "url": "https://women.volleybox.net/tr/altnordu-voleybol-eczacbas-ii-c427876",
+        "host_name": "Altınordu Voleybol",
+        "guest_name": "Eczacıbaşı II",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-17",
+        "vb_time": "18:00",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "18:00",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
+        }
+      }
+    },
+    {
       "id": "k1l_g2_m2_2673_2695",
       "mac_no": "2",
       "grup_no": 2,
@@ -21284,18 +21386,18 @@
         "guest_name": "PTT Spor",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-03",
+        "vb_date": "2027-01-05",
         "vb_time": "13:00",
         "vb_hall": "Süleyman Evcilmen Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-03",
+          "vb_date": "2027-01-05",
           "vb_time": "13:00",
           "vb_hall": "Süleyman Evcilmen Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-05 / VB: 2027-01-03)"
+          "details": null
         }
       }
     },

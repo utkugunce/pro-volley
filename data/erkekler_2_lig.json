@@ -2,10 +2,10 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-17T12:04:26.567217",
+    "guncellenme_zamani": "2026-12-18T12:51:40.912407",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
-    "toplam_mac_sayisi": 374,
+    "toplam_mac_sayisi": 376,
     "tamamlanan_mac_sayisi": 285,
     "volleybox_eslesme_sayisi": 49,
     "resmi_kaynaklar": {
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
     },
     "volleybox_synced_matches": 374,
-    "volleybox_sync_updated_at": "2026-12-17T12:05:20.635028"
+    "volleybox_sync_updated_at": "2026-12-18T12:52:29.417053"
   },
   "gruplar": [
     {
@@ -650,7 +650,7 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 111,
+      "mac_sayisi": 112,
       "fikstur": []
     },
     {
@@ -982,7 +982,7 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 94,
+      "mac_sayisi": 95,
       "fikstur": []
     },
     {
@@ -11671,17 +11671,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-20",
-        "vb_time": "16:00",
+        "vb_time": "18:00",
         "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-20",
-          "vb_time": "16:00",
+          "vb_time": "18:00",
           "vb_hall": "Adapazarı Atatürk Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -12804,6 +12804,50 @@
           "vb_time": "18:00",
           "vb_hall": "Oğuz Canpolat Anadolu Lisesi Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "e2l_g2_m114_2731_2732",
+      "mac_no": "114",
+      "grup_no": 2,
+      "grup_adi": "Grup 2",
+      "hafta": 19,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "KOCAELİ",
+      "salon": "GEBZE SPOR SALONU",
+      "takim_a": "GEBZE GENÇLİK SPOR",
+      "takim_b": "GÖLCÜK BLD. SPOR",
+      "takim_a_id": "2731",
+      "takim_b_id": "2732",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/gebze-genclik-ve-spor-lce-mudurlugu-spor-kulubu-t45623",
+      "takim_b_volleybox_url": "https://volleybox.net/golcuk-belediye-spor-kulubu-t25281",
+      "takim_a_volleybox_name": "Gebze Gençlik Voleybol Kulübü",
+      "takim_b_volleybox_name": "Gölcük Belediye Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
         }
       }
     },
@@ -17598,6 +17642,50 @@
           "vb_time": "19:00",
           "vb_hall": "TVF Beştepe Voleybol Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "e2l_g3_m109_2741_2735",
+      "mac_no": "109",
+      "grup_no": 3,
+      "grup_adi": "Grup 3",
+      "hafta": 19,
+      "devre": 2,
+      "tarih": "17.01.2027",
+      "gun": "PAZAR",
+      "saat": "16:00",
+      "sehir": "KASTAMONU",
+      "salon": "HÜSNÜ TANDOĞAN SPOR SALONU",
+      "takim_a": "KASTAMONU YURDUM GENÇLİK SPOR",
+      "takim_b": "HALKBANK",
+      "takim_a_id": "2741",
+      "takim_b_id": "2735",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/kastamonu-yurdum-genclik-spor-kulubu-t30651",
+      "takim_b_volleybox_url": "https://volleybox.net/halkbank-ll-t14027",
+      "takim_a_volleybox_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
+      "takim_b_volleybox_name": "Halkbank Spor Kulübü ll",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
         }
       }
     },

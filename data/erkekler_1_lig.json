@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-17T12:03:28.834067",
+    "guncellenme_zamani": "2026-12-18T12:50:42.130980",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 103,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
     "volleybox_synced_matches": 103,
-    "volleybox_sync_updated_at": "2026-12-17T12:04:21.559255"
+    "volleybox_sync_updated_at": "2026-12-18T12:51:36.126345"
   },
   "gruplar": [
     {
@@ -4672,7 +4672,7 @@
       "devre": 1,
       "tarih": "20.12.2026",
       "gun": "PAZAR",
-      "saat": "13:00",
+      "saat": "17:00",
       "sehir": "KAYSERİ",
       "salon": "GEVHER NESİBE SPOR SALONU",
       "takim_a": "MELİKGAZİ BELEDİYE SPOR",
@@ -4703,14 +4703,14 @@
         "vb_time": "13:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-20",
           "vb_time": "13:00",
           "vb_hall": "Gevher Nesibe Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 17:00 / VB: 13:00)"
         }
       }
     },
