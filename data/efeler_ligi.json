@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "SMS Grup Efeler Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-18T12:49:46.041909",
+    "guncellenme_zamani": "2026-12-19T10:34:32.429498",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 105,
@@ -13,7 +13,7 @@
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044"
     },
     "volleybox_synced_matches": 105,
-    "volleybox_sync_updated_at": "2026-12-18T12:50:37.329298"
+    "volleybox_sync_updated_at": "2026-12-19T10:35:23.653380"
   },
   "gruplar": [
     {
@@ -4822,7 +4822,7 @@
       "devre": 1,
       "tarih": "22.12.2026",
       "gun": "SALI",
-      "saat": "19:00",
+      "saat": "17:30",
       "sehir": "ÇORUM",
       "salon": "SUNGURLU MAHMUT ATALAY SPOR SALONU",
       "takim_a": "SUNGURLU BELEDİYESİ SPOR",
@@ -4853,14 +4853,14 @@
         "vb_time": "19:00",
         "vb_hall": "Sungurlu Mahmut Atalay Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-22",
           "vb_time": "19:00",
           "vb_hall": "Sungurlu Mahmut Atalay Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 17:30 / VB: 19:00)"
         }
       }
     },
