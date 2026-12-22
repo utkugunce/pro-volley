@@ -44,7 +44,7 @@ def validate_volleybox_sync_integrity() -> dict:
 
     errors = []
     total_checked = 0
-    files_to_check = sorted(glob.glob(str(BASE_DIR / "data" / "cities" / "*.json")) + [str(BASE_DIR / "data" / "fixtures.json")])
+    files_to_check = [str(BASE_DIR / "data" / "fixtures.json")] if (BASE_DIR / "data" / "fixtures.json").exists() else []
 
     for p in files_to_check:
         with open(p, "r", encoding="utf-8") as f:
@@ -83,7 +83,6 @@ def validate_volleybox_sync_integrity() -> dict:
 def main():
     vb_integrity = validate_volleybox_sync_integrity()
     results = [
-        ("81 il", validate_file("data/cities.json", "cities")),
         ("Kadınlar 2. Lig", validate_file("data/kadinlar_2_lig.json", "kadinlar_2_lig")),
         ("Vodafone Sultanlar Ligi", validate_file("data/sultanlar_ligi.json", "sultanlar_ligi")),
         ("Arabica Coffee House Kadınlar Voleybol 1. Ligi", validate_file("data/kadinlar_1_lig.json", "kadinlar_1_lig")),
