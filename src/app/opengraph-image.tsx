@@ -1,5 +1,7 @@
 import { ImageResponse } from "next/og";
 
+export const dynamic = "force-static";
+
 export const alt = "Pro Voleybol — Sultanlar Ligi, 1. Lig ve 2. Lig Canlı Skor ve Puan Durumu";
 export const size = {
   width: 1200,
