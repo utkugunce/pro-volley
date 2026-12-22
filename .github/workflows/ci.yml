@@ -31,6 +31,9 @@ jobs:
       - name: Validate generated data files
         run: python scripts/validate_data_files.py
 
+      - name: Test offline Volleybox fixture matching
+        run: python -m unittest discover -s tests -p test_volleybox_matching.py
+
       - name: Check data freshness
         run: python scripts/check_data_freshness.py
 

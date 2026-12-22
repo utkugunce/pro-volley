@@ -743,6 +743,13 @@ def vb_round_to_tr_group_aliases(r_name: str) -> List[str]:
             res.append(f"{grp_letter}. grup".lower())
     return res
 
+# Known source-entry mistakes explicitly reconciled by the operator.
+FORCED_CITY_MATCH_IDS = {
+    "yalova-20270105-024": "399651",
+    "kutahya-20261018-002": "408160",
+}
+
+
 def match_tvf_with_vb(
     tvf_match: Dict[str, Any], 
     vb_matches: List[Dict[str, Any]], 
@@ -836,20 +843,11 @@ def match_tvf_with_vb(
             best_score = total_score
             best_vb = vb
 
-    # Özel vaka: Yalova 399651 numaralı maçta (2027-01-05 20:00 Koru Akademi) deplasman takımı
-    # Volleybox'a sehven Yalova Voleybol olarak girilmişse dahi 2027-01-05 20:00 maçını bağla
-    # (Böylece 2027-02-02'deki 400387 no'lu maç sonraki rövanş maçına kalır)
-    if tvf_match.get("id") == "yalova-20270105-024":
+    # Preserve reconciled Yalova and Kütahya overrides even when team names differ.
+    forced_id = FORCED_CITY_MATCH_IDS.get(tvf_match.get("id"))
+    if forced_id:
         for vb in vb_matches:
-            if vb.get("match_id") == "399651" and (not used_vb_ids or "399651" not in used_vb_ids):
-                best_vb = vb
-                break
-
-    # Özel vaka: Kütahya 408160 numaralı maçta (2026-10-18 14:00 Tavşanlı B vs Kütahya Demirspor)
-    # Volleybox'a ev sahibi sehven Tavşanlı Belediyesi Spor Kulübü U18 (A) olarak girilmişse dahi bağla
-    if tvf_match.get("id") == "kutahya-20261018-002":
-        for vb in vb_matches:
-            if vb.get("match_id") == "408160" and (not used_vb_ids or "408160" not in used_vb_ids):
+            if vb.get("match_id") == forced_id and (not used_vb_ids or forced_id not in used_vb_ids):
                 best_vb = vb
                 break
 
@@ -911,6 +909,7 @@ def sync_fixtures_file(fixtures_path: Path, vb_tournaments: Dict[str, List[Dict[
     synced_count = 0
     total_count = len(matches)
     used_vb_ids = set()
+    candidate_pools = []
 
     for m in matches:
         cat = m.get("category", "")
@@ -954,22 +953,60 @@ def sync_fixtures_file(fixtures_path: Path, vb_tournaments: Dict[str, List[Dict[
         if not vb_m_list and grp:
             vb_m_list = vb_tournaments.get(normalize_tourn_key(grp, city)) or vb_tournaments.get(f"{grp}::{city}".lower())
 
-        if not vb_m_list:
-            old_vb = m.get("volleybox", {})
-            if old_vb.get("synced") and is_synced_vb_valid(m, old_vb, team_alias_map):
-                vb_d = str(old_vb.get("vb_date") or "")
-                vb_url = str(old_vb.get("url") or "")
-                # Eski sezona (2025/26) ait hatalı eşleşmeleri temizle
-                if vb_d.startswith("2025") or vb_d.startswith("2024") or "-2025-26-" in vb_url:
-                    m["volleybox"] = _empty_vb()
-                else:
-                    # Mevcut doğrulanmış 2026/27 eşleşmesini koru
-                    synced_count += 1
-            else:
-                m["volleybox"] = _empty_vb()
-            continue
+        candidate_pools.append(vb_m_list or [])
 
-        matched_vb = match_tvf_with_vb(m, vb_m_list, team_alias_map, used_vb_ids)
+    # Reserve exact-date matches across the whole file before considering reschedules.
+    # Otherwise an older reversed fixture can consume the ID of a later exact match.
+    assigned = {}
+    # Explicit operator reconciliations take precedence over the normal date pass.
+    for i, (m, pool) in enumerate(zip(matches, candidate_pools)):
+        forced_id = FORCED_CITY_MATCH_IDS.get(m.get("id"))
+        if forced_id and forced_id not in used_vb_ids:
+            forced = next((vb for vb in pool if vb.get("match_id") == forced_id), None)
+            if forced:
+                assigned[i] = forced
+                used_vb_ids.add(forced_id)
+    for i, (m, pool) in enumerate(zip(matches, candidate_pools)):
+        if i in assigned:
+            continue
+        date = m.get("date")
+        if date and date != "TBD":
+            exact = [vb for vb in pool if vb.get("date") == date]
+            matched = match_tvf_with_vb(m, exact, team_alias_map, used_vb_ids)
+            if matched:
+                assigned[i] = matched
+
+    # A partial feed must not steal a valid existing ID outside the returned data.
+    # Reserve retained IDs too, so each ID can belong to only one fixture.
+    feed_ids = {vb["match_id"] for pool in candidate_pools for vb in pool}
+    retained = set()
+    # If duplicate cached IDs already exist, favor the matching original date.
+    retention_order = sorted(range(len(matches)), key=lambda i: not (
+        matches[i].get("date") and
+        matches[i].get("date") == (matches[i].get("volleybox") or {}).get("vb_date")
+    ))
+    for i in retention_order:
+        m = matches[i]
+        if i in assigned:
+            continue
+        old_vb = m.get("volleybox") or {}
+        old_id = old_vb.get("match_id")
+        old_date = str(old_vb.get("vb_date") or "")
+        old_url = str(old_vb.get("url") or "")
+        if (old_id and old_id not in feed_ids and old_id not in used_vb_ids
+                and is_synced_vb_valid(m, old_vb, team_alias_map)
+                and not old_date.startswith(("2025", "2024"))
+                and "-2025-26-" not in old_url):
+            retained.add(i)
+            used_vb_ids.add(old_id)
+
+    for i, (m, pool) in enumerate(zip(matches, candidate_pools)):
+        if i in retained:
+            synced_count += 1
+            continue
+        matched_vb = assigned.get(i)
+        if not matched_vb:
+            matched_vb = match_tvf_with_vb(m, pool, team_alias_map, used_vb_ids)
         if matched_vb:
             discrepancy = check_discrepancy(m, matched_vb)
             m["volleybox"] = {
@@ -987,12 +1024,7 @@ def sync_fixtures_file(fixtures_path: Path, vb_tournaments: Dict[str, List[Dict[
             }
             synced_count += 1
         else:
-            old_vb = m.get("volleybox", {})
-            if old_vb.get("synced") and is_synced_vb_valid(m, old_vb, team_alias_map):
-                synced_count += 1
-            else:
-                m["volleybox"] = _empty_vb()
-
+            m["volleybox"] = _empty_vb()
 
     # Manuel düzeltmeleri (manual overrides) koru - scrape işlemi elle girilen skorları ezemez
     overrides_file = DATA_DIR / "manual-overrides.json"
