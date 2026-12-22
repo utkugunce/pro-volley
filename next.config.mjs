@@ -39,12 +39,21 @@ const securityHeaders = [
   },
 ];
 
+const isGitHubPages = process.env.GITHUB_PAGES === "1";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // Yedek barındırma (Docker/VPS) için: STANDALONE_BUILD=1 ile derlenince .next/standalone üretilir.
-  // Vercel derlemesi bu değişkeni görmediği için Vercel'deki davranış değişmez.
-  ...(process.env.STANDALONE_BUILD === "1" ? { output: "standalone" } : {}),
+  // GitHub Pages statik yayın için: GITHUB_PAGES=1 ile derlenince ./out üretilir.
+  ...(isGitHubPages
+    ? {
+        output: "export",
+        basePath: "/pro-volley",
+        trailingSlash: true,
+      }
+    : process.env.STANDALONE_BUILD === "1"
+      ? { output: "standalone" }
+      : {}),
   // Vercel Deployment Storage (Hobby 10 GB): data/ her fonksiyona kopyalandığı için her deploy
   // fonksiyon sayısı × ~8,5 MB yer kaplıyordu. Artık yalnızca çalışma anında fs ile okunan dosyalar,
   // yalnızca ihtiyaç duyan rotalara eklenir:
@@ -99,53 +108,57 @@ const nextConfig = {
       },
     ],
   },
-  async redirects() {
-    // Eski `?city=<il>` adresleri (ör. /fikstur?city=istanbul) yol tabanlı sayfalara (/fikstur/istanbul) yönlenir.
-    // Yalnızca ASCII slug değerleri yönlenir; diğer değerler (ör. `Tüm İller`, `all`) eskisi gibi tüm illeri gösteren ana sayfada kalır.
-    // Ana sekme sayfaları artık searchParams okumadığı için statik/ISR olarak CDN'den servis edilir.
-    const cityQuery = [{ type: "query", key: "city", value: "^(?<city>(?!all$)[A-Za-z0-9_-]+)$" }];
-    return [
-      { source: "/", has: cityQuery, destination: "/:city", permanent: false },
-      ...["fikstur", "puan-durumu", "sonuclar", "gunun-maclari", "grup-durumu"].map((tab) => ({
-        source: `/${tab}`,
-        has: cityQuery,
-        destination: `/${tab}/:city`,
-        permanent: false,
-      })),
-    ];
-  },
-  async rewrites() {
-    // Eski `/takim/<slug>?sehir=<il>` ve `?city=<il>` adresleri çalışmaya devam eder (URL değişmez);
-    // içerik, arama parametresi okumayan statik/ISR `/takim/<slug>/<il>` rotasından gelir.
-    return {
-      beforeFiles: ["sehir", "city"].map((key) => ({
-        source: "/takim/:slug",
-        has: [{ type: "query", key, value: "(?<cityParam>[^/]+)" }],
-        destination: "/takim/:slug/:cityParam",
-      })),
-    };
-  },
-  async headers() {
-    return [
-      {
-        source: "/sw.js",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: "no-cache, no-store, must-revalidate",
-          },
-          {
-            key: "Content-Type",
-            value: "application/javascript; charset=utf-8",
-          },
-        ],
-      },
-      {
-        source: "/:path*",
-        headers: securityHeaders,
-      },
-    ];
-  },
+  ...(isGitHubPages
+    ? {}
+    : {
+        async redirects() {
+          // Eski `?city=<il>` adresleri (ör. /fikstur?city=istanbul) yol tabanlı sayfalara (/fikstur/istanbul) yönlenir.
+          // Yalnızca ASCII slug değerleri yönlenir; diğer değerler (ör. `Tüm İller`, `all`) eskisi gibi tüm illeri gösteren ana sayfada kalır.
+          // Ana sekme sayfaları artık searchParams okumadığı için statik/ISR olarak CDN'den servis edilir.
+          const cityQuery = [{ type: "query", key: "city", value: "^(?<city>(?!all$)[A-Za-z0-9_-]+)$" }];
+          return [
+            { source: "/", has: cityQuery, destination: "/:city", permanent: false },
+            ...["fikstur", "puan-durumu", "sonuclar", "gunun-maclari", "grup-durumu"].map((tab) => ({
+              source: `/${tab}`,
+              has: cityQuery,
+              destination: `/${tab}/:city`,
+              permanent: false,
+            })),
+          ];
+        },
+        async rewrites() {
+          // Eski `/takim/<slug>?sehir=<il>` ve `?city=<il>` adresleri çalışmaya devam eder (URL değişmez);
+          // içerik, arama parametresi okumayan statik/ISR `/takim/<slug>/<il>` rotasından gelir.
+          return {
+            beforeFiles: ["sehir", "city"].map((key) => ({
+              source: "/takim/:slug",
+              has: [{ type: "query", key, value: "(?<cityParam>[^/]+)" }],
+              destination: "/takim/:slug/:cityParam",
+            })),
+          };
+        },
+        async headers() {
+          return [
+            {
+              source: "/sw.js",
+              headers: [
+                {
+                  key: "Cache-Control",
+                  value: "no-cache, no-store, must-revalidate",
+                },
+                {
+                  key: "Content-Type",
+                  value: "application/javascript; charset=utf-8",
+                },
+              ],
+            },
+            {
+              source: "/:path*",
+              headers: securityHeaders,
+            },
+          ];
+        },
+      }),
 };
 
 export default nextConfig;
