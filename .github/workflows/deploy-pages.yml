@@ -45,7 +45,6 @@ jobs:
         env:
           GITHUB_PAGES: "1"
         run: |
-          rm -rf src/app/api src/app/auth src/app/takvim src/app/takim src/app/karsilastir src/app/giris src/app/panel src/app/admin src/proxy.ts src/app/*/'[city]'
           npm run build
           touch out/.nojekyll
 
