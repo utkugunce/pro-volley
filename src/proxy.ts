@@ -1,6 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
-import { evaluateCityRoute } from "@/utils/cityRouteGuard";
 
 /**
  * İki bağımsız görev:
@@ -84,14 +83,6 @@ export async function proxy(request: NextRequest) {
     return new NextResponse("Erisim engellendi.", { status: 403 });
   }
 
-  const decision = evaluateCityRoute(pathname);
-  if (decision.blocked) return cityNotFound(request);
-  if (decision.redirectTo) {
-    const url = request.nextUrl.clone();
-    url.pathname = decision.redirectTo;
-    return NextResponse.redirect(url, 308);
-  }
-
   if (needsSessionRefresh(pathname)) return refreshPanelSession(request);
 
   return NextResponse.next();
@@ -99,29 +90,9 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // (2) Oturum yenileme — orijinal kapsam, değişmedi.
     "/panel/:path*",
     "/giris",
     "/api/panel/:path*",
     "/api/auth/:path*",
-
-    // (1) Şehir bekçisi — tek segmentli yollar (/[city]).
-    // Statik rotalar (/admin, /fikstur, ...) ve dosyalar (/icon.svg, /sw.js, ...)
-    // cityRouteGuard içinde atlanır; _next/* çok segmentli olduğu için hiç eşleşmez.
-    "/:cityCandidate",
-
-    // (1) /{sekme}/{il} ve /kulupler/{il}/{ilce}
-    "/fikstur/:tabCity",
-    "/grup-durumu/:tabCity",
-    "/gunun-maclari/:tabCity",
-    "/puan-durumu/:tabCity",
-    "/sonuclar/:tabCity",
-
-    // Eski /{il}/{sekme} adresleri -> 308 /{sekme}/{il}
-    "/:legacyCity/fikstur",
-    "/:legacyCity/grup-durumu",
-    "/:legacyCity/gunun-maclari",
-    "/:legacyCity/puan-durumu",
-    "/:legacyCity/sonuclar",
   ],
 };

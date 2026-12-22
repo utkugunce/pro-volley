@@ -4,7 +4,6 @@ import React, { useRef, useState, useEffect } from "react";
 import { MapPin, Globe, ChevronDown, Check, Search } from "lucide-react";
 import { CityInfo } from "@/types/fixture";
 import { trLower, trIncludes } from "@/utils/turkishLocale";
-import { isCityHidden } from "@/utils/hiddenCities";
 
 interface CityTabBarProps {
   currentCitySlug: string;
@@ -14,16 +13,9 @@ interface CityTabBarProps {
 }
 
 // Varsayılan olarak hızlı sekme olarak gösterilecek öncelikli iller
-const PRIMARY_CITIES = [
+const PRIMARY_CITIES: Array<{ slug: string; name: string; isAll?: boolean; ilid?: string }> = [
   { slug: "all", name: "Tüm İller", isAll: true },
-  { slug: "istanbul", name: "İstanbul", ilid: "34" },
-  { slug: "izmir", name: "İzmir", ilid: "35" },
-  { slug: "yalova", name: "Yalova", ilid: "77" },
-  { slug: "nigde", name: "Niğde", ilid: "51" },
-  { slug: "bursa", name: "Bursa", ilid: "16" },
-  { slug: "antalya", name: "Antalya", ilid: "07" },
-  { slug: "duzce", name: "Düzce", ilid: "81" },
-].filter((item) => !isCityHidden(item.slug));
+];
 
 export const CityTabBar: React.FC<CityTabBarProps> = ({
   currentCitySlug,
@@ -83,7 +75,7 @@ export const CityTabBar: React.FC<CityTabBarProps> = ({
 
   // Açılır menüdeki filtrelenmiş 81 il
   const filteredDropdownCities = cities
-    .filter((c) => !isCityHidden(c.slug) && !c.excluded)
+    .filter((c) => !c.excluded)
     .filter((c) => {
       const term = trLower(searchTerm).trim();
       return (

@@ -2,7 +2,6 @@ import fs from "fs";
 import path from "path";
 import { NextResponse } from "next/server";
 import { getActiveDataSource } from "@/utils/supabaseData";
-import { CITY_SLUGS } from "@/utils/citySlugs";
 
 interface DataSnapshot {
   file: string;
@@ -36,37 +35,30 @@ function readSnapshot(filePath: string, relativePath: string): DataSnapshot {
 
 export async function GET() {
   const root = path.join(process.cwd(), "data");
-  const citiesDir = path.join(root, "cities");
-  const snapshots: DataSnapshot[] = [
-    readSnapshot(path.join(root, "fixtures.json"), "data/fixtures.json"),
-    readSnapshot(path.join(root, "kadinlar_2_lig.json"), "data/kadinlar_2_lig.json"),
+  const leagueFiles = [
+    "sultanlar_ligi.json",
+    "kadinlar_1_lig.json",
+    "kadinlar_2_lig.json",
+    "efeler_ligi.json",
+    "erkekler_1_lig.json",
+    "erkekler_2_lig.json",
   ];
+  const snapshots = leagueFiles.map((file) =>
+    readSnapshot(path.join(root, file), `data/${file}`),
+  );
 
-  let cityFiles = 0;
-  let cityMatches = 0;
   let latestUpdatedAt: string | null = null;
-
-  if (fs.existsSync(citiesDir)) {
-    for (const file of fs.readdirSync(citiesDir).filter((name) => name.endsWith(".json"))) {
-      const snapshot = readSnapshot(path.join(citiesDir, file), `data/cities/${file}`);
-      if (snapshot.exists) {
-        cityFiles += 1;
-        cityMatches += snapshot.matches;
-        if (snapshot.updatedAt && (!latestUpdatedAt || snapshot.updatedAt > latestUpdatedAt)) {
-          latestUpdatedAt = snapshot.updatedAt;
-        }
+  let totalMatches = 0;
+  for (const snapshot of snapshots) {
+    if (snapshot.exists) {
+      totalMatches += snapshot.matches;
+      if (snapshot.updatedAt && (!latestUpdatedAt || snapshot.updatedAt > latestUpdatedAt)) {
+        latestUpdatedAt = snapshot.updatedAt;
       }
     }
   }
 
-  const primarySnapshots = snapshots.filter((snapshot) => snapshot.exists);
-  for (const snapshot of primarySnapshots) {
-    if (snapshot.updatedAt && (!latestUpdatedAt || snapshot.updatedAt > latestUpdatedAt)) {
-      latestUpdatedAt = snapshot.updatedAt;
-    }
-  }
-
-  const healthy = cityFiles > 0 && snapshots.every((snapshot) => snapshot.exists);
+  const healthy = snapshots.every((snapshot) => snapshot.exists);
   return NextResponse.json(
     {
       status: healthy ? "ok" : "degraded",
@@ -74,20 +66,10 @@ export async function GET() {
       dataSource: getActiveDataSource(),
       data: {
         latestUpdatedAt,
-        cityFiles,
-        activeCityFiles: cityFiles,
-        totalAllowedCities: CITY_SLUGS.length,
-        cityMatches,
-        snapshots,
-      },
-      integrations: {
-        githubActions: Boolean(process.env.GITHUB_REPOSITORY),
-        blobPersistence: Boolean(process.env.BLOB_READ_WRITE_TOKEN),
-        pushNotifications: Boolean(
-          process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY && process.env.VAPID_PRIVATE_KEY
-        ),
+        leagues: snapshots,
+        totalMatches,
       },
     },
-    { status: healthy ? 200 : 503, headers: { "Cache-Control": "no-store" } }
+    { status: healthy ? 200 : 503 },
   );
 }
