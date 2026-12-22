@@ -1,5 +1,7 @@
 import { MetadataRoute } from "next";
 
+export const dynamic = "force-static";
+
 /**
  * Yalnızca model eğitimi veya SEO veri satışı için tarayan botlar engellenir.
  * Arama motorları ve yapay zekâ arama botları (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot vb.) serbesttir.

@@ -7,6 +7,8 @@ import { parseScanTimestamp, readDataJson } from "@/utils/dataTimestamps";
 import { getDistrictSummaries } from "@/utils/districtClubs";
 import { getAllGuides } from "@/data/guides";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://altyapivoleybol.com.tr";
   // lastModified derleme zamanı değil, verinin gerçek güncellenme zamanıdır. Önceden her deploy'da
