@@ -252,7 +252,7 @@
         "has_score": true,
         "vb_date": "2026-10-10",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -260,7 +260,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-10",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -434,7 +434,7 @@
         "has_score": true,
         "vb_date": "2026-10-11",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -442,7 +442,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-11",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -479,7 +479,7 @@
         "has_score": true,
         "vb_date": "2026-10-17",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -487,7 +487,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-17",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -525,7 +525,7 @@
         "has_score": true,
         "vb_date": "2026-10-31",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -533,7 +533,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-31",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -570,7 +570,7 @@
         "has_score": true,
         "vb_date": "2026-10-31",
         "vb_time": "11:00",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -578,7 +578,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-31",
           "vb_time": "11:00",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -616,7 +616,7 @@
         "has_score": true,
         "vb_date": "2026-11-01",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -624,7 +624,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-01",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -698,11 +698,11 @@
         "url": "https://women.volleybox.net/tr/adrenalin-rekor-spor-kulubu-u18-av-mahmut-dusun-mtal-u18-c414749",
         "host_name": "Adrenalin Rekor Spor Kulübü U18",
         "guest_name": "Av. Mahmut Düşün MTAL U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-11-07",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -710,7 +710,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-07",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -739,11 +739,11 @@
         "url": "https://women.volleybox.net/tr/av-mahmut-dusun-mtal-u18-anadolugucu-spor-kulubu-u18-c414750",
         "host_name": "Av. Mahmut Düşün MTAL U18",
         "guest_name": "Anadolugücü Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-08",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -751,7 +751,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-08",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -780,8 +780,8 @@
         "url": "https://women.volleybox.net/tr/merinos-sk-u18-gaziantep-voleybol-gelisim-2023-spor-kulubu-u18-c414751",
         "host_name": "Merinos SK U18",
         "guest_name": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-08",
         "vb_time": "12:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -829,7 +829,7 @@
         "has_score": true,
         "vb_date": "2026-10-17",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -837,7 +837,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-17",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -919,7 +919,7 @@
         "has_score": true,
         "vb_date": "2026-10-18",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -927,7 +927,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-18",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -966,7 +966,7 @@
         "has_score": true,
         "vb_date": "2026-10-18",
         "vb_time": "11:00",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -974,7 +974,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-18",
           "vb_time": "11:00",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1012,7 +1012,7 @@
         "has_score": true,
         "vb_date": "2026-10-24",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1020,7 +1020,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-24",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1119,5 +1119,5 @@
     }
   ],
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-04T12:58:23.309856"
+  "volleybox_sync_updated_at": "2026-12-22T14:16:01.382108"
 }

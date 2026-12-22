@@ -1051,8 +1051,8 @@
         "url": "https://women.volleybox.net/tr/mugla-ss-voleybol-spor-kulubu-u18-mugla-sportif-akademi-spor-kulubu-u18-c411833",
         "host_name": "Muğla SS Voleybol Spor Kulübü U18",
         "guest_name": "Muğla Sportif Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-02",
         "vb_time": "18:00",
         "vb_hall": "Menteşe Spor Salonu",
@@ -1316,18 +1316,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "415755",
+        "url": "https://women.volleybox.net/tr/fethiye-voleybol-spor-kulubu-u16-fethiye-anka-spor-u16-c415755",
+        "host_name": "Fethiye Voleybol Spor Kulübü U16",
+        "guest_name": "Fethiye Anka Spor U16",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-10-31",
+        "vb_time": "17:30",
+        "vb_hall": "Fethiye Beşkaza Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-10-31",
+          "vb_time": "17:30",
+          "vb_hall": "Fethiye Beşkaza Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1400,18 +1407,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "415756",
+        "url": "https://women.volleybox.net/tr/muglaspor-u16-mugla-sportif-akademi-spor-kulubu-u16-c415756",
+        "host_name": "Muğlaspor U16",
+        "guest_name": "Muğla Sportif Akademi Spor Kulübü U16",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-10-31",
+        "vb_time": "13:00",
+        "vb_hall": "Menteşe Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-10-31",
+          "vb_time": "13:00",
+          "vb_hall": "Menteşe Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1486,7 +1500,7 @@
         "synced": true,
         "match_id": "415195",
         "url": "https://women.volleybox.net/tr/1907-marmaris-voleybol-spor-kulubu-u18-armutalan-az-2024-spor-kulubu-u16-c415195",
-        "host_name": "1907 Marmaris Voleybol Spor Kulübü U18",
+        "host_name": "1907 Marmaris Voleybol Spor Kulübü U16",
         "guest_name": "Armutalan AZ 2024 Spor Kulübü U16",
         "score": "0 - 3",
         "has_score": true,
@@ -1573,18 +1587,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "415757",
+        "url": "https://women.volleybox.net/tr/milas-all-star-akademi-spor-kulubu-u16-bodrum-htisasspor-u16-c415757",
+        "host_name": "Milas All Star Akademi Spor Kulübü U16",
+        "guest_name": "Bodrum İhtisasspor U16",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-01",
+        "vb_time": "12:30",
+        "vb_hall": "Milas Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-01",
+          "vb_time": "12:30",
+          "vb_hall": "Milas Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1655,7 +1676,7 @@
         "synced": true,
         "match_id": "415196",
         "url": "https://women.volleybox.net/tr/mugla-ss-voleybol-spor-kulubu-u18-mugla-buyuksehir-belediyesi-spor-kulubu-u16-c415196",
-        "host_name": "Muğla SS Voleybol Spor Kulübü U18",
+        "host_name": "Muğla SS Voleybol Spor Kulübü U16",
         "guest_name": "Muğla Büyükşehir Belediyesi Spor Kulübü U16",
         "score": "0 - 3",
         "has_score": true,
@@ -1900,6 +1921,6 @@
       }
     }
   ],
-  "volleybox_synced_matches": 29,
-  "volleybox_sync_updated_at": "2026-11-04T12:58:39.692489"
+  "volleybox_synced_matches": 32,
+  "volleybox_sync_updated_at": "2026-12-22T14:16:19.228759"
 }

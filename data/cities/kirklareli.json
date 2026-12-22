@@ -380,8 +380,8 @@
         "url": "https://women.volleybox.net/tr/luleburgaz-akm-koleji-sk-u18-krklareli-genclik-spor-kulubu-u18-c413328",
         "host_name": "Lüleburgaz Akım Koleji SK U18",
         "guest_name": "Kırklareli Gençlik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-11-12",
         "vb_time": "19:00",
         "vb_hall": "Lüleburgaz Spor Salonu",
@@ -824,18 +824,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415813",
+        "url": "https://women.volleybox.net/tr/luleburgaz-akm-koleji-sk-u16-krklareli-genclik-spor-kulubu-c-u16-c415813",
+        "host_name": "Lüleburgaz Akım Koleji SK U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - C U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-04",
+        "vb_time": "18:30",
+        "vb_hall": "Lüleburgaz Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-04",
+          "vb_time": "18:30",
+          "vb_hall": "Lüleburgaz Spor Salonu",
+          "details": null
         }
       }
     },
@@ -858,18 +865,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415814",
+        "url": "https://women.volleybox.net/tr/pnarhisar-genclik-spor-kulubu-u16-ulusder-spor-kulubu-u16-c415814",
+        "host_name": "Pınarhisar Gençlik Spor Kulübü U16",
+        "guest_name": "ULUSDER Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-05",
+        "vb_time": "18:30",
+        "vb_hall": "Pınarhisar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-05",
+          "vb_time": "18:30",
+          "vb_hall": "Pınarhisar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -960,18 +974,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415817",
+        "url": "https://women.volleybox.net/tr/vize-spor-kulubu-u16-luleburgaz-akm-koleji-sk-u16-c415817",
+        "host_name": "Vize Spor Kulübü U16",
+        "guest_name": "Lüleburgaz Akım Koleji SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-08",
+        "vb_time": "19:30",
+        "vb_hall": "Vize Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-08",
+          "vb_time": "19:30",
+          "vb_hall": "Vize Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1028,18 +1049,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415819",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-c-u16-krklareli-genclik-spor-kulubu-b-u16-c415819",
+        "host_name": "Kırklareli Gençlik Spor Kulübü - C U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-10",
+        "vb_time": "19:30",
+        "vb_hall": "Babaeski Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-10",
+          "vb_time": "19:30",
+          "vb_hall": "Babaeski Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1062,18 +1090,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415820",
+        "url": "https://women.volleybox.net/tr/luleburgaz-akm-koleji-sk-u16-krklareli-genclik-spor-kulubu-u16-c415820",
+        "host_name": "Lüleburgaz Akım Koleji SK U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-11",
+        "vb_time": "19:30",
+        "vb_hall": "Lüleburgaz Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-11",
+          "vb_time": "19:30",
+          "vb_hall": "Lüleburgaz Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1096,18 +1131,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415821",
+        "url": "https://women.volleybox.net/tr/pnarhisar-genclik-spor-kulubu-u16-krklareli-genclik-spor-kulubu-c-u16-c415821",
+        "host_name": "Pınarhisar Gençlik Spor Kulübü U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - C U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-12",
+        "vb_time": "19:30",
+        "vb_hall": "Pınarhisar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-12",
+          "vb_time": "19:30",
+          "vb_hall": "Pınarhisar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1130,18 +1172,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415822",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-b-u16-vize-spor-kulubu-u16-c415822",
+        "host_name": "Kırklareli Gençlik Spor Kulübü - B U16",
+        "guest_name": "Vize Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-13",
+        "vb_time": "14:00",
+        "vb_hall": "Kırklareli Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-13",
+          "vb_time": "14:00",
+          "vb_hall": "Kırklareli Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1266,18 +1315,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415826",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-c-u16-ulusder-spor-kulubu-u16-c415826",
+        "host_name": "Kırklareli Gençlik Spor Kulübü - C U16",
+        "guest_name": "ULUSDER Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-17",
+        "vb_time": "19:30",
+        "vb_hall": "Babaeski Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-17",
+          "vb_time": "19:30",
+          "vb_hall": "Babaeski Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1334,18 +1390,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415828",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-u16-krklareli-genclik-spor-kulubu-b-u16-c415828",
+        "host_name": "Kırklareli Gençlik Spor Kulübü U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-19",
+        "vb_time": "19:30",
+        "vb_hall": "Kırklareli Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-19",
+          "vb_time": "19:30",
+          "vb_hall": "Kırklareli Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1368,18 +1431,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415830",
+        "url": "https://women.volleybox.net/tr/vize-spor-kulubu-u16-pnarhisar-genclik-spor-kulubu-u16-c415830",
+        "host_name": "Vize Spor Kulübü U16",
+        "guest_name": "Pınarhisar Gençlik Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-20",
+        "vb_time": "14:00",
+        "vb_hall": "Vize Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-20",
+          "vb_time": "14:00",
+          "vb_hall": "Vize Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1470,18 +1540,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415833",
+        "url": "https://women.volleybox.net/tr/pnarhisar-genclik-spor-kulubu-u16-krklareli-genclik-spor-kulubu-u16-c415833",
+        "host_name": "Pınarhisar Gençlik Spor Kulübü U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-26",
+        "vb_time": "19:30",
+        "vb_hall": "Pınarhisar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-26",
+          "vb_time": "19:30",
+          "vb_hall": "Pınarhisar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1504,18 +1581,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415834",
+        "url": "https://women.volleybox.net/tr/ulusder-spor-kulubu-u16-vize-spor-kulubu-u16-c415834",
+        "host_name": "ULUSDER Spor Kulübü U16",
+        "guest_name": "Vize Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-02-27",
+        "vb_time": "13:00",
+        "vb_hall": "Lüleburgaz Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-27",
+          "vb_time": "13:00",
+          "vb_hall": "Lüleburgaz Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1572,18 +1656,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415836",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-u16-ulusder-spor-kulubu-u16-c415836",
+        "host_name": "Kırklareli Gençlik Spor Kulübü U16",
+        "guest_name": "ULUSDER Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-02",
+        "vb_time": "19:30",
+        "vb_hall": "Kırklareli Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-02",
+          "vb_time": "19:30",
+          "vb_hall": "Kırklareli Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1640,18 +1731,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415838",
+        "url": "https://women.volleybox.net/tr/luleburgaz-akm-koleji-sk-u16-krklareli-genclik-spor-kulubu-b-u16-c415838",
+        "host_name": "Lüleburgaz Akım Koleji SK U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-04",
+        "vb_time": "19:30",
+        "vb_hall": "Lüleburgaz Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-04",
+          "vb_time": "19:30",
+          "vb_hall": "Lüleburgaz Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1742,18 +1840,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415842",
+        "url": "https://women.volleybox.net/tr/pnarhisar-genclik-spor-kulubu-u16-luleburgaz-akm-koleji-sk-u16-c415842",
+        "host_name": "Pınarhisar Gençlik Spor Kulübü U16",
+        "guest_name": "Lüleburgaz Akım Koleji SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-15",
+        "vb_time": "18:30",
+        "vb_hall": "Pınarhisar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-15",
+          "vb_time": "18:30",
+          "vb_hall": "Pınarhisar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1776,18 +1881,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415843",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-c-u16-vize-spor-kulubu-u16-c415843",
+        "host_name": "Kırklareli Gençlik Spor Kulübü - C U16",
+        "guest_name": "Vize Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-16",
+        "vb_time": "18:30",
+        "vb_hall": "Babaeski Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-16",
+          "vb_time": "18:30",
+          "vb_hall": "Babaeski Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1946,18 +2058,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415848",
+        "url": "https://women.volleybox.net/tr/luleburgaz-akm-koleji-sk-u16-ulusder-spor-kulubu-u16-c415848",
+        "host_name": "Lüleburgaz Akım Koleji SK U16",
+        "guest_name": "ULUSDER Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-23",
+        "vb_time": "18:30",
+        "vb_hall": "Lüleburgaz Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-23",
+          "vb_time": "18:30",
+          "vb_hall": "Lüleburgaz Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1980,18 +2099,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415849",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-b-u16-pnarhisar-genclik-spor-kulubu-u16-c415849",
+        "host_name": "Kırklareli Gençlik Spor Kulübü - B U16",
+        "guest_name": "Pınarhisar Gençlik Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-24",
+        "vb_time": "19:00",
+        "vb_hall": "Babaeski Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-24",
+          "vb_time": "19:00",
+          "vb_hall": "Babaeski Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2048,18 +2174,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415851",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-u16-krklareli-genclik-spor-kulubu-c-u16-c415851",
+        "host_name": "Kırklareli Gençlik Spor Kulübü U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - C U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-26",
+        "vb_time": "19:00",
+        "vb_hall": "Kırklareli Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-26",
+          "vb_time": "19:00",
+          "vb_hall": "Kırklareli Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2082,18 +2215,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415852",
+        "url": "https://women.volleybox.net/tr/ulusder-spor-kulubu-u16-krklareli-genclik-spor-kulubu-b-u16-c415852",
+        "host_name": "ULUSDER Spor Kulübü U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-27",
+        "vb_time": "13:00",
+        "vb_hall": "Lüleburgaz Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-27",
+          "vb_time": "13:00",
+          "vb_hall": "Lüleburgaz Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2218,22 +2358,29 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "415857",
+        "url": "https://women.volleybox.net/tr/vize-spor-kulubu-u16-krklareli-genclik-spor-kulubu-u16-c415857",
+        "host_name": "Vize Spor Kulübü U16",
+        "guest_name": "Kırklareli Gençlik Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-03-31",
+        "vb_time": "19:00",
+        "vb_hall": "Vize Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-03-31",
+          "vb_time": "19:00",
+          "vb_hall": "Vize Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "volleybox_synced_matches": 1,
-  "volleybox_sync_updated_at": "2026-11-04T12:58:31.471966"
+  "volleybox_synced_matches": 22,
+  "volleybox_sync_updated_at": "2026-12-22T14:16:08.550556"
 }

@@ -215,11 +215,11 @@
         "url": "https://women.volleybox.net/tr/karadeniz-eregli-voleybol-spor-kulubu-b-u18-kyal-spor-kulubu-u18-c413307",
         "host_name": "Karadeniz Ereğli Voleybol Spor Kulübü - B U18",
         "guest_name": "KYAL Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-07",
         "vb_time": "14:00",
-        "vb_hall": "Ereğli Atatürk Spor Salonu",
+        "vb_hall": "Ereğli Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -227,7 +227,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-07",
           "vb_time": "14:00",
-          "vb_hall": "Ereğli Atatürk Spor Salonu",
+          "vb_hall": "Ereğli Spor Salonu",
           "details": null
         }
       }
@@ -256,8 +256,8 @@
         "url": "https://women.volleybox.net/tr/mec-spor-kulubu-u18-zonguldak-as-spor-kulubu-u18-c413308",
         "host_name": "MEC Spor Kulübü U18",
         "guest_name": "Zonguldak As Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-11-07",
         "vb_time": "14:00",
         "vb_hall": "Kozlu Spor Salonu",
@@ -275,5 +275,5 @@
     }
   ],
   "volleybox_synced_matches": 2,
-  "volleybox_sync_updated_at": "2026-11-04T12:58:42.617212"
+  "volleybox_sync_updated_at": "2026-12-22T14:16:23.619569"
 }

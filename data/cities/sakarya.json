@@ -341,8 +341,8 @@
         "url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-u18-sarachane-54-spor-kulubu-u18-c414625",
         "host_name": "Serdivan Belediyesi Spor Kulübü U18",
         "guest_name": "Saraçhane 54 Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-05",
         "vb_time": "20:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -424,18 +424,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "420266",
+        "url": "https://women.volleybox.net/tr/sapanca-ayyldz-spor-kulubu-u18-sakarya-voleybol-sk-u18-c420266",
+        "host_name": "Sapanca Ayyıldız Spor Kulübü U18",
+        "guest_name": "Sakarya Voleybol SK U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-11",
+        "vb_time": "20:30",
+        "vb_hall": "Sapanca Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-11",
+          "vb_time": "20:30",
+          "vb_hall": "Sapanca Spor Salonu",
+          "details": null
         }
       }
     },
@@ -735,8 +742,8 @@
         "url": "https://women.volleybox.net/tr/erenler-anadolu-voleybol-spor-kulubu-u18-sapanca-ayyldz-spor-kulubu-u18-c414627",
         "host_name": "Erenler Anadolu Voleybol Spor Kulübü U18",
         "guest_name": "Sapanca Ayyıldız Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-05",
         "vb_time": "18:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -753,6 +760,6 @@
       }
     }
   ],
-  "volleybox_synced_matches": 13,
-  "volleybox_sync_updated_at": "2026-11-04T12:58:39.776208"
+  "volleybox_synced_matches": 14,
+  "volleybox_sync_updated_at": "2026-12-22T14:16:19.507059"
 }

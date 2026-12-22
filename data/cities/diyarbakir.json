@@ -222,7 +222,7 @@
         "has_score": true,
         "vb_date": "2026-10-24",
         "vb_time": "14:00",
-        "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+        "vb_hall": "Şehitlik Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -230,7 +230,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-24",
           "vb_time": "14:00",
-          "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+          "vb_hall": "Şehitlik Spor Salonu",
           "details": null
         }
       }
@@ -267,7 +267,7 @@
         "has_score": true,
         "vb_date": "2026-10-25",
         "vb_time": "17:00",
-        "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+        "vb_hall": "Şehitlik Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -275,7 +275,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-25",
           "vb_time": "17:00",
-          "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+          "vb_hall": "Şehitlik Spor Salonu",
           "details": null
         }
       }
@@ -313,7 +313,7 @@
         "has_score": true,
         "vb_date": "2026-10-28",
         "vb_time": "15:00",
-        "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+        "vb_hall": "Şehitlik Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -321,7 +321,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-28",
           "vb_time": "15:00",
-          "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+          "vb_hall": "Şehitlik Spor Salonu",
           "details": null
         }
       }
@@ -358,7 +358,7 @@
         "has_score": true,
         "vb_date": "2026-10-28",
         "vb_time": "17:00",
-        "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+        "vb_hall": "Şehitlik Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -366,7 +366,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-28",
           "vb_time": "17:00",
-          "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+          "vb_hall": "Şehitlik Spor Salonu",
           "details": null
         }
       }
@@ -405,7 +405,7 @@
         "has_score": true,
         "vb_date": "2026-10-29",
         "vb_time": "12:00",
-        "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+        "vb_hall": "Şehitlik Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -413,7 +413,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-29",
           "vb_time": "12:00",
-          "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+          "vb_hall": "Şehitlik Spor Salonu",
           "details": null
         }
       }
@@ -450,7 +450,7 @@
         "has_score": true,
         "vb_date": "2026-10-29",
         "vb_time": "14:00",
-        "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+        "vb_hall": "Şehitlik Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -458,7 +458,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-29",
           "vb_time": "14:00",
-          "vb_hall": "Şehitlik Çok Amaçlı Spor Salonu",
+          "vb_hall": "Şehitlik Spor Salonu",
           "details": null
         }
       }
@@ -617,18 +617,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "415717",
+        "url": "https://women.volleybox.net/tr/diyarbakr-genclik-spor-kulubu-u18-diyarbakr-buyuksehir-belediyespor-u18-c415717",
+        "host_name": "Diyarbakır Gençlik Spor Kulübü U18",
+        "guest_name": "Diyarbakır Büyükşehir Belediyespor U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-04",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-04",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -685,18 +692,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "415719",
+        "url": "https://women.volleybox.net/tr/diyarbakr-buyuksehir-belediyespor-u18-megaron-nsaat-diyarbakr-spor-kulubu-u18-c415719",
+        "host_name": "Diyarbakır Büyükşehir Belediyespor U18",
+        "guest_name": "Megaron İnşaat Diyarbakır Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-05",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-05",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -735,6 +749,6 @@
       }
     }
   ],
-  "volleybox_synced_matches": 11,
-  "volleybox_sync_updated_at": "2026-11-04T12:58:22.403228"
+  "volleybox_synced_matches": 13,
+  "volleybox_sync_updated_at": "2026-12-22T14:16:00.190617"
 }
