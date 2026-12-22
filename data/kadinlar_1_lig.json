@@ -3,7 +3,7 @@
     "lig_adi": "Arabica Coffee House Kadınlar Voleybol 1. Ligi",
     "sezon": "2026-2027",
     "kategori": "Kadınlar 1. Ligi",
-    "guncellenme_zamani": "2026-12-21T12:49:22.957779",
+    "guncellenme_zamani": "2026-12-22T13:37:23.066582",
     "toplam_grup_sayisi": 2,
     "toplam_takim_sayisi": 28,
     "toplam_mac_sayisi": 208,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210/matches"
     },
     "volleybox_synced_matches": 208,
-    "volleybox_sync_updated_at": "2026-12-21T12:51:29.619967"
+    "volleybox_sync_updated_at": "2026-12-22T13:39:25.737806"
   },
   "gruplar": [
     {
@@ -5410,8 +5410,8 @@
           "grup_adi": "A Grubu",
           "hafta": 15,
           "devre": 2,
-          "tarih": "10.01.2027",
-          "gun": "PAZAR",
+          "tarih": "09.01.2027",
+          "gun": "CUMARTESİ",
           "saat": "15:00",
           "sehir": "DENİZLİ",
           "salon": "PAMUKKALE ÜNİVERSİTESİ ARENA SPOR SALONU",
@@ -5443,14 +5443,14 @@
             "vb_time": "15:00",
             "vb_hall": "Pamukkale Üniversitesi Arena Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
+              "has_diff": true,
+              "date_diff": true,
               "time_diff": false,
               "hall_diff": false,
               "vb_date": "2027-01-10",
               "vb_time": "15:00",
               "vb_hall": "Pamukkale Üniversitesi Arena Spor Salonu",
-              "details": null
+              "details": "Tarih Değişti (TVF: 2027-01-09 / VB: 2027-01-10)"
             }
           }
         },
@@ -16410,8 +16410,8 @@
       "grup_adi": "A Grubu",
       "hafta": 15,
       "devre": 2,
-      "tarih": "10.01.2027",
-      "gun": "PAZAR",
+      "tarih": "09.01.2027",
+      "gun": "CUMARTESİ",
       "saat": "15:00",
       "sehir": "DENİZLİ",
       "salon": "PAMUKKALE ÜNİVERSİTESİ ARENA SPOR SALONU",
@@ -16443,14 +16443,14 @@
         "vb_time": "15:00",
         "vb_hall": "Pamukkale Üniversitesi Arena Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-10",
           "vb_time": "15:00",
           "vb_hall": "Pamukkale Üniversitesi Arena Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-09 / VB: 2027-01-10)"
         }
       }
     },

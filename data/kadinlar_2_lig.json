@@ -3,7 +3,7 @@
     "lig_adi": "Uzman Posta Kadınlar Voleybol 2. Ligi",
     "sezon": "2026-2027",
     "kategori": "Büyük Kadınlar",
-    "guncellenme_zamani": "2026-12-21T18:25:12.028877",
+    "guncellenme_zamani": "2026-12-22T13:39:36.283893",
     "toplam_grup_sayisi": 16,
     "toplam_takim_sayisi": 162,
     "toplam_mac_sayisi": 1239,
@@ -16,7 +16,7 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047/matches"
     },
     "volleybox_synced_matches": 1239,
-    "volleybox_sync_updated_at": "2026-12-21T18:25:12.029194"
+    "volleybox_sync_updated_at": "2026-12-22T13:46:35.218470"
   },
   "gruplar": [
     {
@@ -3254,7 +3254,7 @@
           "devre": 2,
           "tarih": "27.12.2026",
           "gun": "PAZAR",
-          "saat": "19:00",
+          "saat": "15:00",
           "sehir": "İSTANBUL",
           "salon": "HASAN DOĞAN SPOR KOMPLEKSİ",
           "takim_a": "BAHÇELİEVLER BLD. SPOR",
@@ -3285,14 +3285,14 @@
             "vb_time": "19:00",
             "vb_hall": "Hasan Doğan Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2026-12-27",
               "vb_time": "19:00",
               "vb_hall": "Hasan Doğan Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 15:00 / VB: 19:00)"
             }
           }
         },
@@ -3489,14 +3489,14 @@
             "vb_time": "20:00",
             "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": false,
+              "hall_diff": true,
               "vb_date": "2027-01-03",
               "vb_time": "20:00",
               "vb_hall": "Beylikdüzü Spor Kompleksi",
-              "details": null
+              "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
             }
           }
         },
@@ -3693,14 +3693,14 @@
             "vb_time": "20:00",
             "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": false,
+              "hall_diff": true,
               "vb_date": "2027-01-10",
               "vb_time": "20:00",
               "vb_hall": "Beylikdüzü Spor Kompleksi",
-              "details": null
+              "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
             }
           }
         },
@@ -7431,14 +7431,14 @@
             "vb_time": "16:00",
             "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": false,
+              "hall_diff": true,
               "vb_date": "2027-01-03",
               "vb_time": "16:00",
               "vb_hall": "Beylikdüzü Spor Kompleksi",
-              "details": null
+              "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
             }
           }
         },
@@ -7482,14 +7482,14 @@
             "vb_time": "18:00",
             "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": false,
+              "hall_diff": true,
               "vb_date": "2027-01-03",
               "vb_time": "18:00",
               "vb_hall": "Beylikdüzü Spor Kompleksi",
-              "details": null
+              "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
             }
           }
         },
@@ -7839,14 +7839,14 @@
             "vb_time": "16:00",
             "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": false,
+              "hall_diff": true,
               "vb_date": "2027-01-17",
               "vb_time": "16:00",
               "vb_hall": "Beylikdüzü Spor Kompleksi",
-              "details": null
+              "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
             }
           }
         },
@@ -7890,14 +7890,14 @@
             "vb_time": "18:30",
             "vb_hall": "Beylikdüzü Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
               "time_diff": false,
-              "hall_diff": false,
+              "hall_diff": true,
               "vb_date": "2027-01-17",
               "vb_time": "18:30",
               "vb_hall": "Beylikdüzü Spor Kompleksi",
-              "details": null
+              "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
             }
           }
         },
@@ -49796,6 +49796,57 @@
           }
         },
         {
+          "id": "2lig_g12_m69_2859_2913",
+          "mac_no": "69",
+          "grup_no": 12,
+          "grup_adi": "Grup 12",
+          "hafta": 14,
+          "devre": 2,
+          "tarih": "08.01.2027",
+          "gun": "CUMA",
+          "saat": "18:00",
+          "sehir": "ANKARA",
+          "salon": "TVF SELİM SIRRI TARCAN ZEREN VOLEYBOL SALONU",
+          "takim_a": "İLBANK",
+          "takim_b": "MEDİA FİRST TEK METAL SPORTİF",
+          "takim_a_id": "2859",
+          "takim_b_id": "2913",
+          "takim_a_logo": "/logos/lbank-iii-t40631.png",
+          "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+          "set_a": "",
+          "set_b": "",
+          "skor": "- : -",
+          "set_sonuclari": "",
+          "durum": "OYNANACAK",
+          "mac_durumu_kod": "O",
+          "takim_a_volleybox_url": "https://women.volleybox.net/tr/lbank-iii-t40631",
+          "takim_a_volleybox_name": "İlbank III",
+          "takim_b_volleybox_url": "https://women.volleybox.net/tr/als-voleybol-t19501",
+          "takim_b_volleybox_name": "Media First TMS Voleybol Spor Kulübü",
+          "volleybox": {
+            "synced": true,
+            "match_id": "428829",
+            "url": "https://women.volleybox.net/tr/lbank-iii-tms-voleybol-spor-kulubu-c428829",
+            "host_name": "İlbank III",
+            "guest_name": "Media First TMS Voleybol Spor Kulübü",
+            "score": null,
+            "has_score": false,
+            "vb_date": "2027-01-10",
+            "vb_time": "10:00",
+            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+            "discrepancy": {
+              "has_diff": true,
+              "date_diff": true,
+              "time_diff": true,
+              "hall_diff": false,
+              "vb_date": "2027-01-10",
+              "vb_time": "10:00",
+              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+              "details": "Tarih Değişti (TVF: 2027-01-08 / VB: 2027-01-10) | Saat Değişti (TVF: 18:00 / VB: 10:00)"
+            }
+          }
+        },
+        {
           "id": "2lig_g12_m67_2840_2912",
           "mac_no": "67",
           "grup_no": 12,
@@ -49994,57 +50045,6 @@
               "hall_diff": false,
               "vb_date": "2027-01-09",
               "vb_time": "16:00",
-              "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
-              "details": null
-            }
-          }
-        },
-        {
-          "id": "2lig_g12_m69_2859_2913",
-          "mac_no": "69",
-          "grup_no": 12,
-          "grup_adi": "Grup 12",
-          "hafta": 14,
-          "devre": 2,
-          "tarih": "10.01.2027",
-          "gun": "PAZAR",
-          "saat": "10:00",
-          "sehir": "ANKARA",
-          "salon": "TVF SELİM SIRRI TARCAN ZEREN VOLEYBOL SALONU",
-          "takim_a": "İLBANK",
-          "takim_b": "MEDİA FİRST TEK METAL SPORTİF",
-          "takim_a_id": "2859",
-          "takim_b_id": "2913",
-          "takim_a_logo": "/logos/lbank-iii-t40631.png",
-          "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-          "set_a": "",
-          "set_b": "",
-          "skor": "- : -",
-          "set_sonuclari": "",
-          "durum": "OYNANACAK",
-          "mac_durumu_kod": "O",
-          "takim_a_volleybox_url": "https://women.volleybox.net/tr/lbank-iii-t40631",
-          "takim_a_volleybox_name": "İlbank III",
-          "takim_b_volleybox_url": "https://women.volleybox.net/tr/als-voleybol-t19501",
-          "takim_b_volleybox_name": "Media First TMS Voleybol Spor Kulübü",
-          "volleybox": {
-            "synced": true,
-            "match_id": "428829",
-            "url": "https://women.volleybox.net/tr/lbank-iii-tms-voleybol-spor-kulubu-c428829",
-            "host_name": "İlbank III",
-            "guest_name": "Media First TMS Voleybol Spor Kulübü",
-            "score": null,
-            "has_score": false,
-            "vb_date": "2027-01-10",
-            "vb_time": "10:00",
-            "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
-            "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
-              "time_diff": false,
-              "hall_diff": false,
-              "vb_date": "2027-01-10",
-              "vb_time": "10:00",
               "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
               "details": null
             }
@@ -57229,7 +57229,7 @@
           "devre": 2,
           "tarih": "26.12.2026",
           "gun": "CUMARTESİ",
-          "saat": "13:00",
+          "saat": "17:00",
           "sehir": "SAMSUN",
           "salon": "MUSTAFA DAĞISTANLI SPOR SALONU",
           "takim_a": "KONELSİS ENERJİ SAMSUNSPOR",
@@ -57260,14 +57260,14 @@
             "vb_time": "13:00",
             "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2026-12-26",
               "vb_time": "13:00",
               "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 17:00 / VB: 13:00)"
             }
           }
         },
@@ -57739,7 +57739,7 @@
           "devre": 2,
           "tarih": "09.01.2027",
           "gun": "CUMARTESİ",
-          "saat": "13:00",
+          "saat": "17:00",
           "sehir": "SAMSUN",
           "salon": "MUSTAFA DAĞISTANLI SPOR SALONU",
           "takim_a": "KONELSİS ENERJİ SAMSUNSPOR",
@@ -57770,14 +57770,14 @@
             "vb_time": "13:00",
             "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2027-01-09",
               "vb_time": "13:00",
               "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 17:00 / VB: 13:00)"
             }
           }
         },
@@ -63753,14 +63753,14 @@
             "vb_time": "15:00",
             "vb_hall": "Gevher Nesibe Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
-              "time_diff": false,
+              "has_diff": true,
+              "date_diff": true,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2027-01-09",
               "vb_time": "15:00",
               "vb_hall": "Gevher Nesibe Spor Salonu",
-              "details": null
+              "details": "Tarih Değişti (TVF: 2026-12-27 / VB: 2027-01-09) | Saat Değişti (TVF: 13:00 / VB: 15:00)"
             }
           }
         },
@@ -66598,14 +66598,14 @@
             "vb_time": "12:00",
             "vb_hall": "Muş Yeni Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2026-12-23",
               "vb_time": "12:00",
               "vb_hall": "Muş Yeni Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 14:30 / VB: 12:00)"
             }
           }
         },
@@ -115970,14 +115970,14 @@
         "vb_time": "12:00",
         "vb_hall": "Muş Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-23",
           "vb_time": "12:00",
           "vb_hall": "Muş Yeni Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:30 / VB: 12:00)"
         }
       }
     },
@@ -116385,57 +116385,6 @@
           "vb_date": "2026-12-26",
           "vb_time": "13:00",
           "vb_hall": "Mersinli Ahmet Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "2lig_g14_m60_2877_2857",
-      "mac_no": "60",
-      "grup_no": 14,
-      "grup_adi": "Grup 14",
-      "hafta": 12,
-      "devre": 2,
-      "tarih": "26.12.2026",
-      "gun": "CUMARTESİ",
-      "saat": "13:00",
-      "sehir": "SAMSUN",
-      "salon": "MUSTAFA DAĞISTANLI SPOR SALONU",
-      "takim_a": "KONELSİS ENERJİ SAMSUNSPOR",
-      "takim_b": "HOPA BELEDİYE",
-      "takim_a_id": "2877",
-      "takim_b_id": "2857",
-      "takim_a_logo": "/logos/samsunspor-t31533.png",
-      "takim_b_logo": "/logos/hopa-belediyespor-t53689.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://women.volleybox.net/tr/samsunspor-t31533",
-      "takim_a_volleybox_name": "Konelsis Enerji Samsunspor",
-      "takim_b_volleybox_url": "https://women.volleybox.net/tr/hopa-belediyespor-t53689",
-      "takim_b_volleybox_name": "Hopa Belediyespor",
-      "volleybox": {
-        "synced": true,
-        "match_id": "419681",
-        "url": "https://women.volleybox.net/tr/samsunspor-hopa-belediyespor-c419681",
-        "host_name": "Konelsis Enerji Samsunspor",
-        "guest_name": "Hopa Belediyespor",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-26",
-        "vb_time": "13:00",
-        "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-26",
-          "vb_time": "13:00",
-          "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
           "details": null
         }
       }
@@ -116998,6 +116947,57 @@
           "vb_time": "17:00",
           "vb_hall": "Başakşehir Spor Kompleksi",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "2lig_g14_m60_2877_2857",
+      "mac_no": "60",
+      "grup_no": 14,
+      "grup_adi": "Grup 14",
+      "hafta": 12,
+      "devre": 2,
+      "tarih": "26.12.2026",
+      "gun": "CUMARTESİ",
+      "saat": "17:00",
+      "sehir": "SAMSUN",
+      "salon": "MUSTAFA DAĞISTANLI SPOR SALONU",
+      "takim_a": "KONELSİS ENERJİ SAMSUNSPOR",
+      "takim_b": "HOPA BELEDİYE",
+      "takim_a_id": "2877",
+      "takim_b_id": "2857",
+      "takim_a_logo": "/logos/samsunspor-t31533.png",
+      "takim_b_logo": "/logos/hopa-belediyespor-t53689.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/tr/samsunspor-t31533",
+      "takim_a_volleybox_name": "Konelsis Enerji Samsunspor",
+      "takim_b_volleybox_url": "https://women.volleybox.net/tr/hopa-belediyespor-t53689",
+      "takim_b_volleybox_name": "Hopa Belediyespor",
+      "volleybox": {
+        "synced": true,
+        "match_id": "419681",
+        "url": "https://women.volleybox.net/tr/samsunspor-hopa-belediyespor-c419681",
+        "host_name": "Konelsis Enerji Samsunspor",
+        "guest_name": "Hopa Belediyespor",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "13:00",
+        "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "13:00",
+          "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
+          "details": "Saat Değişti (TVF: 17:00 / VB: 13:00)"
         }
       }
     },
@@ -118112,14 +118112,14 @@
         "vb_time": "15:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-09",
           "vb_time": "15:00",
           "vb_hall": "Gevher Nesibe Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-27 / VB: 2027-01-09) | Saat Değişti (TVF: 13:00 / VB: 15:00)"
         }
       }
     },
@@ -118783,6 +118783,57 @@
           "vb_time": "14:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "2lig_g1_m59_2792_2928",
+      "mac_no": "59",
+      "grup_no": 1,
+      "grup_adi": "Grup 1",
+      "hafta": 12,
+      "devre": 2,
+      "tarih": "27.12.2026",
+      "gun": "PAZAR",
+      "saat": "15:00",
+      "sehir": "İSTANBUL",
+      "salon": "HASAN DOĞAN SPOR KOMPLEKSİ",
+      "takim_a": "BAHÇELİEVLER BLD. SPOR",
+      "takim_b": "YEŞİLYURT",
+      "takim_a_id": "2792",
+      "takim_b_id": "2928",
+      "takim_a_logo": "/logos/bahcelievler-belediyespor-ll-t20984.png",
+      "takim_b_logo": "/logos/yesilyurt-ii-t39639.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-t20984",
+      "takim_a_volleybox_name": "Bahçelievler Belediyespor ll",
+      "takim_b_volleybox_url": "https://women.volleybox.net/tr/yesilyurt-ii-t39639",
+      "takim_b_volleybox_name": "Yeşilyurt Spor Kulübü II",
+      "volleybox": {
+        "synced": true,
+        "match_id": "419523",
+        "url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-yesilyurt-spor-kulubu-ii-c419523",
+        "host_name": "Bahçelievler Belediyespor ll",
+        "guest_name": "Yeşilyurt Spor Kulübü II",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-27",
+        "vb_time": "19:00",
+        "vb_hall": "Hasan Doğan Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "19:00",
+          "vb_hall": "Hasan Doğan Spor Salonu",
+          "details": "Saat Değişti (TVF: 15:00 / VB: 19:00)"
         }
       }
     },
@@ -119496,57 +119547,6 @@
           "vb_date": "2026-12-27",
           "vb_time": "19:00",
           "vb_hall": "Mimar Sinan Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "2lig_g1_m59_2792_2928",
-      "mac_no": "59",
-      "grup_no": 1,
-      "grup_adi": "Grup 1",
-      "hafta": 12,
-      "devre": 2,
-      "tarih": "27.12.2026",
-      "gun": "PAZAR",
-      "saat": "19:00",
-      "sehir": "İSTANBUL",
-      "salon": "HASAN DOĞAN SPOR KOMPLEKSİ",
-      "takim_a": "BAHÇELİEVLER BLD. SPOR",
-      "takim_b": "YEŞİLYURT",
-      "takim_a_id": "2792",
-      "takim_b_id": "2928",
-      "takim_a_logo": "/logos/bahcelievler-belediyespor-ll-t20984.png",
-      "takim_b_logo": "/logos/yesilyurt-ii-t39639.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-t20984",
-      "takim_a_volleybox_name": "Bahçelievler Belediyespor ll",
-      "takim_b_volleybox_url": "https://women.volleybox.net/tr/yesilyurt-ii-t39639",
-      "takim_b_volleybox_name": "Yeşilyurt Spor Kulübü II",
-      "volleybox": {
-        "synced": true,
-        "match_id": "419523",
-        "url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-yesilyurt-spor-kulubu-ii-c419523",
-        "host_name": "Bahçelievler Belediyespor ll",
-        "guest_name": "Yeşilyurt Spor Kulübü II",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "19:00",
-        "vb_hall": "Hasan Doğan Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "19:00",
-          "vb_hall": "Hasan Doğan Spor Salonu",
           "details": null
         }
       }
@@ -122192,14 +122192,14 @@
         "vb_time": "16:00",
         "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-03",
           "vb_time": "16:00",
           "vb_hall": "Beylikdüzü Spor Kompleksi",
-          "details": null
+          "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
         }
       }
     },
@@ -123110,14 +123110,14 @@
         "vb_time": "18:00",
         "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-03",
           "vb_time": "18:00",
           "vb_hall": "Beylikdüzü Spor Kompleksi",
-          "details": null
+          "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
         }
       }
     },
@@ -123467,14 +123467,14 @@
         "vb_time": "20:00",
         "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-03",
           "vb_time": "20:00",
           "vb_hall": "Beylikdüzü Spor Kompleksi",
-          "details": null
+          "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
         }
       }
     },
@@ -123628,6 +123628,57 @@
           "vb_time": "18:00",
           "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "2lig_g12_m69_2859_2913",
+      "mac_no": "69",
+      "grup_no": 12,
+      "grup_adi": "Grup 12",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "08.01.2027",
+      "gun": "CUMA",
+      "saat": "18:00",
+      "sehir": "ANKARA",
+      "salon": "TVF SELİM SIRRI TARCAN ZEREN VOLEYBOL SALONU",
+      "takim_a": "İLBANK",
+      "takim_b": "MEDİA FİRST TEK METAL SPORTİF",
+      "takim_a_id": "2859",
+      "takim_b_id": "2913",
+      "takim_a_logo": "/logos/lbank-iii-t40631.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/tr/lbank-iii-t40631",
+      "takim_a_volleybox_name": "İlbank III",
+      "takim_b_volleybox_url": "https://women.volleybox.net/tr/als-voleybol-t19501",
+      "takim_b_volleybox_name": "Media First TMS Voleybol Spor Kulübü",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428829",
+        "url": "https://women.volleybox.net/tr/lbank-iii-tms-voleybol-spor-kulubu-c428829",
+        "host_name": "İlbank III",
+        "guest_name": "Media First TMS Voleybol Spor Kulübü",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "10:00",
+        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "10:00",
+          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-08 / VB: 2027-01-10) | Saat Değişti (TVF: 18:00 / VB: 10:00)"
         }
       }
     },
@@ -124035,57 +124086,6 @@
           "vb_date": "2027-01-09",
           "vb_time": "13:00",
           "vb_hall": "Mersinli Ahmet Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "2lig_g14_m69_2877_2773",
-      "mac_no": "69",
-      "grup_no": 14,
-      "grup_adi": "Grup 14",
-      "hafta": 14,
-      "devre": 2,
-      "tarih": "09.01.2027",
-      "gun": "CUMARTESİ",
-      "saat": "13:00",
-      "sehir": "SAMSUN",
-      "salon": "MUSTAFA DAĞISTANLI SPOR SALONU",
-      "takim_a": "KONELSİS ENERJİ SAMSUNSPOR",
-      "takim_b": "AKÇA GRUP OSMANCIK BLD.",
-      "takim_a_id": "2877",
-      "takim_b_id": "2773",
-      "takim_a_logo": "/logos/samsunspor-t31533.png",
-      "takim_b_logo": "/logos/osmanck-belediyespor-t10378.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://women.volleybox.net/tr/samsunspor-t31533",
-      "takim_a_volleybox_name": "Konelsis Enerji Samsunspor",
-      "takim_b_volleybox_url": "https://women.volleybox.net/tr/osmanck-belediyespor-t10378",
-      "takim_b_volleybox_name": "Akça Grup Osmancık Belediyespor",
-      "volleybox": {
-        "synced": true,
-        "match_id": "428271",
-        "url": "https://women.volleybox.net/tr/samsunspor-osmanck-belediyespor-c428271",
-        "host_name": "Konelsis Enerji Samsunspor",
-        "guest_name": "Akça Grup Osmancık Belediyespor",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-09",
-        "vb_time": "13:00",
-        "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-09",
-          "vb_time": "13:00",
-          "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
           "details": null
         }
       }
@@ -124550,6 +124550,57 @@
       }
     },
     {
+      "id": "2lig_g14_m69_2877_2773",
+      "mac_no": "69",
+      "grup_no": 14,
+      "grup_adi": "Grup 14",
+      "hafta": 14,
+      "devre": 2,
+      "tarih": "09.01.2027",
+      "gun": "CUMARTESİ",
+      "saat": "17:00",
+      "sehir": "SAMSUN",
+      "salon": "MUSTAFA DAĞISTANLI SPOR SALONU",
+      "takim_a": "KONELSİS ENERJİ SAMSUNSPOR",
+      "takim_b": "AKÇA GRUP OSMANCIK BLD.",
+      "takim_a_id": "2877",
+      "takim_b_id": "2773",
+      "takim_a_logo": "/logos/samsunspor-t31533.png",
+      "takim_b_logo": "/logos/osmanck-belediyespor-t10378.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://women.volleybox.net/tr/samsunspor-t31533",
+      "takim_a_volleybox_name": "Konelsis Enerji Samsunspor",
+      "takim_b_volleybox_url": "https://women.volleybox.net/tr/osmanck-belediyespor-t10378",
+      "takim_b_volleybox_name": "Akça Grup Osmancık Belediyespor",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428271",
+        "url": "https://women.volleybox.net/tr/samsunspor-osmanck-belediyespor-c428271",
+        "host_name": "Konelsis Enerji Samsunspor",
+        "guest_name": "Akça Grup Osmancık Belediyespor",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-09",
+        "vb_time": "13:00",
+        "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "13:00",
+          "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
+          "details": "Saat Değişti (TVF: 17:00 / VB: 13:00)"
+        }
+      }
+    },
+    {
       "id": "2lig_g2_m67_2841_2858",
       "mac_no": "67",
       "grup_no": 2,
@@ -124953,57 +125004,6 @@
           "vb_date": "2027-01-10",
           "vb_time": "10:00",
           "vb_hall": "Süleyman Evcilmen Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "2lig_g12_m69_2859_2913",
-      "mac_no": "69",
-      "grup_no": 12,
-      "grup_adi": "Grup 12",
-      "hafta": 14,
-      "devre": 2,
-      "tarih": "10.01.2027",
-      "gun": "PAZAR",
-      "saat": "10:00",
-      "sehir": "ANKARA",
-      "salon": "TVF SELİM SIRRI TARCAN ZEREN VOLEYBOL SALONU",
-      "takim_a": "İLBANK",
-      "takim_b": "MEDİA FİRST TEK METAL SPORTİF",
-      "takim_a_id": "2859",
-      "takim_b_id": "2913",
-      "takim_a_logo": "/logos/lbank-iii-t40631.png",
-      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://women.volleybox.net/tr/lbank-iii-t40631",
-      "takim_a_volleybox_name": "İlbank III",
-      "takim_b_volleybox_url": "https://women.volleybox.net/tr/als-voleybol-t19501",
-      "takim_b_volleybox_name": "Media First TMS Voleybol Spor Kulübü",
-      "volleybox": {
-        "synced": true,
-        "match_id": "428829",
-        "url": "https://women.volleybox.net/tr/lbank-iii-tms-voleybol-spor-kulubu-c428829",
-        "host_name": "İlbank III",
-        "guest_name": "Media First TMS Voleybol Spor Kulübü",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-10",
-        "vb_time": "10:00",
-        "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "10:00",
-          "vb_hall": "TVF Selim Sırrı Tarcan Zeren Voleybol Salonu",
           "details": null
         }
       }
@@ -127343,14 +127343,14 @@
         "vb_time": "20:00",
         "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-10",
           "vb_time": "20:00",
           "vb_hall": "Beylikdüzü Spor Kompleksi",
-          "details": null
+          "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
         }
       }
     },
@@ -129638,14 +129638,14 @@
         "vb_time": "16:00",
         "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-17",
           "vb_time": "16:00",
           "vb_hall": "Beylikdüzü Spor Kompleksi",
-          "details": null
+          "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
         }
       }
     },
@@ -130403,14 +130403,14 @@
         "vb_time": "18:30",
         "vb_hall": "Beylikdüzü Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-17",
           "vb_time": "18:30",
           "vb_hall": "Beylikdüzü Spor Kompleksi",
-          "details": null
+          "details": "Salon Değişti (TVF: BÜYÜKÇEKMECE MİMAR SİNAN SPOR SALONU / VB: Beylikdüzü Spor Kompleksi)"
         }
       }
     },
