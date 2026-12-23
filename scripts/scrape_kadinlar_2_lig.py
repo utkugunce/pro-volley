@@ -25,7 +25,7 @@ if BASE_DIR not in sys.path:
 
 from scripts.data_quality import validate_kadinlar_2_lig_data, print_validation_summary
 from scripts.k2l_volleybox_names import load_k2_mappings
-from scripts.atomic_write import atomic_write_json
+from scripts.refresh_pro_cache import write_tvf_snapshot
 
 import httpx
 from bs4 import BeautifulSoup
@@ -482,12 +482,11 @@ def run_kadinlar_2_lig_scraper(silent: bool = False, sync_volleybox: bool = True
 
     # Önceki dosyadan Volleybox maç senkronizasyon verilerini koru (GitHub Actions veya periyodik cronlarda kaybolmasın)
     existing_matches_map = {}
-    prev_sync_updated_at = None
+    prev_data = None
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r", encoding="utf-8") as ef:
                 prev_data = json.load(ef)
-                prev_sync_updated_at = prev_data.get("metadata", {}).get("volleybox_sync_updated_at")
                 for pm in prev_data.get("tum_maclar", []):
                     m_id = pm.get("id") or f"{pm.get('grup_no')}_{pm.get('mac_no')}"
                     existing_matches_map[m_id] = pm
@@ -574,13 +573,7 @@ def run_kadinlar_2_lig_scraper(silent: bool = False, sync_volleybox: bool = True
         "tum_takimlar": list(all_teams_map.values())
     }
 
-    synced_matches_count = sum(1 for m in all_matches if m.get("volleybox", {}).get("synced"))
-    if synced_matches_count > 0:
-        payload_data["metadata"]["volleybox_synced_matches"] = synced_matches_count
-        if prev_sync_updated_at:
-            payload_data["metadata"]["volleybox_sync_updated_at"] = prev_sync_updated_at
-
-    atomic_write_json(OUTPUT_FILE, payload_data, ensure_ascii=False, indent=2, min_keys=["gruplar", "metadata"])
+    write_tvf_snapshot(OUTPUT_FILE, prev_data, payload_data)
 
     validation_result = validate_kadinlar_2_lig_data(payload_data)
     print_validation_summary("Kadınlar 2. Lig", validation_result)

@@ -351,6 +351,10 @@ def _save_cached_tournament_matches(tournament_id: str, matches: List[Dict[str, 
         pass
 
 
+class VolleyboxMatchFeed(list):
+    """A live complete feed, distinct from cached/partial/plain-list evidence."""
+
+
 def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, Any]]:
     global _VOLLEYBOX_RATE_LIMITED
     ensure_scraper_dependencies()
@@ -426,6 +430,7 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
         round_ids.add("1")
 
     all_match_boxes = []
+    complete = True
 
     # 2. Her round için maçları topla (GET matches_url?round_id=X)
     for rid in sorted(round_ids, key=lambda x: int(x) if x.isdigit() else 0):
@@ -434,10 +439,12 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             time.sleep(random.uniform(2.0, 3.5))
             r_resp = client.get(round_url, timeout=15.0)
             if _is_rate_limited_response(r_resp):
+                complete = False
                 _VOLLEYBOX_RATE_LIMITED = True
                 print(f"  [UYARI] Round {rid} için Volleybox hız sınırına (429/1015) ulaşıldı, kalan istekler durduruluyor.")
                 break
             if r_resp.status_code == 403:
+                complete = False
                 print(f"  [UYARI] Round {rid} için 403 döndü, ana sayfadaki maçlar kullanılıyor.")
                 break
             r_resp.raise_for_status()
@@ -445,12 +452,14 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             boxes = r_soup.find_all("div", class_=lambda c: c and "match_box" in str(c))
             all_match_boxes.extend(boxes)
         except Exception as ex:
+            complete = False
             print(f"  [UYARI] Round {rid} maçları çekilemedi ({round_url}): {ex}")
 
     client.close()
 
     # Eğer round'lardan hiç maç gelmediyse ana sayfadaki match_box'ları al
     if not all_match_boxes:
+        complete = False
         all_match_boxes = soup.find_all("div", class_=lambda c: c and "match_box" in str(c))
 
     parsed_matches = []
@@ -535,7 +544,7 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
     if parsed_matches and not _VOLLEYBOX_RATE_LIMITED:
         _save_cached_tournament_matches(tournament_id, parsed_matches)
 
-    return parsed_matches
+    return VolleyboxMatchFeed(parsed_matches) if complete and not _VOLLEYBOX_RATE_LIMITED else parsed_matches
 
 
 GENERIC_HALL_WORDS = {
@@ -1133,6 +1142,10 @@ def sync_league_json_matches(
 
     if not vb_matches:
         print(f"  ⚠️ {league_name} Volleybox maçları temin edilemedi.")
+        if "metadata" in data:
+            data["metadata"]["volleybox_sync_status"] = "cached"
+            from scripts.atomic_write import atomic_write_json
+            atomic_write_json(json_path, data)
         return 0, len(data.get("tum_maclar", []))
 
     matches = data.get("tum_maclar", [])
@@ -1143,6 +1156,15 @@ def sync_league_json_matches(
         str(m["volleybox"]["match_id"]) for m in matches
         if (m.get("volleybox") or {}).get("synced") and (m.get("volleybox") or {}).get("match_id")
     }
+    # IDs from TVF-missing fixtures remain reserved until that exact TVF fixture reappears.
+    quarantine_ids = {
+        str(m["volleybox"]["match_id"])
+        for m in data.get("metadata", {}).get("tvf_missing_fixtures", [])
+        if (m.get("volleybox") or {}).get("synced") and (m.get("volleybox") or {}).get("match_id")
+    }
+    if reserved_ids & quarantine_ids:
+        raise ValueError("Volleybox match ID appears in both active fixtures and quarantine")
+    reserved_ids.update(quarantine_ids)
     used_vb_ids = set()
 
     # Takım isimlerine göre hızlı erişim için teams_map
@@ -1249,7 +1271,9 @@ def sync_league_json_matches(
 
     if "metadata" in data:
         data["metadata"]["volleybox_synced_matches"] = synced_count
-        if retained_count == 0:
+        fresh = isinstance(vb_matches, VolleyboxMatchFeed) and retained_count == 0
+        data["metadata"]["volleybox_sync_status"] = "checked" if fresh else "cached"
+        if fresh:
             data["metadata"]["volleybox_sync_updated_at"] = datetime.now().isoformat()
 
     with open(json_path, "w", encoding="utf-8") as f:

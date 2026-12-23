@@ -79,6 +79,104 @@ class TestProSync(unittest.TestCase):
         self.assertEqual(revived["metadata"]["tvf_missing_fixtures"], [])
         self.assertEqual(revived["tum_maclar"][0]["volleybox"]["match_id"], 42)
 
+    def test_repeat_refresh_uses_real_six_league_snapshots(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from scripts.refresh_pro_cache import write_tvf_snapshot, link_id
+        with tempfile.TemporaryDirectory() as directory:
+            for filename in PRO_LEAGUE_FILES:
+                with self.subTest(league=filename):
+                    baseline = json.loads(Path(filename).read_text(encoding="utf-8"))
+                    path = Path(directory) / Path(filename).name
+                    before = baseline
+                    for _ in range(2):
+                        current = copy.deepcopy(before)
+                        # Rebuilt TVF metadata drops all cached metadata: writer must restore it.
+                        for key in ("tvf_missing_fixtures", "volleybox_sync_status",
+                                    "volleybox_sync_updated_at", "volleybox_synced_matches"):
+                            current["metadata"].pop(key, None)
+                        current["metadata"]["volleybox_sync_updated_at"] = "2030-01-01T00:00:00"
+                        write_tvf_snapshot(path, before, current)
+                        before = json.loads(path.read_text(encoding="utf-8"))
+                        self.assertEqual(before["metadata"]["volleybox_sync_status"], "cached")
+                        self.assertEqual(before["metadata"].get("volleybox_sync_updated_at"),
+                                         baseline["metadata"].get("volleybox_sync_updated_at"))
+                        self.assertEqual(before["metadata"]["tvf_missing_fixtures"],
+                                         baseline["metadata"].get("tvf_missing_fixtures", []))
+                        self.assertEqual([(m["id"], link_id(m)) for m in before["tum_maclar"]],
+                                         [(m["id"], link_id(m)) for m in baseline["tum_maclar"]])
+    def test_quarantine_survives_repeated_write_and_restores_only_matching_identity(self):
+        import json, tempfile
+        from pathlib import Path
+        from scripts.refresh_pro_cache import write_tvf_snapshot
+        before = self.record()
+        before["tum_maclar"][0].update(takim_a_id="A", takim_b_id="B")
+        for i in range(1, 25):
+            before["tum_maclar"].append({"id": str(i)})
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "league.json"
+            current = copy.deepcopy(before)
+            current["tum_maclar"] = current["tum_maclar"][1:]
+            current["gruplar"][0]["fikstur"] = []
+            write_tvf_snapshot(path, before, current)
+            quarantined = json.loads(path.read_text(encoding="utf-8"))
+            repeat = copy.deepcopy(quarantined)
+            repeat["metadata"] = {}
+            write_tvf_snapshot(path, quarantined, repeat)
+            result = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(result["metadata"]["tvf_missing_fixtures"],
+                             quarantined["metadata"]["tvf_missing_fixtures"])
+            recovered = copy.deepcopy(before)
+            recovered["tum_maclar"][0].pop("volleybox")
+            incorrect = copy.deepcopy(recovered)
+            incorrect["tum_maclar"][0]["takim_a_id"] = "wrong"
+            with self.assertRaises(ValueError):
+                write_tvf_snapshot(path, result, incorrect)
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), result)
+            write_tvf_snapshot(path, result, recovered)
+            restored = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(restored["metadata"]["tvf_missing_fixtures"], [])
+            self.assertEqual(restored["tum_maclar"][0]["volleybox"]["match_id"], 42)
+
+    def test_quarantined_volleybox_id_not_reassigned_to_new_fixture(self):
+        import json, tempfile
+        from pathlib import Path
+        from scripts.sync_volleybox_matches import sync_league_json_matches
+        archived = {"id": "archived", "volleybox": {"synced": True, "match_id": "44"}}
+        data = {"metadata": {"tvf_missing_fixtures": [archived]},
+                "tum_maclar": [{"id": "new", "takim_a": "Gamma", "takim_b": "Delta", "tarih": "23.12.2026"}],
+                "gruplar": [], "tum_takimlar": []}
+        feed = [{"match_id": "44", "host_name": "Gamma", "guest_name": "Delta",
+                 "date": "2026-12-23", "url": "https://volleybox.net/m44"}]
+        with tempfile.TemporaryDirectory() as directory:
+            p = Path(directory) / "league.json"
+            p.write_text(json.dumps(data), encoding="utf-8")
+            with patch("scripts.sync_volleybox_matches.fetch_volleybox_tournament_matches", return_value=feed):
+                sync_league_json_matches(p, "League", "https://volleybox.net", {}, {"gamma": {"Gamma"}})
+            result = json.loads(p.read_text(encoding="utf-8"))
+            self.assertEqual(result["metadata"]["tvf_missing_fixtures"], [archived])
+            self.assertFalse(result["tum_maclar"][0]["volleybox"]["synced"])
+
+    def test_cached_feed_does_not_advance_check_timestamp(self):
+        import json, tempfile
+        from pathlib import Path
+        from scripts.sync_volleybox_matches import sync_league_json_matches, VolleyboxMatchFeed
+        old = {"metadata": {"volleybox_sync_updated_at": "2026-12-20T12:00:00"},
+               "tum_maclar": [{"id": "new", "takim_a": "Gamma", "takim_b": "Delta", "tarih": "23.12.2026"}],
+               "gruplar": [], "tum_takimlar": []}
+        candidate = {"match_id": "44", "host_name": "Gamma", "guest_name": "Delta",
+                     "date": "2026-12-23", "url": "https://volleybox.net/m44"}
+        for feed, status in [([candidate], "cached"), (VolleyboxMatchFeed([candidate]), "checked"), ([], "cached")]:
+            with self.subTest(status=status), tempfile.TemporaryDirectory() as directory:
+                p = Path(directory) / "data.json"
+                p.write_text(json.dumps(old), encoding="utf-8")
+                with patch("scripts.sync_volleybox_matches.fetch_volleybox_tournament_matches", return_value=feed):
+                    sync_league_json_matches(p, "League", "https://volleybox.net", {}, {"gamma": {"Gamma"}})
+                result = json.loads(p.read_text(encoding="utf-8"))
+                self.assertEqual(result["metadata"]["volleybox_sync_status"], status)
+                self.assertEqual(result["metadata"]["volleybox_sync_updated_at"] == old["metadata"]["volleybox_sync_updated_at"], status == "cached")
+
     def test_reject_missing_or_lost_links(self):
         before = self.record()
         after = copy.deepcopy(before)
