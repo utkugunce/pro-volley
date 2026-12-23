@@ -5,7 +5,8 @@ import { slugify } from "./slugify";
 import { getVolleyboxLeagueMapping, extractAgeGroup } from "./volleybox";
 import { compareMatchDateTime } from "./calendar";
 import { isCityHidden } from "./cityHelper";
-import { Kadinlar2LigTeam } from "@/types/kadinlar2Lig";
+import { readJsonFileCached } from "./jsonFileCache";
+import { Kadinlar2LigData, Kadinlar2LigTeam } from "@/types/kadinlar2Lig";
 
 /** data/cities/<il>.json dosyasından bu modülün okuduğu alanlar. */
 interface CityFileData {
@@ -95,7 +96,7 @@ export function getLeagueData(citySlug: string, leagueSlug: string): LeagueData 
     const k2Path = path.join(process.cwd(), "data", "kadinlar_2_lig.json");
     if (fs.existsSync(k2Path)) {
       try {
-        const k2Data = JSON.parse(fs.readFileSync(k2Path, "utf-8"));
+        const k2Data = readJsonFileCached<Kadinlar2LigData>(k2Path);
         const matches: Match[] = [];
         const groups: LeagueGroupStanding[] = [];
         const teamsMap = new Map<string, LeagueTeamSummary>();
@@ -119,6 +120,7 @@ export function getLeagueData(citySlug: string, leagueSlug: string): LeagueData 
             points_won: row.asp || 0,
             points_lost: row.vsp || 0,
             point_ratio: String(row.spav || "0"),
+            form: [],
           }));
 
           groups.push({
@@ -175,7 +177,9 @@ export function getLeagueData(citySlug: string, leagueSlug: string): LeagueData 
             home_score: homeScore,
             away_score: awayScore,
             status: isFin ? "finished" : "upcoming",
-            volleybox: m.volleybox,
+            volleybox: m.volleybox
+              ? { ...m.volleybox, synced: Boolean(m.volleybox.synced) }
+              : m.volleybox,
           });
         }
 

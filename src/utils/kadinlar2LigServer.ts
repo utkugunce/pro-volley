@@ -1,10 +1,11 @@
 import fs from "fs";
 import path from "path";
 import { Kadinlar2LigData } from "@/types/kadinlar2Lig";
+import { readJsonFileCached } from "./jsonFileCache";
 import { loadKadinlar2LigWithFallback } from "./supabaseData";
 
 /**
- * Sunucu tarafında Kadınlar 2. Ligi JSON verisini diskten okur.
+ * Sunucu tarafında Kadınlar 2. Ligi JSON verisini diskten önbellekli okur.
  * Yalnızca sunucu bileşenlerinde (Server Components / Route Handlers) kullanılmalıdır.
  */
 export function getKadinlar2LigData(): Kadinlar2LigData {
@@ -14,8 +15,7 @@ export function getKadinlar2LigData(): Kadinlar2LigData {
       "data/kadinlar_2_lig.json dosyası bulunamadı. Lütfen önce scraper'ı çalıştırın."
     );
   }
-  const raw = fs.readFileSync(filePath, "utf-8");
-  return JSON.parse(raw);
+  return readJsonFileCached<Kadinlar2LigData>(filePath);
 }
 
 /**

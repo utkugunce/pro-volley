@@ -1,5 +1,5 @@
-import fs from "fs";
 import path from "path";
+import { tryReadJsonFileCached } from "./jsonFileCache";
 
 /**
  * cities.json `updated_at` alanı "Wed 2026-10-07 7:43 PM (UTC+03:00)" biçimindedir.
@@ -23,17 +23,10 @@ export function parseScanTimestamp(raw: unknown): Date | undefined {
   return Number.isNaN(d.getTime()) ? undefined : d;
 }
 
-/** data/ altındaki bir JSON dosyasını okur; yoksa ya da bozuksa null döner. */
+/** data/ altındaki bir JSON dosyasını önbellekli okur; yoksa ya da bozuksa null döner. */
 export function readDataJson(rel: string): Record<string, unknown> | null {
-  try {
-    const cleanRel = rel.replace(/^data[\\/]/, "");
-    return JSON.parse(
-      fs.readFileSync(
-        /*turbopackIgnore: true*/ path.join(process.cwd(), "data", cleanRel),
-        "utf-8"
-      )
-    );
-  } catch {
-    return null;
-  }
+  const cleanRel = rel.replace(/^data[\\/]/, "");
+  return tryReadJsonFileCached<Record<string, unknown>>(
+    path.join(process.cwd(), "data", cleanRel)
+  );
 }

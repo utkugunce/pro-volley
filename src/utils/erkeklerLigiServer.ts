@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { Kadinlar2LigData } from "@/types/kadinlar2Lig";
+import { readJsonFileCached } from "./jsonFileCache";
 
 function readLeagueJson(fileName: string, defaultLig: string): Kadinlar2LigData {
   const filePath = path.join(process.cwd(), "data", fileName);
@@ -28,7 +29,7 @@ function readLeagueJson(fileName: string, defaultLig: string): Kadinlar2LigData 
       tum_maclar: [],
     };
   }
-  return JSON.parse(fs.readFileSync(filePath, "utf-8"));
+  return readJsonFileCached<Kadinlar2LigData>(filePath);
 }
 
 /** Sunucu tarafında SMS Grup Efeler Ligi JSON verisini diskten okur. */

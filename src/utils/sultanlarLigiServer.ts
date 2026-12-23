@@ -1,11 +1,12 @@
 import fs from "fs";
 import path from "path";
 import { Kadinlar2LigData } from "@/types/kadinlar2Lig";
+import { readJsonFileCached } from "./jsonFileCache";
 
 export type SultanlarLigiData = Kadinlar2LigData;
 
 /**
- * Sunucu tarafında Vodafone Sultanlar Ligi JSON verisini diskten okur.
+ * Sunucu tarafında Vodafone Sultanlar Ligi JSON verisini diskten önbellekli okur.
  * Yalnızca sunucu bileşenlerinde (Server Components / Route Handlers) kullanılmalıdır.
  */
 export function getSultanlarLigiData(): SultanlarLigiData {
@@ -15,6 +16,5 @@ export function getSultanlarLigiData(): SultanlarLigiData {
       "data/sultanlar_ligi.json dosyası bulunamadı. Lütfen önce scripts/scrape_sultanlar_ligi.py çalıştırın."
     );
   }
-  const raw = fs.readFileSync(filePath, "utf-8");
-  return JSON.parse(raw);
+  return readJsonFileCached<SultanlarLigiData>(filePath);
 }

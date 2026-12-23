@@ -46,7 +46,25 @@ let colorIndexMap: Record<string, number> | null = null;
 let importPromise: Promise<Record<string, number>> | null = null;
 const listeners = new Set<() => void>();
 
+// Hoisted hot-path regexes, fallback palettes, and bounded lookup caches
+const COLOR_CLEAN_RE =
+  /\b(sk|gsk|spor kulübü|spor kulubu|gençlik ve spor|genclik ve spor|voleybol|belediyesi|belediye|bld|koleji|akademi|ortaokulu)\b/gi;
+const INITIALS_CLEAN_RE =
+  /\b(sk|gsk|belediyesi|belediye|bld|spor|kulübü|kulubu|ortaokulu|koleji|akademi)\b/gi;
+const FALLBACK_PALETTES: TeamPalette[] = [
+  { bg: "bg-blue-950", border: "border-blue-400", text: "text-ink", plate: false },
+  { bg: "bg-teal-950", border: "border-teal-400", text: "text-ink", plate: false },
+  { bg: "bg-purple-950", border: "border-purple-400", text: "text-ink", plate: false },
+  { bg: "bg-surface-raised", border: "border-slate-300", text: "text-ink", plate: false },
+  { bg: "bg-teal-950", border: "border-teal-600", text: "text-ink", plate: false },
+  { bg: "bg-blue-950", border: "border-slate-400", text: "text-ink", plate: false },
+];
+const MAX_BADGE_CACHE_SIZE = 2048;
+const teamColorCache = new Map<string, TeamPalette>();
+const initialsCache = new Map<string, string>();
+
 function notify() {
+  teamColorCache.clear();
   listeners.forEach((l) => l());
 }
 
@@ -108,82 +126,120 @@ if (typeof window !== "undefined") {
 
 export function getTeamColor(name: string = ""): TeamPalette {
   const safeName = name || "";
+  const cached = teamColorCache.get(safeName);
+  if (cached) return cached;
+
   const lower = trLower(safeName);
 
+  const cacheAndReturn = (palette: TeamPalette, shouldCache: boolean): TeamPalette => {
+    if (shouldCache) {
+      if (teamColorCache.size >= MAX_BADGE_CACHE_SIZE) {
+        teamColorCache.clear();
+      }
+      teamColorCache.set(safeName, palette);
+    }
+    return palette;
+  };
+
   if (lower.includes("fenerbahçe") || lower.includes("fenerbahce")) {
-    return { bg: "bg-blue-950", border: "border-yellow-400", borderColor: "#fbee00", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-blue-950", border: "border-yellow-400", borderColor: "#fbee00", text: "text-ink", plate: true },
+      true
+    );
   }
   if (lower.includes("vakıfbank") || lower.includes("vakifbank")) {
-    return { bg: "bg-surface-raised", border: "border-yellow-400", borderColor: "#f9b800", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-surface-raised", border: "border-yellow-400", borderColor: "#f9b800", text: "text-ink", plate: true },
+      true
+    );
   }
   if (lower.includes("eczacıbaşı") || lower.includes("eczacibasi")) {
-    return { bg: "bg-surface-raised", border: "border-orange-400", borderColor: "#ec8c04", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-surface-raised", border: "border-orange-400", borderColor: "#ec8c04", text: "text-ink", plate: true },
+      true
+    );
   }
   if (lower.includes("galatasaray")) {
-    return { bg: "bg-surface-raised", border: "border-red-400", borderColor: "#a90432", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-surface-raised", border: "border-red-400", borderColor: "#a90432", text: "text-ink", plate: true },
+      true
+    );
   }
   if (lower.includes("beşiktaş") || lower.includes("besiktas")) {
-    return { bg: "bg-surface-raised", border: "border-slate-200", borderColor: "#e2e8f0", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-surface-raised", border: "border-slate-200", borderColor: "#e2e8f0", text: "text-ink", plate: true },
+      true
+    );
   }
   if (lower.includes("thy") || lower.includes("türk hava yolları")) {
-    return { bg: "bg-surface-raised", border: "border-red-400", borderColor: "#c61132", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-surface-raised", border: "border-red-400", borderColor: "#c61132", text: "text-ink", plate: true },
+      true
+    );
   }
   if (lower.includes("zeren spor") || lower.includes("zeren")) {
-    return { bg: "bg-purple-950", border: "border-purple-400", borderColor: "#a855f7", text: "text-ink", plate: true };
+    return cacheAndReturn(
+      { bg: "bg-purple-950", border: "border-purple-400", borderColor: "#a855f7", text: "text-ink", plate: true },
+      true
+    );
   }
 
   // 1. Taranan logo renk veritabanından eşleşme ara
   ensureColorIndexLoaded();
+  const isIndexReady = colorIndexMap !== null;
   if (colorIndexMap && colorsDb?.p) {
     const s1 = slugify(safeName);
     const s2 = lower;
-    const clean = lower
-      .replace(/\b(sk|gsk|spor kulübü|spor kulubu|gençlik ve spor|genclik ve spor|voleybol|belediyesi|belediye|bld|koleji|akademi|ortaokulu)\b/gi, "")
-      .trim();
+    const clean = lower.replace(COLOR_CLEAN_RE, "").trim();
     const s3 = slugify(clean);
 
     const idx = colorIndexMap[s1] ?? colorIndexMap[s2] ?? colorIndexMap[s3];
     if (idx !== undefined && colorsDb.p[idx]) {
       const [borderColor, borderClass, bgClass] = colorsDb.p[idx];
-      return {
-        bg: bgClass,
-        border: borderClass,
-        borderColor,
-        text: "text-ink",
-        plate: false,
-      };
+      return cacheAndReturn(
+        {
+          bg: bgClass,
+          border: borderClass,
+          borderColor,
+          text: "text-ink",
+          plate: false,
+        },
+        true
+      );
     }
   }
 
   // 2. Genel eşleşmeyen takımlar: nötr/serin halkalar (kırmızı = CANLI, kehribar = favori/uyarı anlamına ayrıldı)
-  const PALETTES: TeamPalette[] = [
-    { bg: "bg-blue-950", border: "border-blue-400", text: "text-ink", plate: false },
-    { bg: "bg-teal-950", border: "border-teal-400", text: "text-ink", plate: false },
-    { bg: "bg-purple-950", border: "border-purple-400", text: "text-ink", plate: false },
-    { bg: "bg-surface-raised", border: "border-slate-300", text: "text-ink", plate: false },
-    { bg: "bg-teal-950", border: "border-teal-600", text: "text-ink", plate: false },
-    { bg: "bg-blue-950", border: "border-slate-400", text: "text-ink", plate: false },
-  ];
-
   let hash = 0;
   for (let i = 0; i < safeName.length; i++) {
     hash = (hash << 5) - hash + safeName.charCodeAt(i);
     hash |= 0;
   }
-  return PALETTES[Math.abs(hash) % PALETTES.length];
+  return cacheAndReturn(
+    FALLBACK_PALETTES[Math.abs(hash) % FALLBACK_PALETTES.length],
+    isIndexReady
+  );
 }
 
 // İsimden kısa spor kulübü kısaltması (2-3 harf) üret
 function getInitials(name: string = ""): string {
   const safe = name || "";
-  const clean = safe
-    .replace(/\b(sk|gsk|belediyesi|belediye|bld|spor|kulübü|kulubu|ortaokulu|koleji|akademi)\b/gi, "")
-    .trim();
+  const cached = initialsCache.get(safe);
+  if (cached !== undefined) return cached;
+
+  const clean = safe.replace(INITIALS_CLEAN_RE, "").trim();
 
   const words = clean.split(/\s+/).filter(Boolean);
-  if (words.length === 0) return safe.slice(0, 2).toUpperCase();
-  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
-  return (words[0][0] + words[1][0]).toUpperCase();
+  let result: string;
+  if (words.length === 0) result = safe.slice(0, 2).toUpperCase();
+  else if (words.length === 1) result = words[0].slice(0, 2).toUpperCase();
+  else result = (words[0][0] + words[1][0]).toUpperCase();
+
+  if (initialsCache.size >= MAX_BADGE_CACHE_SIZE) {
+    initialsCache.clear();
+  }
+  initialsCache.set(safe, result);
+  return result;
 }
 
 /**
