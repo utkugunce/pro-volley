@@ -57,7 +57,9 @@ def main():
     parser.add_argument("--erkekler-1", dest="erkekler_1", action="store_true", help="Yalnızca Erkekler Voleybol 1. Ligi'ni çek")
     parser.add_argument("--erkekler-2", dest="erkekler_2", action="store_true", help="Yalnızca Erkekler Voleybol 2. Ligi'ni çek")
     parser.add_argument("--all", action="store_true", help="Tüm profesyonel ligleri (Kadın & Erkek) çek")
+    parser.add_argument("--tvf-only", action="store_true", help="Use only TVF; preserve existing Volleybox data")
     args = parser.parse_args()
+    sync_volleybox = not args.tvf_only
 
     # Varsayılan: Eğer spesifik bayrak belirtilmemişse Sultanlar + 1. Lig çalıştırılır
     run_all = args.all
@@ -81,7 +83,7 @@ def main():
         print("🌟 1. VODAFONE SULTANLAR LİGİ")
         print("#" * 70)
         try:
-            results["Sultanlar Ligi"] = run_sultanlar()
+            results["Sultanlar Ligi"] = run_sultanlar(sync_volleybox=sync_volleybox)
         except Exception as e:
             print(f"❌ Sultanlar Ligi hatası: {e}")
             results["Sultanlar Ligi"] = False
@@ -91,7 +93,7 @@ def main():
         print("⚡ 2. ARABICA COFFEE HOUSE KADINLAR VOLEYBOL 1. LİGİ")
         print("#" * 70)
         try:
-            results["Kadınlar 1. Ligi"] = run_kadinlar_1()
+            results["Kadınlar 1. Ligi"] = run_kadinlar_1(sync_volleybox=sync_volleybox)
         except Exception as e:
             print(f"❌ Kadınlar 1. Ligi hatası: {e}")
             results["Kadınlar 1. Ligi"] = False
@@ -101,8 +103,7 @@ def main():
         print("🏐 3. KADINLAR 2. LİGİ")
         print("#" * 70)
         try:
-            run_kadinlar_2()
-            results["Kadınlar 2. Ligi"] = True
+            results["Kadınlar 2. Ligi"] = run_kadinlar_2(sync_volleybox=sync_volleybox)
         except Exception as e:
             print(f"❌ Kadınlar 2. Ligi hatası: {e}")
             results["Kadınlar 2. Ligi"] = False
@@ -112,7 +113,7 @@ def main():
         print("🌟 4. SMS GRUP EFELER LİGİ")
         print("#" * 70)
         try:
-            results["Efeler Ligi"] = run_efeler_fn()
+            results["Efeler Ligi"] = run_efeler_fn(sync_volleybox=sync_volleybox)
         except Exception as e:
             print(f"❌ Efeler Ligi hatası: {e}")
             results["Efeler Ligi"] = False
@@ -122,7 +123,7 @@ def main():
         print("🏐 4. ERKEKLER VOLEYBOL 1. LİGİ")
         print("#" * 70)
         try:
-            results["Erkekler 1. Ligi"] = run_erkekler_1()
+            results["Erkekler 1. Ligi"] = run_erkekler_1(sync_volleybox=sync_volleybox)
         except Exception as e:
             print(f"❌ Erkekler 1. Ligi hatası: {e}")
             results["Erkekler 1. Ligi"] = False
@@ -132,7 +133,7 @@ def main():
         print("🏐 5. ERKEKLER VOLEYBOL 2. LİGİ")
         print("#" * 70)
         try:
-            results["Erkekler 2. Ligi"] = run_erkekler_2()
+            results["Erkekler 2. Ligi"] = run_erkekler_2(sync_volleybox=sync_volleybox)
         except Exception as e:
             print(f"❌ Erkekler 2. Ligi hatası: {e}")
             results["Erkekler 2. Ligi"] = False

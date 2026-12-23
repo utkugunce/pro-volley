@@ -36,13 +36,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
-from scripts.data_freshness import parse_timestamp  # noqa: E402
+from scripts.data_freshness import PRO_LEAGUE_FILES, parse_timestamp  # noqa: E402
 
 # Her çalışmada değişen, içerik taşımayan alanlar (herhangi bir derinlikte).
 VOLATILE_KEYS = frozenset({"updated_at", "volleybox_sync_updated_at", "guncellenme_zamani"})
 DEFAULT_HEARTBEAT_HOURS = 12.0
 # `scripts/check_data_freshness.py` (24 saat sınırı) bu dosyaları denetler; yalnızca bunlar heartbeat ister.
-HEARTBEAT_FILES = frozenset({"data/cities.json", "data/kadinlar_2_lig.json"})
+HEARTBEAT_FILES = frozenset(PRO_LEAGUE_FILES)
 
 
 def strip_volatile(obj: Any) -> Any:
@@ -144,7 +144,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="Yalnızca zaman damgası değişen veri dosyalarını geri al")
     parser.add_argument("--heartbeat-hours", type=float, default=DEFAULT_HEARTBEAT_HOURS,
-                        help="cities.json / kadinlar_2_lig.json için HEAD'deki zaman damgası bu süreden eskiyse yenisi yine de commit'lenir (varsayılan: 12)")
+                        help="six professional league snapshots için HEAD'deki zaman damgası bu süreden eskiyse yenisi yine de commit'lenir (varsayılan: 12)")
     parser.add_argument("--dry-run", action="store_true", help="Dosyalara dokunmadan sadece raporla")
     args = parser.parse_args(argv)
 

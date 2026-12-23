@@ -11,6 +11,16 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
         pass
 
 
+PRO_LEAGUE_FILES = (
+    "data/sultanlar_ligi.json",
+    "data/kadinlar_1_lig.json",
+    "data/kadinlar_2_lig.json",
+    "data/efeler_ligi.json",
+    "data/erkekler_1_lig.json",
+    "data/erkekler_2_lig.json",
+)
+
+
 def parse_timestamp(value: Any) -> Optional[datetime]:
     if value is None:
         return None
@@ -101,12 +111,7 @@ def collect_freshness_issues(paths: Iterable[str], max_age_hours: int = 24) -> L
 
 
 def main() -> None:
-    files = [
-        "data/kadinlar_2_lig.json",
-        "data/sultanlar_ligi.json",
-        "data/kadinlar_1_lig.json",
-    ]
-    issues = collect_freshness_issues(files, max_age_hours=24)
+    issues = collect_freshness_issues(PRO_LEAGUE_FILES, max_age_hours=24)
     if issues:
         for issue in issues:
             print(f"❌ {issue}")

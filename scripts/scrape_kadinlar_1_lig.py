@@ -472,9 +472,9 @@ def run_kadinlar_1_lig_scraper():
     print(f"\n🎉 Kadınlar 1. Ligi verisi kaydedildi -> {OUTPUT_FILE}")
     return True
 
-def main():
+def main(sync_volleybox: bool = True):
     success = run_kadinlar_1_lig_scraper()
-    if success:
+    if success and sync_volleybox:
         try:
             from scripts.sync_volleybox_matches import sync_kadinlar_1_lig_matches
             print("\n🏐 Volleybox Kadınlar 1. Ligi maçları senkronize ediliyor...")

@@ -1,222 +1,82 @@
 name: TVF Scraper Sync
-
 on:
-
   schedule:
-
-    # Her gün saat 12:00 TSİ (09:00 UTC)
-
     - cron: '0 9 * * *'
-
   workflow_dispatch:
 
-# Üst üste binen çalışmalar aynı anda commit/push yapmasın
-
 concurrency:
-
   group: scrape-sync
-
-  cancel-in-progress: true
-
-permissions:
-
-  contents: write
-
-  issues: write
+  cancel-in-progress: false
 
 jobs:
-
   scrape-and-sync:
-
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: write
+      issues: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      source_sha: ${{ steps.commit.outputs.source_sha }}
     steps:
-
-      - name: Checkout repository
-
-        uses: actions/checkout@v7
-
-      - name: Set up Python
-
-        uses: actions/setup-python@v7
-
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-
           python-version: '3.11'
-
-          cache: 'pip'
-
-      - name: Install dependencies
-
-        run: |
-
-          python -m pip install --upgrade pip
-
-          pip install httpx beautifulsoup4 curl_cffi
-
-      - name: Set up Node.js
-
-        uses: actions/setup-node@v7
-
-        with:
-
-          node-version: '22'
-
-          cache: npm
-
-      - name: Install Node dependencies
-
-        run: npm ci
-
-      - name: Run TVF Sultanlar Ligi scraper
-        run: |
-          python scripts/scrape_sultanlar_ligi.py
-
-      - name: Run TVF Kadinlar 1. Lig scraper
-        run: |
-          python scripts/scrape_kadinlar_1_lig.py
-
-      - name: Run TVF Kadinlar 2. Lig scraper
-        run: |
-          python scripts/scrape_kadinlar_2_lig.py
-
-      - name: Sync Volleybox matches & scores
-        run: |
-          python scripts/sync_volleybox_matches.py --city pro
-
-      - name: Check standings team name conflicts
-
+      - name: Install scraper dependencies
+        run: python -m pip install httpx beautifulsoup4 curl_cffi
+      - name: Refresh six professional leagues
         env:
-
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
+          VOLLEYBOX_SYNC_AUTHORIZED: ${{ vars.VOLLEYBOX_SYNC_AUTHORIZED }}
         run: |
-
-          python scripts/check_standings_conflicts.py
-
-      - name: Validate generated data files
-
-        run: |
-
-          python scripts/validate_data_files.py
-
-      # data/cities.json'dan türetilen edge 404 allowlist'i (src/utils/citySlugs.ts).
-
-      # Yeni bir il eklenirse bu dosya da aynı commit'te güncellenmeli; aksi halde
-
-      # geçerli il adresleri proxy.ts'te 404 yer. CI'daki --check adımı bunu doğrular.
-
-      - name: Regenerate city slug allowlist
-
-        run: |
-
-          python scripts/generate_city_slugs.py
-
+          if [ "$VOLLEYBOX_SYNC_AUTHORIZED" = "true" ]; then
+            python scripts/scrape_pro_leagues.py --all
+          else
+            python scripts/scrape_pro_leagues.py --all --tvf-only
+          fi
+      - name: Reconcile cached Volleybox data and guard against lost fixtures
+        run: python scripts/refresh_pro_cache.py
+      - name: Validate six league snapshots
+        run: python scripts/validate_data_files.py
       - name: Check data freshness
-
-        run: |
-
-          python scripts/check_data_freshness.py
-
-      - name: Import synchronized data into Supabase
-
-        env:
-
-          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-
-        run: npm run supabase:import
-
-      # Yalnızca zaman damgası (updated_at vb.) değişen dosyaları geri al: içerik aynıysa commit'e girmez.
-
+        run: python scripts/check_data_freshness.py
       - name: Skip timestamp-only data changes
-
-        continue-on-error: true
-
+        run: python scripts/skip_timestamp_only_changes.py --heartbeat-hours 12
+      - name: Commit and push validated snapshots
+        id: commit
         run: |
-
-          python scripts/skip_timestamp_only_changes.py --heartbeat-hours 12
-
-      - name: Commit and push changes
-
-        env:
-
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-          DATA_COMMIT_MIN_INTERVAL_HOURS: ${{ vars.DATA_COMMIT_MIN_INTERVAL_HOURS || '6' }}
-
-        run: |
-
-          git config --global user.name 'github-actions[bot]'
-
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-
-          # Yalnızca data/ içeriği gerçekten değiştiyse commit at (izlenen dosyada değişiklik veya yeni dosya).
-
-          if git diff --quiet -- data/ && [ -z "$(git ls-files --others --exclude-standard -- data/)" ]; then
-
-            echo 'No data changes to commit'
-
-            exit 0
-
-          fi
-
-          git add data/ src/utils/citySlugs.ts
-
-          if git diff --staged --quiet; then
-
-            echo 'No data changes to commit'
-
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -- data/sultanlar_ligi.json data/kadinlar_1_lig.json data/kadinlar_2_lig.json data/efeler_ligi.json data/erkekler_1_lig.json data/erkekler_2_lig.json data/volleybox-mappings.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-
-            git commit -m 'chore(data): manuel TVF fikstur ve 2. lig senkronizasyonu [skip ci]'
-
-            git push
-
+            git commit -m 'chore(data): refresh six professional leagues'
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "source_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
-
       - name: Create sync failure alert
-
         if: failure()
-
         env:
-
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
         run: |
-
-          TITLE="⚠️ TVF sync failed $(date -u +'%Y-%m-%d %H:%M UTC')"
-
-          BODY=$(cat <<EOF
-
-          TVF senkronizasyonu başarısız oldu.
-
-          - Workflow: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-
-          - Commit: ${{ github.sha }}
-
-          - Tarih: $(date -u +'%Y-%m-%d %H:%M UTC')
-
-          Lütfen ilgili logları inceleyin ve scrape/validation adımlarını doğrulayın.
-
-          EOF
-
-          )
-
-          EXISTING=$(gh issue list --state open --label automation \
-            --search "TVF sync failed in:title" --json number,title \
-            --jq '[.[] | select(.title | contains("TVF sync failed"))][0].number // empty')
-
+          TITLE="TVF professional league sync failed"
+          BODY="Workflow: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          EXISTING=$(gh issue list --state open --search "$TITLE in:title" --json number,title --jq '[.[] | select(.title == "TVF professional league sync failed")][0].number // empty')
           if [ -n "$EXISTING" ]; then
-
-            echo "Açık issue #$EXISTING zaten var; yeni issue açılmıyor, yorum ekleniyor."
-
             gh issue comment "$EXISTING" --body "$BODY"
-
           else
-
-            gh issue create --title "$TITLE" --body "$BODY" --label automation
-
+            gh issue create --title "$TITLE" --body "$BODY"
           fi
 
+  deploy:
+    needs: scrape-and-sync
+    if: needs.scrape-and-sync.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    with:
+      source_sha: ${{ needs.scrape-and-sync.outputs.source_sha }}

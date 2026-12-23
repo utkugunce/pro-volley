@@ -5,7 +5,7 @@ export const revalidate = 300;
 export function generateMetadata(): import("next").Metadata {
   const title = "TVF → Volleybox Maç Giriş Kokpiti";
   const description =
-    "TVF Sultanlar Ligi, Kadınlar 1. Ligi ve Kadınlar 2. Ligi maçlarını Volleybox'a hızlı giriş, Excel (.xlsx) dışa aktarım ve eşleştirme kokpiti.";
+    "TVF altı profesyonel lig maçlarını Volleybox'a hızlı giriş, Excel (.xlsx) dışa aktarım ve eşleştirme kokpiti.";
 
   return {
     title: {

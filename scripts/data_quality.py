@@ -4,14 +4,12 @@ from typing import Any, Dict, List
 
 
 SCRAPE_CONFIG = {
-    "cities": {
-        "name": "81 il",
-        "path": "data/cities.json",
-    },
-    "kadinlar_2_lig": {
-        "name": "Kadınlar 2. Lig",
-        "path": "data/kadinlar_2_lig.json",
-    },
+    "sultanlar_ligi": {"name": "sultanlar_ligi", "path": "data/sultanlar_ligi.json"},
+    "kadinlar_1_lig": {"name": "kadinlar_1_lig", "path": "data/kadinlar_1_lig.json"},
+    "kadinlar_2_lig": {"name": "kadinlar_2_lig", "path": "data/kadinlar_2_lig.json"},
+    "efeler_ligi": {"name": "efeler_ligi", "path": "data/efeler_ligi.json"},
+    "erkekler_1_lig": {"name": "erkekler_1_lig", "path": "data/erkekler_1_lig.json"},
+    "erkekler_2_lig": {"name": "erkekler_2_lig", "path": "data/erkekler_2_lig.json"},
 }
 
 
@@ -99,10 +97,15 @@ def validate_league_data(payload: Dict[str, Any], league_name: str = "League") -
     if not groups:
         errors.append("gruplar array is empty.")
 
-    expected_group_count = metadata.get("toplam_grup_sayisi") if isinstance(metadata, dict) else None
+    expected_group_count = metadata.get("toplam_grup_sayisi", metadata.get("grup_sayisi")) if isinstance(metadata, dict) else None
     if expected_group_count is not None and int(expected_group_count) != len(groups):
         errors.append(f"toplam_grup_sayisi mismatch: expected {len(groups)}, got {expected_group_count}.")
 
+    for group in groups:
+        if not isinstance(group, dict) or not group.get("puan_durumu"):
+            errors.append("Empty or invalid standings group.")
+        elif group.get("mac_sayisi") is not None and int(group["mac_sayisi"]) <= 0:
+            errors.append("Empty fixture group.")
     total_teams = sum(len(group.get("puan_durumu", [])) for group in groups if isinstance(group, dict))
     expected_teams = metadata.get("toplam_takim_sayisi") if isinstance(metadata, dict) else None
     if expected_teams is not None and int(expected_teams) != total_teams:
@@ -111,6 +114,11 @@ def validate_league_data(payload: Dict[str, Any], league_name: str = "League") -
     all_matches = payload.get("tum_maclar") if isinstance(payload.get("tum_maclar"), list) else []
     fixture_matches = sum(len(group.get("fikstur", [])) for group in groups if isinstance(group, dict))
     match_count = len(all_matches) if all_matches else fixture_matches
+    if not match_count:
+        errors.append("Fixture is empty.")
+    ids = [m.get("id") for m in all_matches if isinstance(m, dict)]
+    if all_matches and (len(ids) != len(all_matches) or not all(ids) or len(set(ids)) != len(ids)):
+        errors.append("Missing or duplicate fixture IDs.")
     expected_matches = metadata.get("toplam_mac_sayisi") if isinstance(metadata, dict) else None
     if expected_matches is not None and int(expected_matches) != match_count:
         errors.append(f"toplam_mac_sayisi mismatch: expected {match_count}, got {expected_matches}.")
@@ -144,7 +152,7 @@ def validate_file(path: str, kind: str) -> Dict[str, Any]:
         return validate_city_index(data)
     if kind == "kadinlar_2_lig":
         return validate_kadinlar_2_lig_data(data)
-    if kind in ("sultanlar_ligi", "kadinlar_1_lig", "league"):
+    if kind in (*SCRAPE_CONFIG.keys(), "league"):
         label = "Sultanlar Ligi" if kind == "sultanlar_ligi" else ("Kadınlar 1. Lig" if kind == "kadinlar_1_lig" else "League")
         return validate_league_data(data, label)
     return {"valid": False, "errors": [f"Unsupported validation kind: {kind}"], "summary": f"Unsupported validation kind: {kind}"}

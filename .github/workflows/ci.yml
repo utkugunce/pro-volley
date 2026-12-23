@@ -38,11 +38,12 @@ jobs:
       - name: Validate generated data files
         run: python scripts/validate_data_files.py
 
+      - name: Install scraper test dependencies
+        run: python -m pip install httpx beautifulsoup4 curl_cffi
       - name: Test offline Volleybox fixture matching
         run: python -m unittest discover -s tests -p test_volleybox_matching.py
-
-      - name: Check data freshness
-        run: python scripts/check_data_freshness.py
+      - name: Test professional league sync offline
+        run: python -m unittest discover -s tests -p test_pro_sync.py
 
       - name: Run lint
         run: npm run lint

@@ -10,6 +10,10 @@ import { getAllGuides } from "@/data/guides";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  if (process.env.GITHUB_PAGES === "1") {
+    const base = "https://utkugunce.github.io/pro-volley";
+    return [{ url: base + "/" }, { url: base + "/volleybox/" }];
+  }
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://altyapivoleybol.com.tr";
   // lastModified derleme zamanı değil, verinin gerçek güncellenme zamanıdır. Önceden her deploy'da
   // tüm URL'ler (2400+ takım sayfası) "değişti" görünüyor ve tarayıcılar hepsini yeniden tarıyordu;

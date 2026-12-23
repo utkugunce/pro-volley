@@ -25,10 +25,10 @@ TVF profesyonel voleybol ligleri için maç çekme, Volleybox eşleştirme, değ
 
 ```bash
 # Tüm 6 profesyonel ligi çek ve Volleybox ile eşleştir
-python scripts/scrape_pro_leagues.py --all
+python scripts/scrape_pro_leagues.py --all --tvf-only
 
 # Yalnızca Volleybox maç senkronizasyonu
-python scripts/sync_volleybox_matches.py
+python scripts/sync_volleybox_matches.py --pro
 
 # Yerel geliştirme sunucusu
 npm run dev
@@ -42,3 +42,7 @@ python scripts/validate_data_files.py
 
 ## Yayınlama
 `main` dalına yapılan her push'ta `.github/workflows/deploy-pages.yml` statik derlemeyi (`GITHUB_PAGES=1`) alıp otomatik olarak GitHub Pages'e yayınlar.
+
+## Automatic refresh
+
+The daily workflow updates all six TVF snapshots, preserves prior Volleybox associations, validates structure and freshness, and deploys the exact committed snapshot. It uses the last known Volleybox data when live access is not authorised; only set the repository variable VOLLEYBOX_SYNC_AUTHORIZED=true after confirming permitted access. Unmatched records need manual verification before Excel import. No provincial data or Supabase import is used by the scheduled job.

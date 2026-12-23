@@ -167,16 +167,18 @@ def extract_fixtures(snap_dict, team_map, existing_vb):
     return matches
 
 
-def run_erkekler_1_lig_scraper():
+def run_erkekler_1_lig_scraper(sync_volleybox: bool = True):
     print("=" * 70)
     print("🏐 TVF ARABICA COFFEE HOUSE ERKEKLER VOLEYBOL 1. LİGİ")
     print("=" * 70)
     os.makedirs(DATA_DIR, exist_ok=True)
 
     existing_vb = {}
+    prev_sync_updated_at = None
     if os.path.exists(OUTPUT_FILE):
         try:
             prev = json.load(open(OUTPUT_FILE, "r", encoding="utf-8"))
+            prev_sync_updated_at = prev.get("metadata", {}).get("volleybox_sync_updated_at")
             for m in prev.get("tum_maclar", []):
                 if isinstance(m.get("volleybox"), dict):
                     existing_vb[m.get("id")] = m["volleybox"]
@@ -240,17 +242,21 @@ def run_erkekler_1_lig_scraper():
         "tum_takimlar": teams,
         "tum_maclar": matches,
     }
+    if prev_sync_updated_at:
+        output["metadata"]["volleybox_sync_updated_at"] = prev_sync_updated_at
+    output["metadata"]["volleybox_synced_matches"] = sum(bool(m.get("volleybox", {}).get("synced")) for m in output["tum_maclar"])
     atomic_write_json(OUTPUT_FILE, output)
     print(f"🎉 Kaydedildi -> {OUTPUT_FILE}")
 
-    try:
-        from pathlib import Path
-        from scripts.sync_volleybox_matches import sync_erkekler_1_lig_matches
-        print("\n🏐 Volleybox Erkekler 1. Ligi maçları senkronize ediliyor...")
-        synced, total = sync_erkekler_1_lig_matches(Path(OUTPUT_FILE))
-        print(f"✅ Erkekler 1. Ligi: {synced} / {total} maç Volleybox ile eşleşti!")
-    except Exception as e:
-        print(f"⚠️ Volleybox maç senkronizasyonu atlandı: {e}")
+    if sync_volleybox:
+        try:
+            from pathlib import Path
+            from scripts.sync_volleybox_matches import sync_erkekler_1_lig_matches
+            print("\n🏐 Volleybox Erkekler 1. Ligi maçları senkronize ediliyor...")
+            synced, total = sync_erkekler_1_lig_matches(Path(OUTPUT_FILE))
+            print(f"✅ Erkekler 1. Ligi: {synced} / {total} maç Volleybox ile eşleşti!")
+        except Exception as e:
+            print(f"⚠️ Volleybox maç senkronizasyonu atlandı: {e}")
 
     return True
 

@@ -14,7 +14,7 @@ if sys.platform == "win32":
     except Exception:
         pass
 
-from scripts.data_freshness import collect_freshness_issues
+from scripts.data_freshness import PRO_LEAGUE_FILES
 from scripts.data_quality import validate_file, print_validation_summary
 from scripts.sync_volleybox_matches import team_match_score
 
@@ -44,18 +44,18 @@ def validate_volleybox_sync_integrity() -> dict:
 
     errors = []
     total_checked = 0
-    files_to_check = [str(BASE_DIR / "data" / "fixtures.json")] if (BASE_DIR / "data" / "fixtures.json").exists() else []
+    files_to_check = [str(BASE_DIR / path) for path in PRO_LEAGUE_FILES if (BASE_DIR / path).exists()]
 
     for p in files_to_check:
         with open(p, "r", encoding="utf-8") as f:
             data = json.load(f)
-        for m in data.get("matches", []):
+        for m in data.get("tum_maclar", []):
             v = m.get("volleybox", {})
             if not v.get("synced"):
                 continue
             total_checked += 1
-            tvf_h = str(m.get("home_team") or "").strip()
-            tvf_a = str(m.get("away_team") or "").strip()
+            tvf_h = str(m.get("takim_a") or "").strip()
+            tvf_a = str(m.get("takim_b") or "").strip()
             vb_h = str(v.get("host_name") or "").strip()
             vb_a = str(v.get("guest_name") or "").strip()
             syn_h = team_alias_map.get(tvf_h.lower(), set())
@@ -83,26 +83,14 @@ def validate_volleybox_sync_integrity() -> dict:
 def main():
     vb_integrity = validate_volleybox_sync_integrity()
     results = [
-        ("Kadınlar 2. Lig", validate_file("data/kadinlar_2_lig.json", "kadinlar_2_lig")),
-        ("Vodafone Sultanlar Ligi", validate_file("data/sultanlar_ligi.json", "sultanlar_ligi")),
-        ("Arabica Coffee House Kadınlar Voleybol 1. Ligi", validate_file("data/kadinlar_1_lig.json", "kadinlar_1_lig")),
-        ("Volleybox Maç Eşleşme Bütünlüğü", vb_integrity),
+        (Path(path).stem, validate_file(path, Path(path).stem))
+        for path in PRO_LEAGUE_FILES
     ]
+    results.append(("Volleybox integrity", vb_integrity))
     for label, result in results:
         print_validation_summary(label, result)
 
-    freshness_files = [
-        "data/kadinlar_2_lig.json",
-        "data/sultanlar_ligi.json",
-        "data/kadinlar_1_lig.json",
-    ]
-    freshness_issues = collect_freshness_issues(freshness_files, max_age_hours=24)
-    if freshness_issues:
-        print("\n📊 Data freshness validation: FAILED")
-        for issue in freshness_issues:
-            print(f"   - {issue}")
-
-    if any(not result.get("valid", False) for _, result in results) or freshness_issues:
+    if any(not result.get("valid", False) for _, result in results):
         raise SystemExit(1)
 
 

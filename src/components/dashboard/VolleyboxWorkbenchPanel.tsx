@@ -566,7 +566,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
           })}
         </div>
 
-        {availableCitiesForTab.length > 1 && (
+        {!showLeagueFilter && availableCitiesForTab.length > 1 && (
           <div className="flex items-center gap-1.5 shrink-0">
             <label htmlFor="vb-queue-city-filter" className="text-[11px] text-ink-2 font-medium">
               İl:
