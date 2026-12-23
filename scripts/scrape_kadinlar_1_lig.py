@@ -22,7 +22,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 
-from scripts.atomic_write import atomic_write_json
+from scripts.refresh_pro_cache import write_tvf_snapshot
 from scripts.data_quality import fetch_with_retry
 import httpx
 from bs4 import BeautifulSoup
@@ -397,12 +397,11 @@ def run_kadinlar_1_lig_scraper():
 
     # Önceki dosyadan Volleybox maç senkronizasyon verilerini koru (GitHub Actions 403 aldığında kaybolmasın)
     existing_matches_map = {}
-    prev_sync_updated_at = None
+    prev_data = None
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r", encoding="utf-8") as ef:
                 prev_data = json.load(ef)
-                prev_sync_updated_at = prev_data.get("metadata", {}).get("volleybox_sync_updated_at")
                 for pm in prev_data.get("tum_maclar", []):
                     m_id = pm.get("id") or f"{pm.get('grup_no')}_{pm.get('mac_no')}"
                     existing_matches_map[m_id] = pm
@@ -463,12 +462,7 @@ def run_kadinlar_1_lig_scraper():
         "tum_takimlar": all_teams,
     }
 
-    synced_matches_count = sum(1 for m in all_matches if m.get("volleybox", {}).get("synced"))
-    if synced_matches_count > 0:
-        payload["metadata"]["volleybox_synced_matches"] = synced_matches_count
-        payload["metadata"]["volleybox_sync_updated_at"] = prev_sync_updated_at or datetime.now().isoformat()
-    
-    atomic_write_json(OUTPUT_FILE, payload)
+    write_tvf_snapshot(OUTPUT_FILE, prev_data, payload)
     print(f"\n🎉 Kadınlar 1. Ligi verisi kaydedildi -> {OUTPUT_FILE}")
     return True
 
