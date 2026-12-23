@@ -11,6 +11,7 @@ import re
 import json
 import time
 from datetime import datetime
+from pathlib import Path
 
 # Windows terminal UTF-8 encoding support
 if hasattr(sys.stdout, "reconfigure"):
@@ -291,7 +292,7 @@ def match_volleybox(tvf_name, vb_dict):
 
     return None, None
 
-def run_kadinlar_2_lig_scraper(silent: bool = False):
+def run_kadinlar_2_lig_scraper(silent: bool = False, sync_volleybox: bool = True):
     def log(msg):
         if not silent:
             print(msg)
@@ -449,9 +450,12 @@ def run_kadinlar_2_lig_scraper(silent: bool = False):
                 logo_val = m_info.get("local_logo") or m_info.get("logo_url")
             else:
                 # 2. Canlı Volleybox fuzzy matching fallback (yalnızca eşleşmeyen takım varsa çek)
-                if vb_teams is None:
-                    vb_teams = fetch_volleybox_teams()
-                vb_url, vb_name = match_volleybox(t_name, vb_teams)
+                if sync_volleybox:
+                    if vb_teams is None:
+                        vb_teams = fetch_volleybox_teams()
+                    vb_url, vb_name = match_volleybox(t_name, vb_teams)
+                else:
+                    vb_url, vb_name = None, None
                 logo_val = None
 
             t["volleybox_url"] = vb_url
@@ -478,10 +482,12 @@ def run_kadinlar_2_lig_scraper(silent: bool = False):
 
     # Önceki dosyadan Volleybox maç senkronizasyon verilerini koru (GitHub Actions veya periyodik cronlarda kaybolmasın)
     existing_matches_map = {}
+    prev_sync_updated_at = None
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r", encoding="utf-8") as ef:
                 prev_data = json.load(ef)
+                prev_sync_updated_at = prev_data.get("metadata", {}).get("volleybox_sync_updated_at")
                 for pm in prev_data.get("tum_maclar", []):
                     m_id = pm.get("id") or f"{pm.get('grup_no')}_{pm.get('mac_no')}"
                     existing_matches_map[m_id] = pm
@@ -571,7 +577,8 @@ def run_kadinlar_2_lig_scraper(silent: bool = False):
     synced_matches_count = sum(1 for m in all_matches if m.get("volleybox", {}).get("synced"))
     if synced_matches_count > 0:
         payload_data["metadata"]["volleybox_synced_matches"] = synced_matches_count
-        payload_data["metadata"]["volleybox_sync_updated_at"] = datetime.now().isoformat()
+        if prev_sync_updated_at:
+            payload_data["metadata"]["volleybox_sync_updated_at"] = prev_sync_updated_at
 
     atomic_write_json(OUTPUT_FILE, payload_data, ensure_ascii=False, indent=2, min_keys=["gruplar", "metadata"])
 
@@ -596,17 +603,18 @@ def run_kadinlar_2_lig_scraper(silent: bool = False):
 
     return payload_data
 
-def main():
-    run_kadinlar_2_lig_scraper(silent=False)
-    try:
-        from scripts.sync_volleybox_matches import sync_kadinlar_2_lig_matches
-        from pathlib import Path
-        print("\n🏐 Volleybox Kadınlar 2. Ligi maçları doğrulanıyor...")
-        k2_path = Path(OUTPUT_FILE)
-        sync_kadinlar_2_lig_matches(k2_path, {}, {})
-    except Exception as e:
-        print(f"Volleybox doğrulaması atlandı: {e}")
+def main(sync_volleybox: bool = True):
+    payload = run_kadinlar_2_lig_scraper(silent=False, sync_volleybox=sync_volleybox)
+    if not payload:
+        return False
+    if sync_volleybox:
+        try:
+            from scripts.sync_volleybox_matches import sync_kadinlar_2_lig_matches
+            sync_kadinlar_2_lig_matches(Path(OUTPUT_FILE), {}, {})
+        except Exception as e:
+            print(f"Volleybox sync skipped: {e}")
+    return True
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(0 if main() else 1)
 

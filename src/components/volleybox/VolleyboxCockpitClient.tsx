@@ -77,6 +77,8 @@ interface VolleyboxCockpitClientProps {
   initialWorkbenchData?: VolleyboxWorkbenchData;
   unmappedTeams: UnmappedTeamItem[];
   updatedAtByLeague: Partial<Record<CockpitLeagueKey, string>>;
+  volleyboxUpdatedAtByLeague?: Partial<Record<CockpitLeagueKey, string>>;
+  missingFixtures?: {league: string; id: string; title: string; date: string; url: string | null}[];
   tournamentUrlsByLeague?: Partial<Record<CockpitLeagueKey, string>>;
 }
 
@@ -95,6 +97,8 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
   initialWorkbenchData,
   unmappedTeams,
   updatedAtByLeague,
+  volleyboxUpdatedAtByLeague = {},
+  missingFixtures = [],
   tournamentUrlsByLeague = { sultanlar: "", "1-lig": "", "2-lig": "" },
 }) => {
   const [leagueFilter, setLeagueFilter] = useState<"all" | CockpitLeagueKey>("all");
@@ -117,7 +121,7 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
       }
       const params = new URLSearchParams(window.location.search);
       const lig = params.get("lig");
-      if (lig === "sultanlar" || lig === "1-lig" || lig === "2-lig" || lig === "all") {
+      if (lig === "sultanlar" || lig === "1-lig" || lig === "2-lig" || lig === "efeler" || lig === "erkekler-1-lig" || lig === "erkekler-2-lig" || lig === "all") {
         setLeagueFilter(lig);
       }
       const view = params.get("gorunum");
@@ -293,9 +297,16 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
                 TVF → Volleybox Maç Giriş Kokpiti
               </h1>
               <span className="text-[11px] text-ink-3 tabular-nums">
-                Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · Efeler {updatedAtByLeague["efeler"] || "-"} · K. 1. Lig {updatedAtByLeague["1-lig"] || "-"} · K. 2. Lig {updatedAtByLeague["2-lig"] || "-"} · E. 1. Lig {updatedAtByLeague["erkekler-1-lig"] || "-"} · E. 2. Lig {updatedAtByLeague["erkekler-2-lig"] || "-"}
+                TVF: Sultanlar {updatedAtByLeague["sultanlar"] || "-"} · Efeler {updatedAtByLeague["efeler"] || "-"} · K. 1. Lig {updatedAtByLeague["1-lig"] || "-"} · K. 2. Lig {updatedAtByLeague["2-lig"] || "-"} · E. 1. Lig {updatedAtByLeague["erkekler-1-lig"] || "-"} · E. 2. Lig {updatedAtByLeague["erkekler-2-lig"] || "-"}
               </span>
             </div>
+            <details className="text-xs text-amber-300">
+              <summary className="cursor-pointer">Volleybox son kontrol tarihleri · Excel öncesi eşleşmeleri doğrula</summary>
+              <p className="mt-1">TVF güncel olsa bile Volleybox verisi eski olabilir. Eşleşme bulunmaması maçın Volleybox’ta kesinlikle olmadığı anlamına gelmez.</p>
+              {Object.entries(volleyboxUpdatedAtByLeague).map(([key, date]) => (
+                <div key={key}>{key}: {date ? date.slice(0, 16).replace("T", " ") : "Doğrulanmadı"}</div>
+              ))}
+            </details>
             {leagueMatchesLinks.length > 0 && (
               <div className="flex flex-wrap items-center gap-1.5">
                 {leagueMatchesLinks.map((lnk) => (
@@ -405,6 +416,15 @@ export const VolleyboxCockpitClient: React.FC<VolleyboxCockpitClientProps> = ({
         </div>
 
         {/* Ana İçerik + Opsiyonel Masaüstü Maç İnceleme Paneli */}
+        {missingFixtures.length > 0 && (
+          <details className="rounded-xl border border-amber-500/50 p-3 text-xs text-amber-300">
+            <summary className="cursor-pointer font-semibold">TVF fikstüründe artık görünmeyen maçlar ({missingFixtures.length})</summary>
+            <p className="mt-2">Bu maçların Volleybox bağlantısı korunur; silme veya Excel import işlemi otomatik yapılmaz. Resmî durumu kontrol edin.</p>
+            <ul className="mt-2 space-y-2">
+              {missingFixtures.map(m => <li key={m.league + m.id}>{m.league} · {m.date} · {m.title}{m.url && <> · <a href={m.url} target="_blank" rel="noopener noreferrer" className="underline">Volleybox</a></>}</li>)}
+            </ul>
+          </details>
+        )}
         <div className={selectedMatch ? "grid grid-cols-1 lg:grid-cols-12 gap-4 items-start" : ""}>
           <div className={selectedMatch ? "lg:col-span-8 xl:col-span-8 min-w-0 space-y-4" : "space-y-4"}>
             {activeView === "workbench" && (

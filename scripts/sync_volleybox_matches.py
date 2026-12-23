@@ -1137,7 +1137,12 @@ def sync_league_json_matches(
 
     matches = data.get("tum_maclar", [])
     synced_count = 0
+    retained_count = 0
     total_count = len(matches)
+    reserved_ids = {
+        str(m["volleybox"]["match_id"]) for m in matches
+        if (m.get("volleybox") or {}).get("synced") and (m.get("volleybox") or {}).get("match_id")
+    }
     used_vb_ids = set()
 
     # Takım isimlerine göre hızlı erişim için teams_map
@@ -1182,7 +1187,12 @@ def sync_league_json_matches(
             team_alias_map.setdefault(normalize_name(t_b), set()).add(t_b_obj["volleybox_name"])
             team_alias_map.setdefault(t_b.lower(), set()).add(t_b_obj["volleybox_name"])
 
-        matched_vb = match_tvf_with_vb(tvf_m, vb_matches, team_alias_map, used_vb_ids)
+        previous = m.get("volleybox") or {}
+        previous_id = str(previous.get("match_id") or "")
+        candidates = [vb for vb in vb_matches if
+                      (str(vb["match_id"]) == previous_id if previous.get("synced") and previous_id
+                       else str(vb["match_id"]) not in reserved_ids)]
+        matched_vb = match_tvf_with_vb(tvf_m, candidates, team_alias_map, used_vb_ids)
         if matched_vb:
             ignored_cfg = load_volleybox_ignored()
             if str(m.get("id") or "") in ignored_cfg["ignore_discrepancy"]:
@@ -1207,6 +1217,9 @@ def sync_league_json_matches(
                     m["skor"] = matched_vb.get("score")
                     m["durum"] = "BİTTİ"
             synced_count += 1
+        elif previous.get("synced") and previous_id:
+            synced_count += 1
+            retained_count += 1
         else:
             m["volleybox"] = {
                 "synced": False,
@@ -1236,7 +1249,8 @@ def sync_league_json_matches(
 
     if "metadata" in data:
         data["metadata"]["volleybox_synced_matches"] = synced_count
-        data["metadata"]["volleybox_sync_updated_at"] = datetime.now().isoformat()
+        if retained_count == 0:
+            data["metadata"]["volleybox_sync_updated_at"] = datetime.now().isoformat()
 
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
@@ -1330,10 +1344,29 @@ def main():
     ensure_scraper_dependencies()
     import argparse
     parser = argparse.ArgumentParser(description="TVF - Volleybox Maç Senkronizasyonu")
+    parser.add_argument("--pro", action="store_true", help="Sync only the six professional leagues (authorised access required)")
     parser.add_argument("--city", default=None, help="Belirli bir şehri senkronize et (örn: istanbul, izmir)")
     parser.add_argument("--all", action="store_true", help="Tüm turnuvaları tara (varsayılan: sadece aktif fikstürü olan iller)")
     parser.add_argument("--skip-kadinlar-2-lig", action="store_true", help="Kadınlar 2. Ligi verilerine dokunma")
     args, _ = parser.parse_known_args()
+    if args.pro or (args.city or "").lower() in ("pro", "pro-leagues", "profesyonel"):
+        if os.environ.get("VOLLEYBOX_SYNC_AUTHORIZED", "").lower() != "true":
+            print("Authorised Volleybox access is required. Existing links were not changed.")
+            return
+        jobs = (
+            (sync_sultanlar_ligi_matches, "sultanlar_ligi.json"),
+            (sync_kadinlar_1_lig_matches, "kadinlar_1_lig.json"),
+            (sync_kadinlar_2_lig_matches, "kadinlar_2_lig.json"),
+            (sync_efeler_ligi_matches, "efeler_ligi.json"),
+            (sync_erkekler_1_lig_matches, "erkekler_1_lig.json"),
+            (sync_erkekler_2_lig_matches, "erkekler_2_lig.json"),
+        )
+        for sync, name in jobs:
+            if args.skip_kadinlar_2_lig and name == "kadinlar_2_lig.json":
+                continue
+            synced, total = sync(DATA_DIR / name)
+            print(f"{name}: {synced}/{total}")
+        return
 
     print("\n" + "=" * 75)
     print("🏐 TVF - VOLLEYBOX MAÇ SENKRONİZASYON MOTORU")

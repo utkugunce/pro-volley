@@ -120,6 +120,8 @@ export default function VolleyboxPage() {
     "erkekler-1-lig": "",
     "erkekler-2-lig": "",
   };
+  const missingFixtures: {league: string; id: string; title: string; date: string; url: string | null}[] = [];
+  const volleyboxUpdatedAtByLeague: Partial<Record<CockpitLeagueKey, string>> = {};
   const tournamentUrlsByLeague: Record<CockpitLeagueKey, string> = {
     sultanlar: "",
     efeler: "",
@@ -134,6 +136,11 @@ export default function VolleyboxPage() {
     updatedAtByLeague[ds.key] = meta?.guncellenme_zamani
       ? String(meta.guncellenme_zamani).slice(0, 16).replace("T", " ")
       : "";
+    volleyboxUpdatedAtByLeague[ds.key] = meta?.volleybox_sync_updated_at || "";
+    for (const m of meta?.tvf_missing_fixtures || []) {
+      missingFixtures.push({ league: ds.label, id: m.id, title: m.takim_a + " – " + m.takim_b,
+        date: m.tarih, url: m.volleybox?.url || null });
+    }
     const rawTournamentUrl = meta?.resmi_kaynaklar?.volleybox_turnuva || "";
     const tournamentUrl =
       getVolleyboxTournamentMatchesUrl(ds.canonicalCategory, "Türkiye") ||
@@ -284,6 +291,8 @@ export default function VolleyboxPage() {
       initialWorkbenchData={initialWorkbenchData}
       unmappedTeams={Array.from(unmappedMap.values())}
       updatedAtByLeague={updatedAtByLeague}
+      volleyboxUpdatedAtByLeague={volleyboxUpdatedAtByLeague}
+      missingFixtures={missingFixtures}
       tournamentUrlsByLeague={tournamentUrlsByLeague}
     />
   );

@@ -5,6 +5,9 @@ export interface Kadinlar2LigMetadata {
   sezon: string;
   kategori: string;
   guncellenme_zamani: string;
+  volleybox_sync_updated_at?: string;
+  volleybox_sync_status?: "cached" | "checked";
+  tvf_missing_fixtures?: Kadinlar2LigMatch[];
   toplam_grup_sayisi: number;
   toplam_takim_sayisi: number;
   toplam_mac_sayisi: number;

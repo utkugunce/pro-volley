@@ -24,6 +24,9 @@ const BLOCKED_BOTS = [
 ];
 
 export default function robots(): MetadataRoute.Robots {
+  if (process.env.GITHUB_PAGES === "1") {
+    return { rules: { userAgent: "*", disallow: ["/"] }, sitemap: "https://utkugunce.github.io/pro-volley/sitemap.xml" };
+  }
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://altyapivoleybol.com.tr";
 
   return {
