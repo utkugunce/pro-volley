@@ -2,20 +2,18 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-23T13:21:40.882677",
+    "guncellenme_zamani": "2026-12-23T17:48:31.829378",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 116,
-    "tamamlanan_mac_sayisi": 80,
+    "tamamlanan_mac_sayisi": 82,
     "volleybox_eslesme_sayisi": 14,
     "resmi_kaynaklar": {
       "tvf": "https://tvf.org.tr/lig/erkekler-1-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
-    "volleybox_sync_updated_at": "2026-12-22T13:48:29.489931",
-    "volleybox_synced_matches": 103,
-    "volleybox_sync_status": "cached",
-    "tvf_missing_fixtures": []
+    "volleybox_sync_updated_at": "2026-12-23T17:48:31.978427",
+    "volleybox_synced_matches": 103
   },
   "gruplar": [
     {
@@ -26,17 +24,17 @@
           "sira": 1,
           "takim_id": "2699",
           "takim_adi": "ARKAS SPOR",
-          "o": 12,
-          "g": 12,
+          "o": 13,
+          "g": 13,
           "m": 0,
-          "p": 32,
-          "as": 36,
+          "p": 35,
+          "as": 39,
           "vs": 11,
-          "sav": "3.273",
-          "asp": 1095,
-          "vsp": 947,
+          "sav": "3.545",
+          "asp": 1170,
+          "vsp": 1012,
           "spav": "1.156",
-          "a3_0": 5,
+          "a3_0": 6,
           "a3_1": 3,
           "a3_2": 4,
           "v2_3": 0,
@@ -107,22 +105,22 @@
           "sira": 4,
           "takim_id": "2709",
           "takim_adi": "ŞANLIURFA BÜYÜKŞEHİR BELEDİYE SPOR",
-          "o": 11,
+          "o": 12,
           "g": 8,
-          "m": 3,
+          "m": 4,
           "p": 21,
           "as": 26,
-          "vs": 18,
-          "sav": "1.444",
-          "asp": 1000,
-          "vsp": 915,
-          "spav": "1.093",
+          "vs": 21,
+          "sav": "1.238",
+          "asp": 1065,
+          "vsp": 990,
+          "spav": "1.076",
           "a3_0": 3,
           "a3_1": 1,
           "a3_2": 4,
           "v2_3": 1,
           "v1_3": 0,
-          "v0_3": 2,
+          "v0_3": 3,
           "logo": "https://tvfportal.com/TakimLogo/7722709.png",
           "sezon": "2026-2027",
           "grup_no": 1,
@@ -186,6 +184,33 @@
         },
         {
           "sira": 7,
+          "takim_id": "2704",
+          "takim_adi": "KİLİS GENÇLİK",
+          "o": 12,
+          "g": 7,
+          "m": 5,
+          "p": 20,
+          "as": 27,
+          "vs": 22,
+          "sav": "1.227",
+          "asp": 1102,
+          "vsp": 1026,
+          "spav": "1.074",
+          "a3_0": 3,
+          "a3_1": 1,
+          "a3_2": 3,
+          "v2_3": 2,
+          "v1_3": 2,
+          "v0_3": 1,
+          "logo": "https://tvfportal.com/TakimLogo/7722704.png",
+          "sezon": "2026-2027",
+          "grup_no": 1,
+          "grup_adi": "Genel",
+          "volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
+          "volleybox_name": "Kilis Gençlik Spor"
+        },
+        {
+          "sira": 8,
           "takim_id": "2712",
           "takim_adi": "ÜNSAL GROUP ŞİRAN AKADEMİ",
           "o": 11,
@@ -210,33 +235,6 @@
           "grup_adi": "Genel",
           "volleybox_url": "https://volleybox.net/siran-akademi-spor-kulubu-t11123",
           "volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü"
-        },
-        {
-          "sira": 8,
-          "takim_id": "2704",
-          "takim_adi": "KİLİS GENÇLİK",
-          "o": 11,
-          "g": 6,
-          "m": 5,
-          "p": 18,
-          "as": 24,
-          "vs": 20,
-          "sav": "1.200",
-          "asp": 996,
-          "vsp": 928,
-          "spav": "1.073",
-          "a3_0": 3,
-          "a3_1": 1,
-          "a3_2": 2,
-          "v2_3": 2,
-          "v1_3": 2,
-          "v0_3": 1,
-          "logo": "https://tvfportal.com/TakimLogo/7722704.png",
-          "sezon": "2026-2027",
-          "grup_no": 1,
-          "grup_adi": "Genel",
-          "volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
-          "volleybox_name": "Kilis Gençlik Spor"
         },
         {
           "sira": 9,
@@ -269,20 +267,20 @@
           "sira": 10,
           "takim_id": "2710",
           "takim_adi": "TOKAT BELEDİYE SPOR",
-          "o": 11,
+          "o": 12,
           "g": 5,
-          "m": 6,
-          "p": 16,
-          "as": 23,
-          "vs": 25,
-          "sav": "0.920",
-          "asp": 1060,
-          "vsp": 1073,
-          "spav": "0.988",
+          "m": 7,
+          "p": 17,
+          "as": 25,
+          "vs": 28,
+          "sav": "0.893",
+          "asp": 1158,
+          "vsp": 1179,
+          "spav": "0.982",
           "a3_0": 0,
           "a3_1": 3,
           "a3_2": 2,
-          "v2_3": 3,
+          "v2_3": 4,
           "v1_3": 2,
           "v0_3": 1,
           "logo": "https://tvfportal.com/TakimLogo/7722710.png",
@@ -428,7 +426,8 @@
           "volleybox_name": "SULTANBEYLİ BELEDİYE SPOR"
         }
       ],
-      "mac_sayisi": 116
+      "mac_sayisi": 116,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -436,17 +435,17 @@
       "sira": 1,
       "takim_id": "2699",
       "takim_adi": "ARKAS SPOR",
-      "o": 12,
-      "g": 12,
+      "o": 13,
+      "g": 13,
       "m": 0,
-      "p": 32,
-      "as": 36,
+      "p": 35,
+      "as": 39,
       "vs": 11,
-      "sav": "3.273",
-      "asp": 1095,
-      "vsp": 947,
+      "sav": "3.545",
+      "asp": 1170,
+      "vsp": 1012,
       "spav": "1.156",
-      "a3_0": 5,
+      "a3_0": 6,
       "a3_1": 3,
       "a3_2": 4,
       "v2_3": 0,
@@ -517,22 +516,22 @@
       "sira": 4,
       "takim_id": "2709",
       "takim_adi": "ŞANLIURFA BÜYÜKŞEHİR BELEDİYE SPOR",
-      "o": 11,
+      "o": 12,
       "g": 8,
-      "m": 3,
+      "m": 4,
       "p": 21,
       "as": 26,
-      "vs": 18,
-      "sav": "1.444",
-      "asp": 1000,
-      "vsp": 915,
-      "spav": "1.093",
+      "vs": 21,
+      "sav": "1.238",
+      "asp": 1065,
+      "vsp": 990,
+      "spav": "1.076",
       "a3_0": 3,
       "a3_1": 1,
       "a3_2": 4,
       "v2_3": 1,
       "v1_3": 0,
-      "v0_3": 2,
+      "v0_3": 3,
       "logo": "https://tvfportal.com/TakimLogo/7722709.png",
       "sezon": "2026-2027",
       "grup_no": 1,
@@ -596,6 +595,33 @@
     },
     {
       "sira": 7,
+      "takim_id": "2704",
+      "takim_adi": "KİLİS GENÇLİK",
+      "o": 12,
+      "g": 7,
+      "m": 5,
+      "p": 20,
+      "as": 27,
+      "vs": 22,
+      "sav": "1.227",
+      "asp": 1102,
+      "vsp": 1026,
+      "spav": "1.074",
+      "a3_0": 3,
+      "a3_1": 1,
+      "a3_2": 3,
+      "v2_3": 2,
+      "v1_3": 2,
+      "v0_3": 1,
+      "logo": "https://tvfportal.com/TakimLogo/7722704.png",
+      "sezon": "2026-2027",
+      "grup_no": 1,
+      "grup_adi": "Genel",
+      "volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
+      "volleybox_name": "Kilis Gençlik Spor"
+    },
+    {
+      "sira": 8,
       "takim_id": "2712",
       "takim_adi": "ÜNSAL GROUP ŞİRAN AKADEMİ",
       "o": 11,
@@ -620,33 +646,6 @@
       "grup_adi": "Genel",
       "volleybox_url": "https://volleybox.net/siran-akademi-spor-kulubu-t11123",
       "volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü"
-    },
-    {
-      "sira": 8,
-      "takim_id": "2704",
-      "takim_adi": "KİLİS GENÇLİK",
-      "o": 11,
-      "g": 6,
-      "m": 5,
-      "p": 18,
-      "as": 24,
-      "vs": 20,
-      "sav": "1.200",
-      "asp": 996,
-      "vsp": 928,
-      "spav": "1.073",
-      "a3_0": 3,
-      "a3_1": 1,
-      "a3_2": 2,
-      "v2_3": 2,
-      "v1_3": 2,
-      "v0_3": 1,
-      "logo": "https://tvfportal.com/TakimLogo/7722704.png",
-      "sezon": "2026-2027",
-      "grup_no": 1,
-      "grup_adi": "Genel",
-      "volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
-      "volleybox_name": "Kilis Gençlik Spor"
     },
     {
       "sira": 9,
@@ -679,20 +678,20 @@
       "sira": 10,
       "takim_id": "2710",
       "takim_adi": "TOKAT BELEDİYE SPOR",
-      "o": 11,
+      "o": 12,
       "g": 5,
-      "m": 6,
-      "p": 16,
-      "as": 23,
-      "vs": 25,
-      "sav": "0.920",
-      "asp": 1060,
-      "vsp": 1073,
-      "spav": "0.988",
+      "m": 7,
+      "p": 17,
+      "as": 25,
+      "vs": 28,
+      "sav": "0.893",
+      "asp": 1158,
+      "vsp": 1179,
+      "spav": "0.982",
       "a3_0": 0,
       "a3_1": 3,
       "a3_2": 2,
-      "v2_3": 3,
+      "v2_3": 4,
       "v1_3": 2,
       "v0_3": 1,
       "logo": "https://tvfportal.com/TakimLogo/7722710.png",
@@ -4988,11 +4987,11 @@
       "takim_b_id": "2709",
       "takim_a_logo": "https://tvfportal.com/TakimLogo/7722699.png",
       "takim_b_logo": "https://tvfportal.com/TakimLogo/7722709.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
+      "set_a": "3",
+      "set_b": "0",
+      "skor": "3 - 0",
+      "set_sonuclari": "(25-20) (25-23) (25-22)",
+      "durum": "BİTTİ",
       "mac_durumu_kod": "O",
       "takim_a_volleybox_url": "https://volleybox.net/arkas-spor-kulubu-t1329",
       "takim_b_volleybox_url": "https://volleybox.net/sanlurfa-buyuksehir-belediyespor-t12842",
@@ -5039,11 +5038,11 @@
       "takim_b_id": "2710",
       "takim_a_logo": "https://tvfportal.com/TakimLogo/7722704.png",
       "takim_b_logo": "https://tvfportal.com/TakimLogo/7722710.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
+      "set_a": "3",
+      "set_b": "2",
+      "skor": "3 - 2",
+      "set_sonuclari": "(21-25) (25-16) (20-25) (25-20) (15-12)",
+      "durum": "BİTTİ",
       "mac_durumu_kod": "O",
       "takim_a_volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
       "takim_b_volleybox_url": "https://volleybox.net/tokat-belediye-plevnespor-t1887",
@@ -5720,18 +5719,18 @@
         "guest_name": "TVF Spor Lisesi",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-09",
+        "vb_date": "2027-01-26",
         "vb_time": "14:00",
         "vb_hall": "Şanlıurfa Karşıyaka Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-09",
+          "vb_date": "2027-01-26",
           "vb_time": "14:00",
           "vb_hall": "Şanlıurfa Karşıyaka Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-26 / VB: 2027-01-09)"
+          "details": null
         }
       }
     },
@@ -5771,18 +5770,18 @@
         "guest_name": "Karapınar Anadolu Leoparları Birlik Akademisi SK",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-09",
-        "vb_time": "13:00",
+        "vb_date": "2027-01-27",
+        "vb_time": "18:00",
         "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-09",
-          "vb_time": "13:00",
+          "vb_date": "2027-01-27",
+          "vb_time": "18:00",
           "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-27 / VB: 2027-01-09) | Saat Değişti (TVF: 18:00 / VB: 13:00)"
+          "details": null
         }
       }
     },
@@ -6026,18 +6025,18 @@
         "guest_name": "Tokat Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-17",
+        "vb_date": "2027-01-26",
         "vb_time": "15:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-17",
+          "vb_date": "2027-01-26",
           "vb_time": "15:00",
           "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": "Tarih Değişti (TVF: 2027-01-26 / VB: 2027-01-17)"
+          "details": null
         }
       }
     },
@@ -6077,18 +6076,18 @@
         "guest_name": "Ziraat Bankkart II",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-16",
-        "vb_time": "14:00",
+        "vb_date": "2027-02-02",
+        "vb_time": "16:00",
         "vb_hall": "18 Temmuz Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-16",
-          "vb_time": "14:00",
+          "vb_date": "2027-02-02",
+          "vb_time": "16:00",
           "vb_hall": "18 Temmuz Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-02 / VB: 2027-01-16) | Saat Değişti (TVF: 16:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -6119,7 +6118,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/ziraat-bankas-1-lig-t11537",
       "takim_b_volleybox_url": "https://volleybox.net/arkas-spor-kulubu-t1329",
       "takim_a_volleybox_name": "Ziraat Bankkart II",
-      "takim_b_volleybox_name": "Arkas Spor"
+      "takim_b_volleybox_name": "Arkas Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m125_2712_2711",
@@ -6148,7 +6162,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/siran-akademi-spor-kulubu-t11123",
       "takim_b_volleybox_url": "https://volleybox.net/tvf-spor-lisesi-t6549",
       "takim_a_volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü",
-      "takim_b_volleybox_name": "TVF Spor Lisesi"
+      "takim_b_volleybox_name": "TVF Spor Lisesi",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m122_2701_2700",
@@ -6177,7 +6206,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/fenerbahce-ll-t16956",
       "takim_b_volleybox_url": "https://volleybox.net/duzce-belediyesi-spor-akademisi-t27015",
       "takim_a_volleybox_name": "Fenerbahçe Medicana II",
-      "takim_b_volleybox_name": "Düzce Belediyesi Spor Akademisi"
+      "takim_b_volleybox_name": "Düzce Belediyesi Spor Akademisi",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m120_2704_2703",
@@ -6206,7 +6250,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
       "takim_b_volleybox_url": "https://volleybox.net/alba-voleybol-kulubu-t24567",
       "takim_a_volleybox_name": "Kilis Gençlik Spor",
-      "takim_b_volleybox_name": "Karapınar Anadolu Leoparları Birlik Akademisi SK"
+      "takim_b_volleybox_name": "Karapınar Anadolu Leoparları Birlik Akademisi SK",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m121_2709_2705",
@@ -6235,7 +6294,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/sanlurfa-buyuksehir-belediyespor-t12842",
       "takim_b_volleybox_url": "https://volleybox.net/kocaeli-buyuksehir-belediye-kagtspor-t10477",
       "takim_a_volleybox_name": "Şanlıurfa Büyükşehir Belediyespor",
-      "takim_b_volleybox_name": "Kocaeli Büyükşehir Belediye Kağıtspor"
+      "takim_b_volleybox_name": "Kocaeli Büyükşehir Belediye Kağıtspor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m126_2710_2707",
@@ -6264,7 +6338,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/tokat-belediye-plevnespor-t1887",
       "takim_b_volleybox_url": "https://volleybox.net/niksar-belediyesi-t2437",
       "takim_a_volleybox_name": "Tokat Belediyespor",
-      "takim_b_volleybox_name": "Niksar Belediyespor"
+      "takim_b_volleybox_name": "Niksar Belediyespor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m131_2702_2712",
@@ -6293,7 +6382,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/galatasaray-ll-t25101",
       "takim_b_volleybox_url": "https://volleybox.net/siran-akademi-spor-kulubu-t11123",
       "takim_a_volleybox_name": "Galatasaray ll",
-      "takim_b_volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü"
+      "takim_b_volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m133_2711_2710",
@@ -6322,7 +6426,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/tvf-spor-lisesi-t6549",
       "takim_b_volleybox_url": "https://volleybox.net/tokat-belediye-plevnespor-t1887",
       "takim_a_volleybox_name": "TVF Spor Lisesi",
-      "takim_b_volleybox_name": "Tokat Belediyespor"
+      "takim_b_volleybox_name": "Tokat Belediyespor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m128_2700_2704",
@@ -6351,7 +6470,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/duzce-belediyesi-spor-akademisi-t27015",
       "takim_b_volleybox_url": "https://volleybox.net/kilis-genclik-t20873",
       "takim_a_volleybox_name": "Düzce Belediyesi Spor Akademisi",
-      "takim_b_volleybox_name": "Kilis Gençlik Spor"
+      "takim_b_volleybox_name": "Kilis Gençlik Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m130_2699_2701",
@@ -6380,7 +6514,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/arkas-spor-kulubu-t1329",
       "takim_b_volleybox_url": "https://volleybox.net/fenerbahce-ll-t16956",
       "takim_a_volleybox_name": "Arkas Spor",
-      "takim_b_volleybox_name": "Fenerbahçe Medicana II"
+      "takim_b_volleybox_name": "Fenerbahçe Medicana II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m127_2706_2709",
@@ -6409,7 +6558,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/melikgazi-belediyespor-t3019",
       "takim_b_volleybox_url": "https://volleybox.net/sanlurfa-buyuksehir-belediyespor-t12842",
       "takim_a_volleybox_name": "Melikgazi Belediyespor",
-      "takim_b_volleybox_name": "Şanlıurfa Büyükşehir Belediyespor"
+      "takim_b_volleybox_name": "Şanlıurfa Büyükşehir Belediyespor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m132_2707_2713",
@@ -6438,7 +6602,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/niksar-belediyesi-t2437",
       "takim_b_volleybox_url": "https://volleybox.net/ziraat-bankas-1-lig-t11537",
       "takim_a_volleybox_name": "Niksar Belediyespor",
-      "takim_b_volleybox_name": "Ziraat Bankkart II"
+      "takim_b_volleybox_name": "Ziraat Bankkart II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e1l_m140_2713_2711",
@@ -6467,7 +6646,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/ziraat-bankas-1-lig-t11537",
       "takim_b_volleybox_url": "https://volleybox.net/tvf-spor-lisesi-t6549",
       "takim_a_volleybox_name": "Ziraat Bankkart II",
-      "takim_b_volleybox_name": "TVF Spor Lisesi"
+      "takim_b_volleybox_name": "TVF Spor Lisesi",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ]
 }

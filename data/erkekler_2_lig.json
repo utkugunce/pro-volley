@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-23T13:21:45.557562",
+    "guncellenme_zamani": "2026-12-23T17:48:36.674560",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
     "toplam_mac_sayisi": 401,
@@ -12,215 +12,8 @@
       "tvf": "https://tvf.org.tr/lig/erkekler-2-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
     },
-    "volleybox_sync_updated_at": "2026-12-22T13:49:26.604265",
-    "volleybox_synced_matches": 372,
-    "volleybox_sync_status": "cached",
-    "tvf_missing_fixtures": [
-      {
-        "id": "e2l_g3_m103_2746_2741",
-        "mac_no": "103",
-        "grup_no": 3,
-        "grup_adi": "Grup 3",
-        "hafta": 18,
-        "devre": 2,
-        "tarih": "10.01.2027",
-        "gun": "PAZAR",
-        "saat": "16:00",
-        "sehir": "ANKARA",
-        "salon": "TVF BEŞTEPE VOLEYBOL SALONU",
-        "takim_a": "MALİYE VOLEYBOL",
-        "takim_b": "KASTAMONU YURDUM GENÇLİK SPOR",
-        "takim_a_id": "2746",
-        "takim_b_id": "2741",
-        "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "set_a": "",
-        "set_b": "",
-        "skor": "- : -",
-        "set_sonuclari": "",
-        "durum": "OYNANACAK",
-        "mac_durumu_kod": "O",
-        "takim_a_volleybox_url": "https://volleybox.net/maliye-ihtisas-t15187",
-        "takim_b_volleybox_url": "https://volleybox.net/kastamonu-yurdum-genclik-spor-kulubu-t30651",
-        "takim_a_volleybox_name": "Maliye Voleybol SK",
-        "takim_b_volleybox_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-        "volleybox": {
-          "synced": true,
-          "match_id": "428236",
-          "url": "https://volleybox.net/tr/maliye-ihtisas-sk-kastamonu-yurdum-genclik-spor-kulubu-c428236",
-          "host_name": "Maliye Voleybol SK",
-          "guest_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-          "score": null,
-          "has_score": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "16:00",
-          "vb_hall": "TVF Beştepe Voleybol Salonu",
-          "discrepancy": {
-            "has_diff": false,
-            "date_diff": false,
-            "time_diff": false,
-            "hall_diff": false,
-            "vb_date": "2027-01-10",
-            "vb_time": "16:00",
-            "vb_hall": "TVF Beştepe Voleybol Salonu",
-            "details": null
-          }
-        }
-      },
-      {
-        "id": "e2l_g3_m109_2741_2735",
-        "mac_no": "109",
-        "grup_no": 3,
-        "grup_adi": "Grup 3",
-        "hafta": 19,
-        "devre": 2,
-        "tarih": "17.01.2027",
-        "gun": "PAZAR",
-        "saat": "16:00",
-        "sehir": "KASTAMONU",
-        "salon": "HÜSNÜ TANDOĞAN SPOR SALONU",
-        "takim_a": "KASTAMONU YURDUM GENÇLİK SPOR",
-        "takim_b": "HALKBANK",
-        "takim_a_id": "2741",
-        "takim_b_id": "2735",
-        "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "set_a": "",
-        "set_b": "",
-        "skor": "- : -",
-        "set_sonuclari": "",
-        "durum": "OYNANACAK",
-        "mac_durumu_kod": "O",
-        "takim_a_volleybox_url": "https://volleybox.net/kastamonu-yurdum-genclik-spor-kulubu-t30651",
-        "takim_b_volleybox_url": "https://volleybox.net/halkbank-ll-t14027",
-        "takim_a_volleybox_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-        "takim_b_volleybox_name": "Halkbank Spor Kulübü ll",
-        "volleybox": {
-          "synced": true,
-          "match_id": "444855",
-          "url": "https://volleybox.net/tr/kastamonu-yurdum-genclik-spor-kulubu-halkbank-spor-kulubu-ll-c444855",
-          "host_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-          "guest_name": "Halkbank Spor Kulübü ll",
-          "score": null,
-          "has_score": false,
-          "vb_date": "2027-01-17",
-          "vb_time": "16:00",
-          "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-          "discrepancy": {
-            "has_diff": false,
-            "date_diff": false,
-            "time_diff": false,
-            "hall_diff": false,
-            "vb_date": "2027-01-17",
-            "vb_time": "16:00",
-            "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-            "details": null
-          }
-        }
-      },
-      {
-        "id": "e2l_g3_m91_2753_2741",
-        "mac_no": "91",
-        "grup_no": 3,
-        "grup_adi": "Grup 3",
-        "hafta": 16,
-        "devre": 2,
-        "tarih": "27.12.2026",
-        "gun": "PAZAR",
-        "saat": "16:00",
-        "sehir": "KONYA",
-        "salon": "SEYDİŞEHİR-ATATÜRK SPOR SALONU",
-        "takim_a": "SEYDİŞEHİR CİMNASTİK BELEDİYE SPOR",
-        "takim_b": "KASTAMONU YURDUM GENÇLİK SPOR",
-        "takim_a_id": "2753",
-        "takim_b_id": "2741",
-        "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "set_a": "",
-        "set_b": "",
-        "skor": "- : -",
-        "set_sonuclari": "",
-        "durum": "OYNANACAK",
-        "mac_durumu_kod": "O",
-        "takim_a_volleybox_url": "https://volleybox.net/seydisehir-cimnastik-spor-t36424",
-        "takim_b_volleybox_url": "https://volleybox.net/kastamonu-yurdum-genclik-spor-kulubu-t30651",
-        "takim_a_volleybox_name": "Seydişehir Cimnastik Belediyespor Kulübü",
-        "takim_b_volleybox_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-        "volleybox": {
-          "synced": true,
-          "match_id": "422154",
-          "url": "https://volleybox.net/tr/seydisehir-cimnastik-spor-kastamonu-yurdum-genclik-spor-kulubu-c422154",
-          "host_name": "Seydişehir Cimnastik Belediyespor Kulübü",
-          "guest_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-          "score": null,
-          "has_score": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "16:00",
-          "vb_hall": "Seydişehir Atatürk Spor Salonu",
-          "discrepancy": {
-            "has_diff": false,
-            "date_diff": false,
-            "time_diff": false,
-            "hall_diff": false,
-            "vb_date": "2026-12-27",
-            "vb_time": "16:00",
-            "vb_hall": "Seydişehir Atatürk Spor Salonu",
-            "details": null
-          }
-        }
-      },
-      {
-        "id": "e2l_g3_m97_2741_2759",
-        "mac_no": "97",
-        "grup_no": 3,
-        "grup_adi": "Grup 3",
-        "hafta": 17,
-        "devre": 2,
-        "tarih": "03.01.2027",
-        "gun": "PAZAR",
-        "saat": "16:00",
-        "sehir": "KASTAMONU",
-        "salon": "HÜSNÜ TANDOĞAN SPOR SALONU",
-        "takim_a": "KASTAMONU YURDUM GENÇLİK SPOR",
-        "takim_b": "YEDİDAĞ SPOR",
-        "takim_a_id": "2741",
-        "takim_b_id": "2759",
-        "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-        "set_a": "",
-        "set_b": "",
-        "skor": "- : -",
-        "set_sonuclari": "",
-        "durum": "OYNANACAK",
-        "mac_durumu_kod": "O",
-        "takim_a_volleybox_url": "https://volleybox.net/kastamonu-yurdum-genclik-spor-kulubu-t30651",
-        "takim_b_volleybox_url": "https://volleybox.net/yedidagspor-t30862",
-        "takim_a_volleybox_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-        "takim_b_volleybox_name": "Yedidağ Spor Kulübü",
-        "volleybox": {
-          "synced": true,
-          "match_id": "427941",
-          "url": "https://volleybox.net/tr/kastamonu-yurdum-genclik-spor-kulubu-yedidag-spor-kulubu-c427941",
-          "host_name": "Kastamonu Yurdum Gençlik Spor Kulübü",
-          "guest_name": "Yedidağ Spor Kulübü",
-          "score": null,
-          "has_score": false,
-          "vb_date": "2027-01-03",
-          "vb_time": "16:00",
-          "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-          "discrepancy": {
-            "has_diff": false,
-            "date_diff": false,
-            "time_diff": false,
-            "hall_diff": false,
-            "vb_date": "2027-01-03",
-            "vb_time": "16:00",
-            "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-            "details": null
-          }
-        }
-      }
-    ]
+    "volleybox_sync_updated_at": "2026-12-23T17:48:37.158158",
+    "volleybox_synced_matches": 372
   },
   "gruplar": [
     {
@@ -525,7 +318,8 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 91
+      "mac_sayisi": 91,
+      "fikstur": []
     },
     {
       "grup_no": 2,
@@ -856,7 +650,8 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 120
+      "mac_sayisi": 120,
+      "fikstur": []
     },
     {
       "grup_no": 3,
@@ -1187,7 +982,8 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 97
+      "mac_sayisi": 97,
+      "fikstur": []
     },
     {
       "grup_no": 4,
@@ -1410,7 +1206,8 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 54
+      "mac_sayisi": 54,
+      "fikstur": []
     },
     {
       "grup_no": 5,
@@ -1606,7 +1403,8 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 39
+      "mac_sayisi": 39,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -6976,18 +6774,18 @@
         "guest_name": "Karacabey Belediye Spor",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "16:00",
+        "vb_date": "2027-01-26",
+        "vb_time": "17:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "16:00",
+          "vb_date": "2027-01-26",
+          "vb_time": "17:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-26 / VB: 2027-01-02) | Saat Değişti (TVF: 17:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -7324,7 +7122,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/milas-belediye-spor-t6583",
       "takim_b_volleybox_url": "https://volleybox.net/negol-belediyesi-t1556",
       "takim_a_volleybox_name": "Milas Belediyespor",
-      "takim_b_volleybox_name": "İnegöl Belediyespor"
+      "takim_b_volleybox_name": "İnegöl Belediyespor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g1_m95_2717_2763",
@@ -7362,18 +7175,18 @@
         "guest_name": "Isparta Yıldız Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-16",
-        "vb_time": "16:00",
+        "vb_date": "2027-02-02",
+        "vb_time": "17:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-16",
-          "vb_time": "16:00",
+          "vb_date": "2027-02-02",
+          "vb_time": "17:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-02 / VB: 2027-01-16) | Saat Değişti (TVF: 17:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -7404,7 +7217,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/isparta-yldz-spor-kulubu-t36281",
       "takim_b_volleybox_url": "https://volleybox.net/acpayam-genclik-ve-spor-lce-mudurlugu-sk-t36266",
       "takim_a_volleybox_name": "Isparta Yıldız Spor Kulübü",
-      "takim_b_volleybox_name": "Arslan İnşaat Acıpayam Gençlik Spor Kulübü"
+      "takim_b_volleybox_name": "Arslan İnşaat Acıpayam Gençlik Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g1_m97_2733_2747",
@@ -7433,7 +7261,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/guner-karakaya-spor-kulubu-t36414",
       "takim_b_volleybox_url": "https://volleybox.net/milas-belediye-spor-t6583",
       "takim_a_volleybox_name": "Güner Karakaya Spor Kulübü",
-      "takim_b_volleybox_name": "Milas Belediyespor"
+      "takim_b_volleybox_name": "Milas Belediyespor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g1_m99_2737_2717",
@@ -7462,7 +7305,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/negol-belediyesi-t1556",
       "takim_b_volleybox_url": "https://volleybox.net/arkas-spor-izmir-ii-t11562",
       "takim_a_volleybox_name": "İnegöl Belediyespor",
-      "takim_b_volleybox_name": "Arkas Spor Kulübü II"
+      "takim_b_volleybox_name": "Arkas Spor Kulübü II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g1_m96_2740_2722",
@@ -7491,7 +7349,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/karacabey-belediyesi-spor-t10962",
       "takim_b_volleybox_url": "https://volleybox.net/bursa-voleybol-spor-kulubu-t45603",
       "takim_a_volleybox_name": "Karacabey Belediye Spor",
-      "takim_b_volleybox_name": "Bursa Voleybol Spor Kulübü"
+      "takim_b_volleybox_name": "Bursa Voleybol Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m4_2725_2716",
@@ -13232,7 +13105,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/cerkezkoy-voleybol-akademi-t36415",
       "takim_b_volleybox_url": "https://volleybox.net/esenler-belediye-spor-t36288",
       "takim_a_volleybox_name": "Çerkezköy Voleybol Akademi Spor Kulübü",
-      "takim_b_volleybox_name": "Esenler Belediye Spor Kulübü"
+      "takim_b_volleybox_name": "Esenler Belediye Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m113_2716_2745",
@@ -13261,7 +13149,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/arges-spor-t36417",
       "takim_b_volleybox_url": "https://volleybox.net/luleburgaz-akademi-spor-t45621",
       "takim_a_volleybox_name": "Arges Voleybol Spor Kulübü",
-      "takim_b_volleybox_name": "Lüleburgaz Akademi Spor"
+      "takim_b_volleybox_name": "Lüleburgaz Akademi Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m115_2725_2724",
@@ -13290,7 +13193,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/dogu-akademi-spor-t23290",
       "takim_b_volleybox_url": "https://volleybox.net/cerkezkoy-voleybol-akademi-t36415",
       "takim_a_volleybox_name": "Süreyyapaşa Doğu Akademi Spor Kulübü",
-      "takim_b_volleybox_name": "Çerkezköy Voleybol Akademi Spor Kulübü"
+      "takim_b_volleybox_name": "Çerkezköy Voleybol Akademi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m116_2739_2729",
@@ -13319,7 +13237,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/stanbul-voleybol-kulubu-t10955",
       "takim_b_volleybox_url": "https://volleybox.net/esenler-belediye-spor-t36288",
       "takim_a_volleybox_name": "İstanbul Voleybol Kulübü",
-      "takim_b_volleybox_name": "Esenler Belediye Spor Kulübü"
+      "takim_b_volleybox_name": "Esenler Belediye Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m117_2736_2730",
@@ -13348,7 +13281,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/bb-spor-kulubu-ii-t45617",
       "takim_b_volleybox_url": "https://volleybox.net/fenerbahce-iii-t41980",
       "takim_a_volleybox_name": "İBB Spor Kulübü II",
-      "takim_b_volleybox_name": "Fenerbahçe Medicana III"
+      "takim_b_volleybox_name": "Fenerbahçe Medicana III",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m118_2745_2750",
@@ -13377,7 +13325,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/luleburgaz-akademi-spor-t45621",
       "takim_b_volleybox_url": "https://volleybox.net/oguz-canpolat-anadolu-lisesi-spor-kulubu-t45618",
       "takim_a_volleybox_name": "Lüleburgaz Akademi Spor",
-      "takim_b_volleybox_name": "Oğuz Canpolat Anadolu Lisesi Spor Kulübü"
+      "takim_b_volleybox_name": "Oğuz Canpolat Anadolu Lisesi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m120_2732_2716",
@@ -13406,7 +13369,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/golcuk-belediye-spor-kulubu-t25281",
       "takim_b_volleybox_url": "https://volleybox.net/arges-spor-t36417",
       "takim_a_volleybox_name": "Gölcük Belediye Spor Kulübü",
-      "takim_b_volleybox_name": "Arges Voleybol Spor Kulübü"
+      "takim_b_volleybox_name": "Arges Voleybol Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g2_m119_2727_2731",
@@ -13435,7 +13413,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/erenler-anadolu-voleybol-spor-kulubu-t45636",
       "takim_b_volleybox_url": "https://volleybox.net/gebze-genclik-ve-spor-lce-mudurlugu-spor-kulubu-t45623",
       "takim_a_volleybox_name": "Erenler Anadolu Voleybol Spor Kulübü",
-      "takim_b_volleybox_name": "Gebze Gençlik Voleybol Kulübü"
+      "takim_b_volleybox_name": "Gebze Gençlik Voleybol Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g3_m6_2746_2759",
@@ -17655,18 +17648,18 @@
         "guest_name": "Halkbank Spor Kulübü ll",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "18:00",
+        "vb_date": "2027-01-03",
+        "vb_time": "14:00",
         "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "18:00",
+          "vb_date": "2027-01-03",
+          "vb_time": "14:00",
           "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02) | Saat Değişti (TVF: 14:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -18105,7 +18098,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/ankara-barosu-t20087",
       "takim_b_volleybox_url": "https://volleybox.net/halkbank-ll-t14027",
       "takim_a_volleybox_name": "Ankara Barosu Spor Kulübü",
-      "takim_b_volleybox_name": "Halkbank Spor Kulübü ll"
+      "takim_b_volleybox_name": "Halkbank Spor Kulübü ll",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g3_m117_2746_2720",
@@ -18134,7 +18142,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/maliye-ihtisas-t15187",
       "takim_b_volleybox_url": "https://volleybox.net/baskent-besiktasllar-spor-kulubu-t35359",
       "takim_a_volleybox_name": "Maliye Voleybol SK",
-      "takim_b_volleybox_name": "Başkent Beşiktaşlılar Spor Kulübü"
+      "takim_b_volleybox_name": "Başkent Beşiktaşlılar Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g3_m118_2748_2759",
@@ -18163,7 +18186,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/cankr-birlik-spor-t19527",
       "takim_b_volleybox_url": "https://volleybox.net/yedidagspor-t30862",
       "takim_a_volleybox_name": "MSA Group Çankırı Birlik Spor",
-      "takim_b_volleybox_name": "Yedidağ Spor Kulübü"
+      "takim_b_volleybox_name": "Yedidağ Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g3_m119_2753_2744",
@@ -18192,7 +18230,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/seydisehir-cimnastik-spor-t36424",
       "takim_b_volleybox_url": "https://volleybox.net/konya-bbsk-t2986",
       "takim_a_volleybox_name": "Seydişehir Cimnastik Belediyespor Kulübü",
-      "takim_b_volleybox_name": "Konya Büyükşehir Belediyesi Spor Kulübü"
+      "takim_b_volleybox_name": "Konya Büyükşehir Belediyesi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g3_m122_2720_2757",
@@ -18221,7 +18274,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/baskent-besiktasllar-spor-kulubu-t35359",
       "takim_b_volleybox_url": "https://volleybox.net/tvf-spor-lisesi-ii-t41432",
       "takim_a_volleybox_name": "Başkent Beşiktaşlılar Spor Kulübü",
-      "takim_b_volleybox_name": "TVF Spor Lisesi II"
+      "takim_b_volleybox_name": "TVF Spor Lisesi II",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g3_m123_2735_2748",
@@ -18250,7 +18318,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/halkbank-ll-t14027",
       "takim_b_volleybox_url": "https://volleybox.net/cankr-birlik-spor-t19527",
       "takim_a_volleybox_name": "Halkbank Spor Kulübü ll",
-      "takim_b_volleybox_name": "MSA Group Çankırı Birlik Spor"
+      "takim_b_volleybox_name": "MSA Group Çankırı Birlik Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m3_2718_2752",
@@ -20676,7 +20759,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/sivas-oncu-spor-t36378",
       "takim_b_volleybox_url": "https://volleybox.net/sivas-pars-volley-t45637",
       "takim_a_volleybox_name": "Sivas Öncü Spor",
-      "takim_b_volleybox_name": "Buff Gym Sivas Pars Akademi Spor Kulübü"
+      "takim_b_volleybox_name": "Buff Gym Sivas Pars Akademi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m50_2721_2726",
@@ -20705,7 +20803,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/bingol-spor-lisesi-t36418",
       "takim_b_volleybox_url": "https://volleybox.net/elazg-genclik-ve-spor-l-mudurlugu-sk-t36272",
       "takim_a_volleybox_name": "Bingöl Spor Lisesi Spor Kulübü",
-      "takim_b_volleybox_name": "Elazığ Gençlik Ve Spor İl Müdürlüğü SK"
+      "takim_b_volleybox_name": "Elazığ Gençlik Ve Spor İl Müdürlüğü SK",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m51_2728_2755",
@@ -20734,7 +20847,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/erzurum-spor-lisesi-spor-kulubu-t22793",
       "takim_b_volleybox_url": "https://volleybox.net/sivas-oncu-spor-t36378",
       "takim_a_volleybox_name": "Erzurum Spor Lisesi Spor Kulübü",
-      "takim_b_volleybox_name": "Sivas Öncü Spor"
+      "takim_b_volleybox_name": "Sivas Öncü Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m52_2751_2718",
@@ -20763,7 +20891,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/sivas-pars-volley-t45637",
       "takim_b_volleybox_url": "https://volleybox.net/askale-genclik-spor-t29419",
       "takim_a_volleybox_name": "Buff Gym Sivas Pars Akademi Spor Kulübü",
-      "takim_b_volleybox_name": "Aşkale Spor Kulübü"
+      "takim_b_volleybox_name": "Aşkale Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m49_2760_2752",
@@ -20792,7 +20935,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/solhan-spor-kulubu-t4536",
       "takim_b_volleybox_url": "https://volleybox.net/patnos-belediye-spor-kulubu-t45588",
       "takim_a_volleybox_name": "Yeni Solhan Spor",
-      "takim_b_volleybox_name": "Patnos Belediye Spor Kulübü"
+      "takim_b_volleybox_name": "Patnos Belediye Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m53_2721_2760",
@@ -20821,7 +20979,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/bingol-spor-lisesi-t36418",
       "takim_b_volleybox_url": "https://volleybox.net/solhan-spor-kulubu-t4536",
       "takim_a_volleybox_name": "Bingöl Spor Lisesi Spor Kulübü",
-      "takim_b_volleybox_name": "Yeni Solhan Spor"
+      "takim_b_volleybox_name": "Yeni Solhan Spor",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g4_m56_2718_2728",
@@ -20850,7 +21023,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/askale-genclik-spor-t29419",
       "takim_b_volleybox_url": "https://volleybox.net/erzurum-spor-lisesi-spor-kulubu-t22793",
       "takim_a_volleybox_name": "Aşkale Spor Kulübü",
-      "takim_b_volleybox_name": "Erzurum Spor Lisesi Spor Kulübü"
+      "takim_b_volleybox_name": "Erzurum Spor Lisesi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g5_m2_2754_2756",
@@ -22715,7 +22903,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/tusba-genclik-merkezi-t20877",
       "takim_b_volleybox_url": "https://volleybox.net/skenderun-mehmet-akif-ersoy-smac-spor-kulubu-t45612",
       "takim_a_volleybox_name": "Tuşba Gençlik Merkezi SK",
-      "takim_b_volleybox_name": "Mas Smaç Spor Kulübü"
+      "takim_b_volleybox_name": "Mas Smaç Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g5_m51_2742_2749",
@@ -22744,7 +22947,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/oz-kayapnar-belediye-spor-kulubu-t45606",
       "takim_b_volleybox_url": "https://volleybox.net/mus-lalezar-voleybol-t15274",
       "takim_a_volleybox_name": "Kayapınar Belediye Spor Kulübü",
-      "takim_b_volleybox_name": "Muş Lalezar Voleybol"
+      "takim_b_volleybox_name": "Muş Lalezar Voleybol",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "e2l_g5_m49_2743_2734",
@@ -22773,7 +22991,22 @@
       "takim_a_volleybox_url": "https://volleybox.net/kzltepe-voleybol-spor-kulubu-t45629",
       "takim_b_volleybox_url": "https://volleybox.net/hakkari-genclik-merkezi-t36413",
       "takim_a_volleybox_name": "Kızıltepe Voleybol Spor Kulübü",
-      "takim_b_volleybox_name": "Hakkari Gençlik Merkezi Spor Kulübü"
+      "takim_b_volleybox_name": "Hakkari Gençlik Merkezi Spor Kulübü",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ]
 }
