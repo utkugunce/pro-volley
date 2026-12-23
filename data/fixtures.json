@@ -4017,25 +4017,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "400361",
-        "url": "https://women.volleybox.net/tr/beylerbeyi-spor-kulubu-u18-alp-voleybol-kulubu-u18-c400361",
-        "host_name": "Beylerbeyi Spor Kulübü U18",
-        "guest_name": "Alp Voleybol Kulübü U18",
-        "score": "3 - 2",
-        "has_score": true,
-        "vb_date": "2026-09-22",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-22",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -8910,6 +8903,6 @@
       }
     }
   ],
-  "volleybox_synced_matches": 145,
-  "volleybox_sync_updated_at": "2026-12-22T14:15:47.676899"
+  "volleybox_synced_matches": 144,
+  "volleybox_sync_updated_at": "2026-12-23T17:23:31.878040"
 }
