@@ -57,10 +57,13 @@ if (!authenticatedUser || authenticatedUser.role !== "admin") {
 > **UYGULAMA PRENSİBİ:**
 > Bu uygulama öncelikli olarak **Vodafone Sultanlar Ligi**, **Kadınlar 1. Ligi** ve **Kadınlar 2. Ligi** profesyonel liglerine odaklıdır.
 > Otomatik 81 il altyapı taraması varsayılan olarak ÇALIŞTIRILMAZ.
-> Lig verileri ihtiyaç duyulduğunda manuel veya profesyonel lig scraper'ı ile güncellenir:
-> `powershell
+> Lig verileri ihtiyaç duyulduğunda manuel veya profesyonel lig scraper'ı ile güncellenir.
+> **"pro ligleri çek" komutu kuralı:** Kullanıcı "pro ligleri çek" dediğinde TVF çekiminden sonra **ek onay beklenmeksizin otomatik olarak Volleybox senkronizasyonu da yapılır** (`--tvf-only` kullanılmaz), ardından `python scripts/validate_data_files.py` çalıştırılır ve değişen `data/*.json` dosyaları commit + push edilir:
+> ```powershell
+> $env:VOLLEYBOX_SYNC_AUTHORIZED="true"
 > python scripts/scrape_pro_leagues.py --all
-> `
+> python scripts/validate_data_files.py
+> ```
 
 ## 🏙️ KURAL: Şehir Allowlist'i (Tarihsel Not)
 
