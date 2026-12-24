@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Uzman Posta Erkekler Voleybol 2. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-23T17:48:36.674560",
+    "guncellenme_zamani": "2026-12-24T14:15:15.271555",
     "grup_sayisi": 5,
     "toplam_takim_sayisi": 50,
     "toplam_mac_sayisi": 401,
@@ -525,8 +525,7 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 91,
-      "fikstur": []
+      "mac_sayisi": 91
     },
     {
       "grup_no": 2,
@@ -857,8 +856,7 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 120,
-      "fikstur": []
+      "mac_sayisi": 120
     },
     {
       "grup_no": 3,
@@ -1189,8 +1187,7 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 97,
-      "fikstur": []
+      "mac_sayisi": 97
     },
     {
       "grup_no": 4,
@@ -1413,8 +1410,7 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 54,
-      "fikstur": []
+      "mac_sayisi": 54
     },
     {
       "grup_no": 5,
@@ -1610,8 +1606,7 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 39,
-      "fikstur": []
+      "mac_sayisi": 39
     }
   ],
   "tum_takimlar": [
@@ -18075,6 +18070,57 @@
       }
     },
     {
+      "id": "e2l_g3_m110_2757_2746",
+      "mac_no": "110",
+      "grup_no": 3,
+      "grup_adi": "Grup 3",
+      "hafta": 19,
+      "devre": 2,
+      "tarih": "16.01.2027",
+      "gun": "CUMARTESİ",
+      "saat": "11:00",
+      "sehir": "ANKARA",
+      "salon": "TVF BEŞTEPE VOLEYBOL SALONU",
+      "takim_a": "TVF SPOR LİSESİ",
+      "takim_b": "MALİYE VOLEYBOL",
+      "takim_a_id": "2757",
+      "takim_b_id": "2746",
+      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "set_a": "",
+      "set_b": "",
+      "skor": "- : -",
+      "set_sonuclari": "",
+      "durum": "OYNANACAK",
+      "mac_durumu_kod": "O",
+      "takim_a_volleybox_url": "https://volleybox.net/tvf-spor-lisesi-ii-t41432",
+      "takim_b_volleybox_url": "https://volleybox.net/maliye-ihtisas-t15187",
+      "takim_a_volleybox_name": "TVF Spor Lisesi II",
+      "takim_b_volleybox_name": "Maliye Voleybol SK",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428251",
+        "url": "https://volleybox.net/tr/tvf-spor-lisesi-ii-maliye-ihtisas-sk-c428251",
+        "host_name": "TVF Spor Lisesi II",
+        "guest_name": "Maliye Voleybol SK",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-16",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Beştepe Voleybol Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-16",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Beştepe Voleybol Salonu",
+          "details": "Saat Değişti (TVF: 11:00 / VB: 16:00)"
+        }
+      }
+    },
+    {
       "id": "e2l_g3_m112_2720_2753",
       "mac_no": "112",
       "grup_no": 3,
@@ -18120,57 +18166,6 @@
           "hall_diff": false,
           "vb_date": "2027-01-16",
           "vb_time": "13:00",
-          "vb_hall": "TVF Beştepe Voleybol Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "e2l_g3_m110_2757_2746",
-      "mac_no": "110",
-      "grup_no": 3,
-      "grup_adi": "Grup 3",
-      "hafta": 19,
-      "devre": 2,
-      "tarih": "16.01.2027",
-      "gun": "CUMARTESİ",
-      "saat": "16:00",
-      "sehir": "ANKARA",
-      "salon": "TVF BEŞTEPE VOLEYBOL SALONU",
-      "takim_a": "TVF SPOR LİSESİ",
-      "takim_b": "MALİYE VOLEYBOL",
-      "takim_a_id": "2757",
-      "takim_b_id": "2746",
-      "takim_a_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-      "takim_b_logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
-      "set_a": "",
-      "set_b": "",
-      "skor": "- : -",
-      "set_sonuclari": "",
-      "durum": "OYNANACAK",
-      "mac_durumu_kod": "O",
-      "takim_a_volleybox_url": "https://volleybox.net/tvf-spor-lisesi-ii-t41432",
-      "takim_b_volleybox_url": "https://volleybox.net/maliye-ihtisas-t15187",
-      "takim_a_volleybox_name": "TVF Spor Lisesi II",
-      "takim_b_volleybox_name": "Maliye Voleybol SK",
-      "volleybox": {
-        "synced": true,
-        "match_id": "428251",
-        "url": "https://volleybox.net/tr/tvf-spor-lisesi-ii-maliye-ihtisas-sk-c428251",
-        "host_name": "TVF Spor Lisesi II",
-        "guest_name": "Maliye Voleybol SK",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-16",
-        "vb_time": "16:00",
-        "vb_hall": "TVF Beştepe Voleybol Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-16",
-          "vb_time": "16:00",
           "vb_hall": "TVF Beştepe Voleybol Salonu",
           "details": null
         }
