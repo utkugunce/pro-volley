@@ -15,8 +15,8 @@
       "volleybox_turnuva": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210",
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-1-ligi-2026-27-o45210/matches"
     },
-    "volleybox_sync_updated_at": "2026-12-23T17:48:09.168316",
-    "volleybox_sync_status": "cached",
+    "volleybox_sync_updated_at": "2026-12-24T14:25:23.351028",
+    "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
     "volleybox_synced_matches": 221
   },
@@ -11184,18 +11184,18 @@
             "guest_name": "İlbank ll",
             "score": null,
             "has_score": false,
-            "vb_date": "2027-01-10",
+            "vb_date": "2027-01-08",
             "vb_time": "14:00",
             "vb_hall": "Kamil Ocak Kapalı Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
+              "has_diff": false,
+              "date_diff": false,
               "time_diff": false,
               "hall_diff": false,
-              "vb_date": "2027-01-10",
+              "vb_date": "2027-01-08",
               "vb_time": "14:00",
               "vb_hall": "Kamil Ocak Kapalı Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2027-01-08 / VB: 2027-01-10)"
+              "details": null
             }
           }
         },
@@ -22459,18 +22459,18 @@
         "guest_name": "İlbank ll",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-10",
+        "vb_date": "2027-01-08",
         "vb_time": "14:00",
         "vb_hall": "Kamil Ocak Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-10",
+          "vb_date": "2027-01-08",
           "vb_time": "14:00",
           "vb_hall": "Kamil Ocak Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-08 / VB: 2027-01-10)"
+          "details": null
         }
       }
     },

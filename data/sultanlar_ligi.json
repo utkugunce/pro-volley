@@ -15,8 +15,8 @@
       "volleybox_turnuva": "https://women.volleybox.net/tr/women-vodafone-sultanlar-ligi-2026-27-o45086",
       "volleybox_maclar": "https://women.volleybox.net/tr/women-vodafone-sultanlar-ligi-2026-27-o45086/matches"
     },
-    "volleybox_sync_updated_at": "2026-12-23T17:48:00.400444",
-    "volleybox_sync_status": "cached",
+    "volleybox_sync_updated_at": "2026-12-24T14:23:35.973557",
+    "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
     "volleybox_synced_matches": 119
   },
@@ -3966,14 +3966,7 @@
             "vb_time": "13:00",
             "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
             "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
-              "time_diff": false,
-              "hall_diff": false,
-              "vb_date": "2026-12-22",
-              "vb_time": "13:00",
-              "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-              "details": null
+              "has_diff": false
             }
           }
         },
@@ -4323,14 +4316,7 @@
             "vb_time": "16:00",
             "vb_hall": "Muradiye Spor Salonu",
             "discrepancy": {
-              "has_diff": true,
-              "date_diff": true,
-              "time_diff": false,
-              "hall_diff": false,
-              "vb_date": "2026-12-26",
-              "vb_time": "16:00",
-              "vb_hall": "Muradiye Spor Salonu",
-              "details": "Tarih Değişti (TVF: 2026-11-29 / VB: 2026-12-26)"
+              "has_diff": false
             }
           }
         },
@@ -10039,14 +10025,7 @@
         "vb_time": "13:00",
         "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-22",
-          "vb_time": "13:00",
-          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -10396,14 +10375,7 @@
         "vb_time": "16:00",
         "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-26",
-          "vb_time": "16:00",
-          "vb_hall": "Muradiye Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-11-29 / VB: 2026-12-26)"
+          "has_diff": false
         }
       }
     },
