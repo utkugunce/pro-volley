@@ -7,7 +7,7 @@
     "toplam_grup_sayisi": 16,
     "toplam_takim_sayisi": 162,
     "toplam_mac_sayisi": 1331,
-    "volleybox_eslesme_sayisi": 161,
+    "volleybox_eslesme_sayisi": 162,
     "resmi_kaynaklar": {
       "tvf_puan_durumu": "https://tvf.org.tr/lig/kadinlar-2-ligi?sekme=puan-durumu",
       "tvf_fikstur": "https://tvf.org.tr/lig/kadinlar-2-ligi?sekme=fikstur",
@@ -62249,10 +62249,10 @@
           "v2_3": 0,
           "v1_3": 1,
           "v0_3": 0,
-          "logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+          "logo": "/logos/kahramanmaras-buyuksehir-belediye-spor-kulubu-t45553.png",
           "sezon": "2026-2027",
-          "volleybox_url": null,
-          "volleybox_name": null,
+          "volleybox_url": "https://women.volleybox.net/tr/kahramanmaras-buyuksehir-belediye-spor-kulubu-t45553",
+          "volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü",
           "grup_no": 15
         },
         {
@@ -62794,7 +62794,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m6_2893_2870",
@@ -62996,7 +62997,8 @@
               "vb_hall": "Gevher Nesibe Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m12_2832_2893",
@@ -63351,7 +63353,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m17_2893_2872",
@@ -63553,7 +63556,8 @@
               "vb_hall": "Gevher Nesibe Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m21_2870_2879",
@@ -63959,7 +63963,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m27_2893_2887",
@@ -64314,7 +64319,8 @@
               "vb_hall": "Talat Özkarslı Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m36_2785_2833",
@@ -64618,7 +64624,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m42_2879_2785",
@@ -64973,7 +64980,8 @@
               "vb_hall": "Malatya Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m54_2930_2887",
@@ -65073,7 +65081,8 @@
               "vb_hall": "Gevher Nesibe Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m52_2870_2785",
@@ -65530,7 +65539,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m58_2893_2879",
@@ -65885,7 +65895,8 @@
               "vb_hall": "Malatya Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m70_2930_2863",
@@ -65934,7 +65945,8 @@
               "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m69_2872_2887",
@@ -66442,7 +66454,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m78_2893_2832",
@@ -66695,7 +66708,8 @@
               "vb_hall": "Ahmet Aytar Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m79_2887_2871",
@@ -67050,7 +67064,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m88_2893_2785",
@@ -67405,7 +67420,8 @@
               "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m99_2930_2832",
@@ -67607,7 +67623,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m98_2893_2847",
@@ -67809,7 +67826,8 @@
               "vb_hall": "Talat Özkarslı Spor Salonu",
               "details": null
             }
-          }
+          },
+          "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m104_2832_2870",
@@ -68113,7 +68131,8 @@
               "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
               "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-17) | Saat Değişti (TVF: 14:00 / VB: 13:00)"
             }
-          }
+          },
+          "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
         },
         {
           "id": "2lig_g15_m109_2871_2832",
@@ -68433,7 +68452,7 @@
           "saat": "13:00",
           "sehir": "KAHRAMANMARAŞ",
           "salon": "MERKEZ 1 SPOR SALONU",
-          "takim_a": "KAHRAMANMARAŞ BÜYÜKŞEHİR BLD.",
+          "takim_a": "NAZAR TEKSTİL KAHRAMANMARAŞ BÜYÜKŞEHİR BLD.",
           "takim_b": "KAYSERİ CİMNASTİK SPOR",
           "takim_a_id": "2863",
           "takim_b_id": "2871",
@@ -73102,7 +73121,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m6_2893_2870",
@@ -73763,7 +73783,8 @@
           "vb_hall": "Gevher Nesibe Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g7_m7_2778_2850",
@@ -76566,7 +76587,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m17_2893_2872",
@@ -79165,7 +79187,8 @@
           "vb_hall": "Gevher Nesibe Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g16_m10_2855_2905",
@@ -84263,7 +84286,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m27_2893_2887",
@@ -89055,7 +89079,8 @@
           "vb_hall": "Talat Özkarslı Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g16_m20_2904_2826",
@@ -92266,7 +92291,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g16_m25_2826_2892",
@@ -95375,7 +95401,8 @@
           "vb_hall": "Malatya Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g5_m37_2927_2793",
@@ -96342,7 +96369,8 @@
           "vb_hall": "Gevher Nesibe Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g16_m26_2855_2885",
@@ -100624,7 +100652,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g7_m47_2897_2929",
@@ -103784,7 +103813,8 @@
           "vb_hall": "Malatya Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g2_m31_2862_2810",
@@ -105516,7 +105546,8 @@
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m69_2872_2887",
@@ -110716,7 +110747,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m78_2893_2832",
@@ -114539,7 +114571,8 @@
           "vb_hall": "Ahmet Aytar Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g16_m47_2881_2826",
@@ -118821,7 +118854,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m88_2893_2785",
@@ -123358,7 +123392,8 @@
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g16_m60_2904_2905",
@@ -126059,7 +126094,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m98_2893_2847",
@@ -129219,7 +129255,8 @@
           "vb_hall": "Talat Özkarslı Spor Salonu",
           "details": null
         }
-      }
+      },
+      "takim_b_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g4_m67_2819_2812",
@@ -132583,7 +132620,8 @@
           "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
           "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-17) | Saat Değişti (TVF: 14:00 / VB: 13:00)"
         }
-      }
+      },
+      "takim_a_volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü"
     },
     {
       "id": "2lig_g15_m109_2871_2832",
@@ -137697,7 +137735,7 @@
       "saat": "13:00",
       "sehir": "KAHRAMANMARAŞ",
       "salon": "MERKEZ 1 SPOR SALONU",
-      "takim_a": "KAHRAMANMARAŞ BÜYÜKŞEHİR BLD.",
+      "takim_a": "NAZAR TEKSTİL KAHRAMANMARAŞ BÜYÜKŞEHİR BLD.",
       "takim_b": "KAYSERİ CİMNASTİK SPOR",
       "takim_a_id": "2863",
       "takim_b_id": "2871",
@@ -143770,10 +143808,10 @@
       "v2_3": 0,
       "v1_3": 1,
       "v0_3": 0,
-      "logo": "https://tvfportal.com/TakimLogo/takimlogoyok.png",
+      "logo": "/logos/kahramanmaras-buyuksehir-belediye-spor-kulubu-t45553.png",
       "sezon": "2026-2027",
-      "volleybox_url": null,
-      "volleybox_name": null,
+      "volleybox_url": "https://women.volleybox.net/tr/kahramanmaras-buyuksehir-belediye-spor-kulubu-t45553",
+      "volleybox_name": "Kahramanmaraş Büyükşehir Belediye Spor Kulübü",
       "grup_no": 15
     },
     {
