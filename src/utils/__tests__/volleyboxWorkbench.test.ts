@@ -242,4 +242,57 @@ describe("volleyboxWorkbench utility", () => {
       calcPlayed: 1,
     });
   });
+
+  it("hides future-dated forfeit matches from missingScores until their scheduled date arrives", () => {
+    const matches: Match[] = [
+      makeMatch({
+        id: "future-forfeit",
+        date: "2026-12-26",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        set_scores: ["25-0", "25-0", "25-0"],
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "today-forfeit",
+        date: "2026-12-25",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        set_scores: ["25-0", "25-0", "25-0"],
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "past-forfeit",
+        date: "2026-12-24",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        set_scores: ["25-0", "25-0", "25-0"],
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "future-normal-score",
+        date: "2026-12-26",
+        status: "finished",
+        home_score: 3,
+        away_score: 1,
+        score: "3 - 1",
+        set_scores: ["25-18", "22-25", "25-20", "25-19"],
+        volleybox: { synced: true, has_score: false },
+      }),
+    ];
+
+    const result = buildVolleyboxWorkbenchData(matches, undefined, "Türkiye", "2026-12-25");
+    const ids = result.missingScores.map((m) => m.id);
+    expect(ids).not.toContain("future-forfeit");
+    expect(ids).toContain("today-forfeit");
+    expect(ids).toContain("past-forfeit");
+    expect(ids).toContain("future-normal-score");
+    expect(result.counts.missingScores).toBe(3);
+  });
 });

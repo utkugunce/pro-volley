@@ -11,6 +11,7 @@ export function isDiscrepancyIgnored(matchId?: string | null): boolean {
 export function isUnsyncedIgnored(matchId?: string | null): boolean {
   return Boolean(matchId && IGNORED_UNSYNCED_IDS.has(matchId));
 }
+import { getIstanbulDateString } from "@/utils/calendar";
 import { getMatchForfeitInfo } from "@/utils/forfeit";
 import { formatGroupName } from "@/utils/grouping";
 import { isMatchScored } from "@/utils/matchScoring";
@@ -773,8 +774,10 @@ export function groupItemsByLeagueAndGroup<T>(
 export function buildVolleyboxWorkbenchData(
   matches: Match[],
   standings?: Record<string, StandingItem[]>,
-  defaultCity?: string
+  defaultCity?: string,
+  todayStr?: string
 ): VolleyboxWorkbenchData {
+  const todayIso = todayStr ?? getIstanbulDateString();
   const missingScores: Match[] = [];
   const discrepancies: Match[] = [];
   const unsynced: Match[] = [];
@@ -822,8 +825,10 @@ export function buildVolleyboxWorkbenchData(
       }
     }
 
-    // Queue 1: TVF has score, Volleybox is synced but missing score
-    if (scored && m.volleybox?.synced && !m.volleybox?.has_score) {
+    // Queue 1: TVF has score, Volleybox is synced but missing score.
+    // Hide future-dated forfeit (25-0) matches until their scheduled date arrives.
+    const isFutureForfeit = hasValidDate && m.date! > todayIso && getMatchForfeitInfo(m).isForfeit;
+    if (scored && m.volleybox?.synced && !m.volleybox?.has_score && !isFutureForfeit) {
       missingScores.push(m);
     }
 
