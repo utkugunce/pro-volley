@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "SMS Grup Efeler Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-25T12:31:35.640352",
+    "guncellenme_zamani": "2026-12-25T12:52:58.086927",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 119,
@@ -12,10 +12,10 @@
       "tvf": "https://tvf.org.tr/lig/efeler-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044"
     },
-    "volleybox_sync_updated_at": "2026-12-25T12:32:19.689021",
+    "volleybox_sync_updated_at": "2026-12-25T12:58:20.377388",
     "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
-    "volleybox_synced_matches": 105
+    "volleybox_synced_matches": 119
   },
   "gruplar": [
     {
@@ -6170,18 +6170,25 @@
       "takim_a_volleybox_name": "Gaziantep Gençlik Spor",
       "takim_b_volleybox_name": "Ziraat Bankkart",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446346",
+        "url": "https://volleybox.net/tr/gaziantep-genclik-spor-ziraat-bankas-spor-kulubu-c446346",
+        "host_name": "Gaziantep Gençlik Spor",
+        "guest_name": "Ziraat Bankkart",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-23",
+        "vb_time": "16:00",
+        "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-23",
+          "vb_time": "16:00",
+          "vb_hall": "Karataş Şahinbey Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6214,18 +6221,25 @@
       "takim_a_volleybox_name": "Spor Toto Spor Kulübü",
       "takim_b_volleybox_name": "Akedaş Onikişubat Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446348",
+        "url": "https://volleybox.net/tr/spor-toto-spor-kulubu-onikisubat-belediye-spor-kulubu-c446348",
+        "host_name": "Spor Toto Spor Kulübü",
+        "guest_name": "Akedaş Onikişubat Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -6258,18 +6272,25 @@
       "takim_a_volleybox_name": "Halkbank Spor Kulübü",
       "takim_b_volleybox_name": "Altekma SK",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446352",
+        "url": "https://volleybox.net/tr/halkbank-spor-kulubu-altekma-spor-kulubu-c446352",
+        "host_name": "Halkbank Spor Kulübü",
+        "guest_name": "Altekma SK",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -6302,18 +6323,25 @@
       "takim_a_volleybox_name": "ON Hotels Alanya Belediyespor",
       "takim_b_volleybox_name": "Fenerbahçe Medicana",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446349",
+        "url": "https://volleybox.net/tr/alanya-belediyespor-fenerbahce-c446349",
+        "host_name": "ON Hotels Alanya Belediyespor",
+        "guest_name": "Fenerbahçe Medicana",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "13:00",
+        "vb_hall": "100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "13:00",
+          "vb_hall": "100. Yıl Recep Hacıfazlıoğlu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6346,18 +6374,25 @@
       "takim_a_volleybox_name": "İBB Spor Kulübü",
       "takim_b_volleybox_name": "İstanbul Gençlik Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446351",
+        "url": "https://volleybox.net/tr/bb-spor-kulubu-stanbul-genclik-spor-kulubu-c446351",
+        "host_name": "İBB Spor Kulübü",
+        "guest_name": "İstanbul Gençlik Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "16:30",
+        "vb_hall": "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "16:30",
+          "vb_hall": "İstanbul Büyükşehir Belediyesi Cebeci Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -6390,18 +6425,25 @@
       "takim_a_volleybox_name": "Galatasaray Madeş Mobilya",
       "takim_b_volleybox_name": "Sungurlu Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446350",
+        "url": "https://volleybox.net/tr/galatasaray-sungurlu-belediyespor-c446350",
+        "host_name": "Galatasaray Madeş Mobilya",
+        "guest_name": "Sungurlu Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -6434,18 +6476,25 @@
       "takim_a_volleybox_name": "Gebze Belediyesi Spor Kulübü",
       "takim_b_volleybox_name": "Sultanbeyli Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446353",
+        "url": "https://volleybox.net/tr/gebze-belediyesi-spor-kulubu-sultanbeyli-belediyespor-c446353",
+        "host_name": "Gebze Belediyesi Spor Kulübü",
+        "guest_name": "Sultanbeyli Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "19:00",
+        "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "19:00",
+          "vb_hall": "Gebze Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6478,18 +6527,25 @@
       "takim_a_volleybox_name": "Ziraat Bankkart",
       "takim_b_volleybox_name": "ON Hotels Alanya Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446372",
+        "url": "https://volleybox.net/tr/ziraat-bankas-spor-kulubu-alanya-belediyespor-c446372",
+        "host_name": "Ziraat Bankkart",
+        "guest_name": "ON Hotels Alanya Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Ziraat Bankkart Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -6522,18 +6578,25 @@
       "takim_a_volleybox_name": "Sungurlu Belediyespor",
       "takim_b_volleybox_name": "Spor Toto Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446367",
+        "url": "https://volleybox.net/tr/sungurlu-belediyespor-spor-toto-spor-kulubu-c446367",
+        "host_name": "Sungurlu Belediyespor",
+        "guest_name": "Spor Toto Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "14:00",
+        "vb_hall": "Sungurlu Mahmut Atalay Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "14:00",
+          "vb_hall": "Sungurlu Mahmut Atalay Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6566,18 +6629,25 @@
       "takim_a_volleybox_name": "Sultanbeyli Belediyespor",
       "takim_b_volleybox_name": "Galatasaray Madeş Mobilya",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446369",
+        "url": "https://volleybox.net/tr/sultanbeyli-belediyespor-galatasaray-c446369",
+        "host_name": "Sultanbeyli Belediyespor",
+        "guest_name": "Galatasaray Madeş Mobilya",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "16:00",
+        "vb_hall": "Sultanbeyli Belediye Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "16:00",
+          "vb_hall": "Sultanbeyli Belediye Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6610,18 +6680,25 @@
       "takim_a_volleybox_name": "İstanbul Gençlik Spor Kulübü",
       "takim_b_volleybox_name": "Gebze Belediyesi Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446368",
+        "url": "https://volleybox.net/tr/stanbul-genclik-spor-kulubu-gebze-belediyesi-spor-kulubu-c446368",
+        "host_name": "İstanbul Gençlik Spor Kulübü",
+        "guest_name": "Gebze Belediyesi Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "14:00",
+        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "14:00",
+          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -6654,18 +6731,25 @@
       "takim_a_volleybox_name": "Fenerbahçe Medicana",
       "takim_b_volleybox_name": "İBB Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446373",
+        "url": "https://volleybox.net/tr/fenerbahce-bb-spor-kulubu-c446373",
+        "host_name": "Fenerbahçe Medicana",
+        "guest_name": "İBB Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "19:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "19:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -6698,18 +6782,25 @@
       "takim_a_volleybox_name": "Altekma SK",
       "takim_b_volleybox_name": "Gaziantep Gençlik Spor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446370",
+        "url": "https://volleybox.net/tr/altekma-spor-kulubu-gaziantep-genclik-spor-c446370",
+        "host_name": "Altekma SK",
+        "guest_name": "Gaziantep Gençlik Spor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "16:00",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "16:00",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -6742,18 +6833,25 @@
       "takim_a_volleybox_name": "Akedaş Onikişubat Belediyespor",
       "takim_b_volleybox_name": "Halkbank Spor Kulübü",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446371",
+        "url": "https://volleybox.net/tr/onikisubat-belediye-spor-kulubu-halkbank-spor-kulubu-c446371",
+        "host_name": "Akedaş Onikişubat Belediyespor",
+        "guest_name": "Halkbank Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-31",
+        "vb_time": "16:00",
+        "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "16:00",
+          "vb_hall": "Kahramanmaraş Merkez Spor Salonu",
+          "details": null
         }
       }
     }

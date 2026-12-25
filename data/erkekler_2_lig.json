@@ -12,8 +12,8 @@
       "tvf": "https://tvf.org.tr/lig/erkekler-2-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
     },
-    "volleybox_sync_updated_at": "2026-12-24T14:28:30.346454",
-    "volleybox_sync_status": "cached",
+    "volleybox_sync_updated_at": "2026-12-25T12:59:40.064016",
+    "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [
       {
         "id": "e2l_g3_m103_2746_2741",
@@ -525,7 +525,8 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 91
+      "mac_sayisi": 91,
+      "fikstur": []
     },
     {
       "grup_no": 2,
@@ -856,7 +857,8 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 120
+      "mac_sayisi": 120,
+      "fikstur": []
     },
     {
       "grup_no": 3,
@@ -1187,7 +1189,8 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 97
+      "mac_sayisi": 97,
+      "fikstur": []
     },
     {
       "grup_no": 4,
@@ -1410,7 +1413,8 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 54
+      "mac_sayisi": 54,
+      "fikstur": []
     },
     {
       "grup_no": 5,
@@ -1606,7 +1610,8 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 39
+      "mac_sayisi": 39,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -17585,17 +17590,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-16",
-        "vb_time": "16:00",
+        "vb_time": "11:00",
         "vb_hall": "TVF Beştepe Voleybol Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-16",
-          "vb_time": "16:00",
+          "vb_time": "11:00",
           "vb_hall": "TVF Beştepe Voleybol Salonu",
-          "details": "Saat Değişti (TVF: 11:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -19778,17 +19783,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "15:00",
+        "vb_time": "16:00",
         "vb_hall": "Spor Vadisi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "15:00",
+          "vb_time": "16:00",
           "vb_hall": "Spor Vadisi Taha Akgül Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 15:00)"
+          "details": null
         }
       }
     },

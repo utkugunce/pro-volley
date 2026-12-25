@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-25T12:32:24.452996",
+    "guncellenme_zamani": "2026-12-25T12:53:03.167932",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 121,
@@ -12,10 +12,10 @@
       "tvf": "https://tvf.org.tr/lig/erkekler-1-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
-    "volleybox_sync_updated_at": "2026-12-25T12:33:21.536033",
+    "volleybox_sync_updated_at": "2026-12-25T12:59:24.612964",
     "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
-    "volleybox_synced_matches": 116
+    "volleybox_synced_matches": 121
   },
   "gruplar": [
     {
@@ -6785,18 +6785,25 @@
       "takim_a_volleybox_name": "Ünsal Group Şiran Akademi Spor Kulübü",
       "takim_b_volleybox_name": "Kocaeli Büyükşehir Belediye Kağıtspor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446355",
+        "url": "https://volleybox.net/tr/siran-akademi-spor-kulubu-kocaeli-buyuksehir-belediye-kagtspor-c446355",
+        "host_name": "Ünsal Group Şiran Akademi Spor Kulübü",
+        "guest_name": "Kocaeli Büyükşehir Belediye Kağıtspor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-30",
+        "vb_time": "13:00",
+        "vb_hall": "Şiran Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-30",
+          "vb_time": "13:00",
+          "vb_hall": "Şiran Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6829,18 +6836,25 @@
       "takim_a_volleybox_name": "Fenerbahçe Medicana II",
       "takim_b_volleybox_name": "Niksar Belediyespor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446356",
+        "url": "https://volleybox.net/tr/fenerbahce-ll-niksar-belediyespor-c446356",
+        "host_name": "Fenerbahçe Medicana II",
+        "guest_name": "Niksar Belediyespor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-30",
+        "vb_time": "13:00",
+        "vb_hall": "TVF Burhan Felek Voleybol Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-30",
+          "vb_time": "13:00",
+          "vb_hall": "TVF Burhan Felek Voleybol Salonu",
+          "details": null
         }
       }
     },
@@ -6873,18 +6887,25 @@
       "takim_a_volleybox_name": "Kilis Gençlik Spor",
       "takim_b_volleybox_name": "Arkas Spor",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446359",
+        "url": "https://volleybox.net/tr/kilis-genclik-spor-arkas-spor-kulubu-c446359",
+        "host_name": "Kilis Gençlik Spor",
+        "guest_name": "Arkas Spor",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-30",
+        "vb_time": "14:00",
+        "vb_hall": "Şehit Ali Osman Şahin Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-30",
+          "vb_time": "14:00",
+          "vb_hall": "Şehit Ali Osman Şahin Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6917,18 +6938,25 @@
       "takim_a_volleybox_name": "Karapınar Anadolu Leoparları Birlik Akademisi SK",
       "takim_b_volleybox_name": "Düzce Belediyesi Spor Akademisi",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446363",
+        "url": "https://volleybox.net/tr/alba-voleybol-kulubu-duzce-belediyesi-spor-akademisi-c446363",
+        "host_name": "Karapınar Anadolu Leoparları Birlik Akademisi SK",
+        "guest_name": "Düzce Belediyesi Spor Akademisi",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-30",
+        "vb_time": "18:00",
+        "vb_hall": "Karapınar Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-30",
+          "vb_time": "18:00",
+          "vb_hall": "Karapınar Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6961,18 +6989,25 @@
       "takim_a_volleybox_name": "Tokat Belediyespor",
       "takim_b_volleybox_name": "Galatasaray ll",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446362",
+        "url": "https://volleybox.net/tr/tokat-belediyespor-galatasaray-ll-c446362",
+        "host_name": "Tokat Belediyespor",
+        "guest_name": "Galatasaray ll",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-30",
+        "vb_time": "16:00",
+        "vb_hall": "Tokat Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-30",
+          "vb_time": "16:00",
+          "vb_hall": "Tokat Merkez Spor Salonu",
+          "details": null
         }
       }
     }
