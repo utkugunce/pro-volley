@@ -28,6 +28,7 @@ import {
   type VolleyboxQueueTab,
   type VolleyboxWorkbenchData,
 } from "@/utils/volleyboxWorkbench";
+import { getForfeitQueueLabel } from "@/utils/forfeit";
 import { downloadVolleyboxExcelFiles, resolveVolleyboxExcelRound } from "@/utils/volleyboxExcel";
 
 interface VolleyboxWorkbenchPanelProps {
@@ -255,6 +256,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
 
     if (activeTab === "missing_scores") {
       const fullMatchText = formatMatchForVolleyboxCopy(m, effCity, matches);
+      const forfeitLabel = getForfeitQueueLabel(m);
       const vbUrl =
         m.volleybox?.url ||
         (m.volleybox?.match_id ? `https://women.volleybox.net/m${m.volleybox.match_id}` : null);
@@ -289,6 +291,14 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                 {m.home_score} - {m.away_score}
               </span>
               <span className="truncate">{vbAway}</span>
+              {forfeitLabel && (
+                <span
+                  className="px-1.5 py-0.5 rounded border border-amber-500/40 bg-amber-500/15 text-amber-300 text-[10px] font-semibold"
+                  title={forfeitLabel === "Hükmen" ? "TVF hükmen sonucu doğrulandı" : "25-0 set örüntüsü; TVF hükmen durumunu teyit et"}
+                >
+                  {forfeitLabel}
+                </span>
+              )}
             </div>
             {setsText && (
               <div className="text-[11px] font-scoreboard tabular-nums text-ink-2">

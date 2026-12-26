@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { getMatchForfeitInfo, isForfeitMatch } from "../forfeit";
+import { getMatchForfeitInfo, getForfeitQueueLabel, isForfeitMatch } from "../forfeit";
 
 describe("Forfeit (Hükmen) Maç Tespiti", () => {
   it("25-0, 25-0, 25-0 set skorlarında ev sahibi hükmen galip sayılmalıdır", () => {
@@ -89,5 +89,29 @@ describe("Forfeit (Hükmen) Maç Tespiti", () => {
     expect(isForfeitMatch(null)).toBe(false);
     expect(isForfeitMatch(undefined)).toBe(false);
     expect(isForfeitMatch({})).toBe(false);
+  });
+});
+
+
+describe("Skor kuyruğundaki hükmen etiketi", () => {
+  const match = {
+    id: "2lig_g6_m57_2776_2922", date: "2026-12-26", time: "13:00", hall: "Salon",
+    category: "Kadınlar 2. Ligi", age_group: "Büyük Kadınlar", gender: "Kadın", group: "6", match_no: "57",
+    home_team: "AL-KA", away_team: "Venüs", status: "finished" as const,
+    home_score: 3, away_score: 0, set_scores: ["25-0", "25-0", "25-0"],
+  };
+  it("explicitly verified TVF record and explicit source marker are confirmed", () => {
+    expect(getForfeitQueueLabel(match)).toBe("Hükmen");
+    expect(getForfeitQueueLabel({ ...match, id: "other", forfeit: true })).toBe("Hükmen");
+  });
+  it("does not treat a score pattern alone or shifted date as confirmed", () => {
+    expect(getForfeitQueueLabel({ ...match, id: "2lig_g16_m58_2892_2882", date: "2026-12-27" })).toBe("Hükmen adayı");
+    expect(getForfeitQueueLabel({ ...match, date: "2026-12-27" })).toBe("Hükmen adayı");
+    expect(getForfeitQueueLabel({ ...match, id: "other", home_score: 0, away_score: 3, set_scores: ["0-25", "0-25", "0-25"] })).toBe("Hükmen adayı");
+  });
+  it("normal, unplayed and conflicting results do not inherit a verified badge", () => {
+    expect(getForfeitQueueLabel({ ...match, set_scores: ["25-0", "25-18", "25-20"] })).toBeNull();
+    expect(getForfeitQueueLabel({ ...match, status: "upcoming" })).toBeNull();
+    expect(getForfeitQueueLabel({ ...match, home_score: 2 })).toBeNull();
   });
 });
