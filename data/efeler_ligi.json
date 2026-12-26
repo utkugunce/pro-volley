@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "SMS Grup Efeler Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-25T12:52:58.086927",
+    "guncellenme_zamani": "2026-12-26T15:20:04.505624",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 119,
@@ -12,7 +12,7 @@
       "tvf": "https://tvf.org.tr/lig/efeler-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-efeler-ligi-2026-27-o45044"
     },
-    "volleybox_sync_updated_at": "2026-12-25T12:58:20.377388",
+    "volleybox_sync_updated_at": "2026-12-26T15:20:55.344491",
     "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
     "volleybox_synced_matches": 119

@@ -2,7 +2,7 @@
   "metadata": {
     "lig": "Arabica Coffee House Erkekler Voleybol 1. Ligi",
     "sezon": "2026-2027",
-    "guncellenme_zamani": "2026-12-25T12:53:03.167932",
+    "guncellenme_zamani": "2026-12-26T15:21:00.154033",
     "grup_sayisi": 1,
     "toplam_takim_sayisi": 15,
     "toplam_mac_sayisi": 121,
@@ -12,7 +12,7 @@
       "tvf": "https://tvf.org.tr/lig/erkekler-1-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-1-ligi-2026-27-o45045"
     },
-    "volleybox_sync_updated_at": "2026-12-25T12:59:24.612964",
+    "volleybox_sync_updated_at": "2026-12-26T15:22:03.675801",
     "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
     "volleybox_synced_matches": 121
