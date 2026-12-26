@@ -247,6 +247,11 @@ export function convertK2MatchToMatch(
     group: m.grup_adi || `Grup ${m.grup_no}`,
     city: m.sehir || "Türkiye",
     status: isFinished ? "finished" : "upcoming",
+    // Preserve an explicit source marker before mapped team names hide it.
+    ...(isFinished && (m.mac_durumu_kod === "H" ||
+      [m.durum, m.skor, m.set_sonuclari, m.takim_a, m.takim_b].some(
+        (value) => typeof value === "string" && /(?:\(\s*H\s*\)|hükmen|hukmen)/iu.test(value)
+      )) ? { forfeit: true } : {}),
     score: m.skor && m.skor !== "- : -" ? m.skor : undefined,
     set_scores: setScores,
     home_score: homeScore,

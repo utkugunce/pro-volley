@@ -75,6 +75,13 @@ describe("getKadinlar2LigTeamName (Altyapı ile aynı eşleme mekanizması)", ()
 });
 
 describe("Kadınlar 2. Ligi maç dönüştürücü", () => {
+  it("preserves an explicit TVF forfeit marker but does not promote a score pattern", () => {
+    const result = { durum: "BİTTİ" as const, set_a: "3", set_b: "0", skor: "3 - 0", set_sonuclari: "(25-0) (25-0) (25-0)" };
+    expect(convertK2MatchToMatch(baseMatch({ ...result, mac_durumu_kod: "H" })).forfeit).toBe(true);
+    expect(convertK2MatchToMatch(baseMatch({ ...result, takim_b: "(H) Takım B", takim_b_volleybox_name: "Takım B" })).forfeit).toBe(true);
+    expect(convertK2MatchToMatch(baseMatch({ ...result, mac_durumu_kod: "O" })).forfeit).toBeUndefined();
+  });
+
   it("takım adlarını Volleybox adına çevirir; eşleşmeyen takımda TVF adı kalır", () => {
     const m = baseMatch();
     expect(getKadinlar2LigMatchTeamNames(m)).toEqual({

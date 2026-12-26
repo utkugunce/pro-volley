@@ -1,3 +1,6 @@
+import type { Match } from "@/types/fixture";
+import verifiedForfeits from "../../data/tvf-forfeit-confirmations.json";
+
 /**
  * TVF ve Voleybol Kurallarına Göre Hükmen Maç Yardımcı Fonksiyonları
  * 
@@ -135,4 +138,26 @@ export function isForfeitMatch(
   } | null
 ): boolean {
   return getMatchForfeitInfo(match).isForfeit;
+}
+
+/** Only the score-entry UI uses this distinction; do not change score/standings logic. */
+export function getForfeitQueueLabel(match: Match): "Hükmen" | "Hükmen adayı" | null {
+  if (match.status !== "finished") return null;
+  const explicitMarker = /(?:\(\s*H\s*\)|hükmen|hukmen)/iu;
+  if (match.forfeit === true || [match.score, match.home_team, match.away_team].some(
+    (value) => typeof value === "string" && explicitMarker.test(value)
+  )) return "Hükmen";
+
+  const sets = (match.set_scores ?? []).map((set) => set.replace(/\s+/g, ""));
+  // Calendar confirmations are scoped to the exact TVF fixture, date and score.
+  // A subsequently changed result must not inherit a stale confirmation.
+  const confirmed = verifiedForfeits.some((entry) =>
+    entry.match_id === match.id && entry.date === match.date &&
+    entry.home_score === match.home_score && entry.away_score === match.away_score &&
+    entry.set_scores.length === sets.length && entry.set_scores.every((set, i) => set === sets[i])
+  );
+  if (confirmed) return "Hükmen";
+  const homeSweep = match.home_score === 3 && match.away_score === 0 && sets.every((set) => set === "25-0");
+  const awaySweep = match.home_score === 0 && match.away_score === 3 && sets.every((set) => set === "0-25");
+  return sets.length === 3 && (homeSweep || awaySweep) ? "Hükmen adayı" : null;
 }
