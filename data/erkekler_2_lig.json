@@ -12,8 +12,8 @@
       "tvf": "https://tvf.org.tr/lig/erkekler-2-ligi",
       "volleybox_turnuva": "https://volleybox.net/tr/men-turkiye-erkekler-voleybol-2-ligi-2026-27-o45046"
     },
-    "volleybox_sync_updated_at": "2026-12-25T12:59:40.064016",
-    "volleybox_sync_status": "cached",
+    "volleybox_sync_updated_at": "2026-12-29T12:26:16.589068",
+    "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [
       {
         "id": "e2l_g3_m103_2746_2741",
@@ -525,7 +525,8 @@
           "volleybox_name": "Yeşilçınar Voleybol Kulübü"
         }
       ],
-      "mac_sayisi": 91
+      "mac_sayisi": 91,
+      "fikstur": []
     },
     {
       "grup_no": 2,
@@ -856,7 +857,8 @@
           "volleybox_name": "Lüleburgaz Akademi Spor"
         }
       ],
-      "mac_sayisi": 120
+      "mac_sayisi": 120,
+      "fikstur": []
     },
     {
       "grup_no": 3,
@@ -1187,7 +1189,8 @@
           "volleybox_name": "ÜRGÜP SPOR"
         }
       ],
-      "mac_sayisi": 97
+      "mac_sayisi": 97,
+      "fikstur": []
     },
     {
       "grup_no": 4,
@@ -1410,7 +1413,8 @@
           "volleybox_name": "Bingöl Spor Lisesi Spor Kulübü"
         }
       ],
-      "mac_sayisi": 54
+      "mac_sayisi": 54,
+      "fikstur": []
     },
     {
       "grup_no": 5,
@@ -1606,7 +1610,8 @@
           "volleybox_name": "Tuşba Gençlik Merkezi SK"
         }
       ],
-      "mac_sayisi": 39
+      "mac_sayisi": 39,
+      "fikstur": []
     }
   ],
   "tum_takimlar": [
@@ -6617,8 +6622,8 @@
         "url": "https://volleybox.net/tr/bursa-voleybol-spor-kulubu-arkas-spor-kulubu-ii-c422107",
         "host_name": "Bursa Voleybol Spor Kulübü",
         "guest_name": "Arkas Spor Kulübü II",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "11:00",
         "vb_hall": "Çekirge Spor Salonu",
@@ -6668,8 +6673,8 @@
         "url": "https://volleybox.net/tr/isparta-yldz-spor-kulubu-guner-karakaya-spor-kulubu-c422108",
         "host_name": "Isparta Yıldız Spor Kulübü",
         "guest_name": "Güner Karakaya Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "16:00",
         "vb_hall": "Işıkkent Spor Salonu",
@@ -6719,8 +6724,8 @@
         "url": "https://volleybox.net/tr/karacabey-belediye-spor-milas-belediyespor-c422109",
         "host_name": "Karacabey Belediye Spor",
         "guest_name": "Milas Belediyespor",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "15:00",
         "vb_hall": "Karacabey Atatürk Spor Salonu",
@@ -6770,8 +6775,8 @@
         "url": "https://volleybox.net/tr/yenisehir-belediyespor-acpayam-genclik-ve-spor-lce-mudurlugu-sk-c422110",
         "host_name": "Yenişehir Belediyespor",
         "guest_name": "Arslan İnşaat Acıpayam Gençlik Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "16:00",
         "vb_hall": "Yenişehir Spor Salonu",
@@ -11921,8 +11926,8 @@
         "url": "https://volleybox.net/tr/stanbul-voleybol-kulubu-fenerbahce-iii-c422129",
         "host_name": "İstanbul Voleybol Kulübü",
         "guest_name": "Fenerbahçe Medicana III",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "14:00",
         "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
@@ -11972,8 +11977,8 @@
         "url": "https://volleybox.net/tr/esenler-belediye-spor-kulubu-gebze-genclik-voleybol-kulubu-c422130",
         "host_name": "Esenler Belediye Spor Kulübü",
         "guest_name": "Gebze Gençlik Voleybol Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "19:00",
         "vb_hall": "Mehmet Öcalan Spor Kompleksi",
@@ -12023,8 +12028,8 @@
         "url": "https://volleybox.net/tr/oguz-canpolat-anadolu-lisesi-spor-kulubu-arges-voleybol-spor-kulubu-c422131",
         "host_name": "Oğuz Canpolat Anadolu Lisesi Spor Kulübü",
         "guest_name": "Arges Voleybol Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "18:00",
         "vb_hall": "Oğuz Canpolat Anadolu Lisesi Spor Salonu",
@@ -12074,8 +12079,8 @@
         "url": "https://volleybox.net/tr/luleburgaz-akademi-spor-dogu-akademi-spor-kulubu-c422132",
         "host_name": "Lüleburgaz Akademi Spor",
         "guest_name": "Süreyyapaşa Doğu Akademi Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "16:00",
         "vb_hall": "Kırklareli Atatürk Spor Salonu",
@@ -12125,8 +12130,8 @@
         "url": "https://volleybox.net/tr/golcuk-belediye-spor-kulubu-bb-spor-kulubu-ii-c422133",
         "host_name": "Gölcük Belediye Spor Kulübü",
         "guest_name": "İBB Spor Kulübü II",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "15:00",
         "vb_hall": "Başiskele Spor Salonu",
@@ -12176,8 +12181,8 @@
         "url": "https://volleybox.net/tr/erenler-anadolu-voleybol-spor-kulubu-cerkezkoy-voleybol-akademi-spor-kulubu-c422134",
         "host_name": "Erenler Anadolu Voleybol Spor Kulübü",
         "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "16:00",
         "vb_hall": "Adapazarı Atatürk Spor Salonu",
@@ -16970,8 +16975,8 @@
         "url": "https://volleybox.net/tr/yedidag-spor-kulubu-atakum-belediyespor-c422150",
         "host_name": "Yedidağ Spor Kulübü",
         "guest_name": "Atakum Belediyespor",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "13:00",
         "vb_hall": "TVF Beştepe Voleybol Salonu",
@@ -17021,8 +17026,8 @@
         "url": "https://volleybox.net/tr/halkbank-spor-kulubu-ll-konya-buyuksehir-belediyesi-spor-kulubu-c422151",
         "host_name": "Halkbank Spor Kulübü ll",
         "guest_name": "Konya Büyükşehir Belediyesi Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "16:00",
         "vb_hall": "TVF Beştepe Voleybol Salonu",
@@ -17072,8 +17077,8 @@
         "url": "https://volleybox.net/tr/ankara-barosu-spor-kulubu-baskent-besiktasllar-spor-kulubu-c422152",
         "host_name": "Ankara Barosu Spor Kulübü",
         "guest_name": "Başkent Beşiktaşlılar Spor Kulübü",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "19:00",
         "vb_hall": "TVF Beştepe Voleybol Salonu",
@@ -17123,8 +17128,8 @@
         "url": "https://volleybox.net/tr/cankr-birlik-spor-tvf-spor-lisesi-ii-c422153",
         "host_name": "MSA Group Çankırı Birlik Spor",
         "guest_name": "TVF Spor Lisesi II",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "16:00",
         "vb_hall": "Hasan Fehmi Gökşen Spor Salonu",
