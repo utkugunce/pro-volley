@@ -3,7 +3,7 @@
     "lig_adi": "Vodafone Sultanlar Ligi",
     "sezon": "2026-2027",
     "kategori": "Sultanlar Ligi",
-    "guncellenme_zamani": "2026-12-28T13:16:44.604399",
+    "guncellenme_zamani": "2026-12-29T12:10:11.011251",
     "toplam_grup_sayisi": 1,
     "toplam_takim_sayisi": 14,
     "toplam_mac_sayisi": 134,
@@ -5050,7 +5050,7 @@
           "devre": 1,
           "tarih": "19.01.2027",
           "gun": "SALI",
-          "saat": "17:00",
+          "saat": "15:00",
           "sehir": "MANİSA",
           "salon": "MURADİYE SPOR SALONU",
           "takim_a": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -5081,14 +5081,14 @@
             "vb_time": "17:00",
             "vb_hall": "Muradiye Spor Salonu",
             "discrepancy": {
-              "has_diff": false,
+              "has_diff": true,
               "date_diff": false,
-              "time_diff": false,
+              "time_diff": true,
               "hall_diff": false,
               "vb_date": "2027-01-19",
               "vb_time": "17:00",
               "vb_hall": "Muradiye Spor Salonu",
-              "details": null
+              "details": "Saat Değişti (TVF: 15:00 / VB: 17:00)"
             }
           }
         },
@@ -11881,7 +11881,7 @@
       "devre": 1,
       "tarih": "19.01.2027",
       "gun": "SALI",
-      "saat": "17:00",
+      "saat": "15:00",
       "sehir": "MANİSA",
       "salon": "MURADİYE SPOR SALONU",
       "takim_a": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -11912,14 +11912,14 @@
         "vb_time": "17:00",
         "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-19",
           "vb_time": "17:00",
           "vb_hall": "Muradiye Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 15:00 / VB: 17:00)"
         }
       }
     },
