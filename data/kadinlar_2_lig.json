@@ -19,7 +19,7 @@
     "volleybox_sync_updated_at": "2026-12-25T12:57:29.444275",
     "volleybox_sync_status": "cached",
     "tvf_missing_fixtures": [],
-    "volleybox_synced_matches": 1331
+    "volleybox_synced_matches": 1329
   },
   "gruplar": [
     {
@@ -8341,26 +8341,7 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/smac-sk-t21635",
           "takim_b_volleybox_name": "Smaç SK",
           "volleybox": {
-            "synced": true,
-            "match_id": "446103",
-            "url": "https://women.volleybox.net/tr/robert-spor-kulubu-smac-sk-c446103",
-            "host_name": "Roberteam Spor",
-            "guest_name": "Smaç SK",
-            "score": null,
-            "has_score": false,
-            "vb_date": "2027-01-23",
-            "vb_time": "19:00",
-            "vb_hall": "Halkalı Ata Sporları Merkezi",
-            "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
-              "time_diff": false,
-              "hall_diff": false,
-              "vb_date": "2027-01-23",
-              "vb_time": "19:00",
-              "vb_hall": "Halkalı Ata Sporları Merkezi",
-              "details": null
-            }
+            "synced": false
           }
         },
         {
@@ -56574,26 +56555,7 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/tarsus-amerikan-koleji-t23366",
           "takim_b_volleybox_name": "Tarsus Amerikan Koleji",
           "volleybox": {
-            "synced": true,
-            "match_id": "419584",
-            "url": "https://women.volleybox.net/tr/eregli-sumer-sk-tarsus-amerikan-koleji-c419584",
-            "host_name": "Ereğli Sümer SK",
-            "guest_name": "Tarsus Amerikan Koleji",
-            "score": "3 - 0",
-            "has_score": true,
-            "vb_date": "2026-12-06",
-            "vb_time": "15:00",
-            "vb_hall": "Ereğli Atatürk Spor Salonu",
-            "discrepancy": {
-              "has_diff": false,
-              "date_diff": false,
-              "time_diff": false,
-              "hall_diff": false,
-              "vb_date": "2026-12-06",
-              "vb_time": "15:00",
-              "vb_hall": "Ereğli Atatürk Spor Salonu",
-              "details": null
-            }
+            "synced": false
           }
         },
         {
@@ -115350,26 +115312,7 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/tarsus-amerikan-koleji-t23366",
       "takim_b_volleybox_name": "Tarsus Amerikan Koleji",
       "volleybox": {
-        "synced": true,
-        "match_id": "419584",
-        "url": "https://women.volleybox.net/tr/eregli-sumer-sk-tarsus-amerikan-koleji-c419584",
-        "host_name": "Ereğli Sümer SK",
-        "guest_name": "Tarsus Amerikan Koleji",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-12-06",
-        "vb_time": "15:00",
-        "vb_hall": "Ereğli Atatürk Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-06",
-          "vb_time": "15:00",
-          "vb_hall": "Ereğli Atatürk Spor Salonu",
-          "details": null
-        }
+        "synced": false
       }
     },
     {
@@ -136974,26 +136917,7 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/smac-sk-t21635",
       "takim_b_volleybox_name": "Smaç SK",
       "volleybox": {
-        "synced": true,
-        "match_id": "446103",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-smac-sk-c446103",
-        "host_name": "Roberteam Spor",
-        "guest_name": "Smaç SK",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-23",
-        "vb_time": "19:00",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-23",
-          "vb_time": "19:00",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
-        }
+        "synced": false
       }
     },
     {

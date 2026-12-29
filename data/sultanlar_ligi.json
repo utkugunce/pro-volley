@@ -18,7 +18,7 @@
     "volleybox_sync_updated_at": "2026-12-25T12:54:49.000663",
     "volleybox_sync_status": "cached",
     "tvf_missing_fixtures": [],
-    "volleybox_synced_matches": 134
+    "volleybox_synced_matches": 133
   },
   "gruplar": [
     {
@@ -11136,26 +11136,7 @@
       "takim_a_volleybox_name": "Manisa Büyükşehir Belediyespor Kulübü",
       "takim_b_volleybox_name": "Aras Kargo Spor Kulübü",
       "volleybox": {
-        "synced": true,
-        "match_id": "410243",
-        "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-aras-kargo-spor-kulubu-c410243",
-        "host_name": "Manisa Büyükşehir Belediyespor Kulübü",
-        "guest_name": "Aras Kargo Spor Kulübü",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-26",
-        "vb_time": "16:00",
-        "vb_hall": "Muradiye Spor Salonu",
-        "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-26",
-          "vb_time": "16:00",
-          "vb_hall": "Muradiye Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-11-29 / VB: 2026-12-26)"
-        }
+        "synced": false
       }
     },
     {
@@ -11188,24 +11169,24 @@
       "takim_b_volleybox_name": "Aras Kargo Spor Kulübü",
       "volleybox": {
         "synced": true,
-        "match_id": "446354",
-        "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-aras-kargo-spor-kulubu-c446354",
+        "match_id": "410243",
+        "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-aras-kargo-spor-kulubu-c410243",
         "host_name": "Manisa Büyükşehir Belediyespor Kulübü",
         "guest_name": "Aras Kargo Spor Kulübü",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-26",
-        "vb_time": "19:00",
+        "vb_date": "2026-12-26",
+        "vb_time": "16:00",
         "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
-          "vb_date": "2027-01-26",
-          "vb_time": "19:00",
+          "vb_date": "2026-12-26",
+          "vb_time": "16:00",
           "vb_hall": "Muradiye Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-26 / VB: 2026-12-26) • Saat Değişti (TVF: 19:00 / VB: 16:00)"
         }
       }
     },
