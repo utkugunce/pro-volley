@@ -16,8 +16,8 @@
       "volleybox_maclar": "https://women.volleybox.net/tr/women-turkiye-kadnlar-voleybol-2-ligi-2026-27-o45047/matches"
     },
     "tamamlanan_mac_sayisi": 1024,
-    "volleybox_sync_updated_at": "2026-12-25T12:57:29.444275",
-    "volleybox_sync_status": "cached",
+    "volleybox_sync_updated_at": "2026-12-29T12:46:17.566439",
+    "volleybox_sync_status": "checked",
     "tvf_missing_fixtures": [],
     "volleybox_synced_matches": 1329
   },
@@ -8341,7 +8341,19 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/smac-sk-t21635",
           "takim_b_volleybox_name": "Smaç SK",
           "volleybox": {
-            "synced": false
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
           }
         },
         {
@@ -56555,7 +56567,19 @@
           "takim_b_volleybox_url": "https://women.volleybox.net/tr/tarsus-amerikan-koleji-t23366",
           "takim_b_volleybox_name": "Tarsus Amerikan Koleji",
           "volleybox": {
-            "synced": false
+            "synced": false,
+            "match_id": null,
+            "url": null,
+            "host_name": null,
+            "guest_name": null,
+            "score": null,
+            "has_score": false,
+            "vb_date": null,
+            "vb_time": null,
+            "vb_hall": null,
+            "discrepancy": {
+              "has_diff": false
+            }
           }
         },
         {
@@ -115312,7 +115336,19 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/tarsus-amerikan-koleji-t23366",
       "takim_b_volleybox_name": "Tarsus Amerikan Koleji",
       "volleybox": {
-        "synced": false
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
       }
     },
     {
@@ -136917,7 +136953,19 @@
       "takim_b_volleybox_url": "https://women.volleybox.net/tr/smac-sk-t21635",
       "takim_b_volleybox_name": "Smaç SK",
       "volleybox": {
-        "synced": false
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
       }
     },
     {
